@@ -78,6 +78,12 @@ These aren't theoretical — they show up consistently in actual output:
   between them. Always use the reference-role system in `prompt-formulas.md`.
 - **Drifting/unresolved endings.** Prompts without an explicit final beat tend to end on an
   ambiguous or unsatisfying frame. Always state the closing hold.
+- **Invented product.** Anything the photo crops or hides gets made up: a second watch face, extra
+  leaves, a back logo. Show the whole product, stop turns at a quarter, never tilt past the photo.
+- **Colour drift under warm light.** Name the exact colour, add "neutral light on the product".
+- **Burned highlights.** Rising light turns metal and stones white. Write "highlights never clip".
+- **Reference flash.** The source photo or a white frame shows at the start. Trim up to 1.5 s.
+- **Shrinking hero.** The product gets smaller or leaves the frame. State its size in the last frame.
 
 ---
 

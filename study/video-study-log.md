@@ -1,5 +1,18 @@
 # Video study log
 
+| Round | Videos | List | What was checked |
+|---|---|---|---|
+| 1 | 291 AI ads (282 different) | The table below | Every frame for cuts, 14 to 16 stills, sound measured in 258 |
+| 2 | 937: 838 mixed and 99 real brand ads | `lessons/raw-notes.txt`, `lessons/raw-notes-real-ads.txt` | Stills, one lesson each. 761 are product marketing |
+| 3 | 4,297 brand videos on YouTube | `youtube/video-log.csv` | Three stills each. 1,560 product-only films tagged for angle, place, light and device |
+| 4 | 353 AI clips and commercials, 339 of them new | `lessons/raw-notes-movement.txt` | Mostly seven frames from first to last, for camera movement and endings. 322 graded |
+| 5 | 43 clips from a public model test | `youtube/craft-findings.md` | Ten frames each, camera moves only |
+
+Rounds 3 to 5 add 4,679 newly viewed videos. Rounds 1 to 5 together come to about 5,900 viewed. The YouTube list was not compared
+with the others video by video, so a few may appear twice. No TikTok or Instagram posts were studied.
+
+## Round 1
+
 291 AI-made videos were studied; 282 are different from each other (9 are repeats). A script read all 118,432 frames to find the cuts, and 14 to 16 frames per video were looked at next to the prompt. The sound was measured in 258 of them, not listened to. Most were made with Seedance; only a few are Google-made.
 
 Source: Hugging Face dataset GokuScraper/seedance-2-prompts-datasets. In a few cases the listed prompt does not match the video.

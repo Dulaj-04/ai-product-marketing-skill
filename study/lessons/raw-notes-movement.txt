@@ -1,0 +1,353 @@
+YF0001|JEWL|C|N|tilt|soft|white-to-colour|none|Start image crops the pin head, so the film never recovers; set changes from white to bokeh midway. Frame the whole piece before animating.
+YF0002|JEWL|C|N|tilt|flat|white|none|Camera tilts down the needle and leaves the pearl behind: end is an empty stick. Tilt towards the valuable part, never away.
+YF0003|JEWL|B|N|turn|soft|grey|none|Full turn shows the plain back with an invented star. Stop a turn at 30 degrees when no back photo exists.
+YF0004|JEWL|C|N|tilt|flat|white|none|Head to needle tip: the best detail leaves at half time. Reverse the move.
+YF0005|JEWL|C|N|tilt|soft|white|none|Second brooch invented at the other end. A long tilt past the photo edge makes the model imagine product.
+YF0006|JEWL|B|N|tilt|soft|white|none|Tilt up finds the full rose by the middle and holds. Safe catalogue move, no shadow so it floats.
+YF0007|JEWL|B|N|tilt|edge|white-to-dark|none|Cut from white to black at 4.7 s: red and gold jump forward on black. Start there.
+YF0008|JEWL|A|N|slide|edge|dark|none|Camera drops from stem to a three-quarter view with the flower facing lens, on dark leather. Move ends on the best face.
+YF0009|JEWL|A|N|tilt|edge|dark|none|Slow tilt up from stem to bloom on black, whole flower only at the end. One move, one reveal, shape kept.
+YF0010|JEWL|C|N|tilt|edge|dark|none|Climbs the stem and grows leaves that do not exist. Macro travel along a part needs a photo of that part.
+YF0011|JEWL|B|N|tilt|soft|white|none|Small tilt, shape exact, nothing else. Clean for a shop page, weak for an ad.
+YF0012|JEWL|C|N|push|flat|white|flare|Light rises until the stones burn out to white. Cap it: highlights never clip.
+YF0013|JEWL|B|N|turn|soft|grey|none|Turns to edge and back view, ends on the pin side. End on the face, not the back.
+YF0014|JEWL|A|N|turn|edge|dark|none|Starts turned away and rotates into the full front on a dark gradient. Turn towards the hero view: the reveal is the ending.
+YF0015|JEWL|B|N|push|soft|white|none|Push in then back with sharp stones. Two directions in one clip waste the time.
+YF0016|JEWL|B|N|tilt|soft|white|none|Peacock head enters after 2 s; body cropped to the end. Whole piece should fit once.
+YF0017|JEWL|C|N|turn|soft|white|none|Turns to edge and shrinks until it is a thin line. Flat jewellery has no side view: do not turn it.
+YF0018|JEWL|B|N|orbit|edge|dark|none|Rich on black, but stones moved from the photo: a new peacock. Lovely film, wrong product.
+YF0019|JEWL|C|N|orbit|edge|dark|none|Low macro beautiful, head reinvented. The missing part of a cropped photo is always invented.
+YF0020|JEWL|B|N|lock|edge|dark|none|Pure stone macro, two frames readable: texture opening only.
+YF0021|JEWL|C|N|turn|soft|white|none|Turn to the metal back takes half the clip. Buyers saw the face for 3 s.
+YF0022|JEWL|C|N|turn|flat|white|flare|Turn plus growing light melts the figure into white.
+YF0023|JEWL|B|N|turn|soft|grey|none|Even half turn, back guessed and plausible. Only with supplied back photo.
+YF0024|JEWL|B|N|turn|hard|dark|none|Sun, dark wall and leaves behind gold: best set of the five, still ends on the back.
+YF0025|JEWL|A|N|turn|soft|colour|none|Small swings left and right of front on pale lilac with diagonal light. A rocking turn keeps the face in view all the time.
+YF0026|TECH|B|N|tilt|flat|white|none|Watch slides down as camera rises to the strap: dial half lost at the end.
+YF0027|JEWL|B|N|tilt|flat|white|none|Down and back up to the same frame. Loops well; dial numbers hold because the face stays flat to lens.
+YF0028|JEWL|C|N|turn|soft|grey|none|Turn to the back of a cheap watch; a new small screen appears there.
+YF0029|JEWL|A|N|push|soft|white|light|Slow push with a tiny change of angle, one soft reflection crosses the glass at 5 s, numbers exact. Best plain watch recipe: push plus one light pass.
+YF0030|JEWL|B|N|multi|soft|white|none|Small, near, small again: in and out in one clip. Pick one direction.
+YF0031|JEWL|C|N|pull|soft|white-to-grey|none|Concrete walls slide in from both sides over a white photo: background swaps look like a glitch. Make the still in the final set first.
+YF0032|JEWL|C|N|turn|soft|white|light|12 s on plain white, then a sudden small shot on a ledge. New set must come early or not at all.
+YF0033|JEWL|A|N|push|soft|real grey|none|Starts small on concrete, pushes until the watch fills the frame, screen digits exact. Size growth alone carries 8 s.
+YF0034|JEWL|A|N|push|soft|real grey|none|Watch centred in a concrete tunnel, lines point at it, tiny push. Perspective lines do the work of an effect.
+YF0035|JEWL|B|N|push|soft|white|none|Good push for 6 s, then tilts past the dial and ends on a tilted crop. Stop on the best frame.
+YF0036|JEWL|B|N|push|soft|real wood|none|White photo flashes for 0.07 s, then a rich low angle on old wood. Trim frame one.
+YF0037|JEWL|B|N|lock|flat|white|none|15 s with almost no change. Accurate and empty: five seconds would do.
+YF0038|JEWL|C|N|turn|soft|real wood|light|Turns past the edge and shows a dial on the back of the watch. Turning flat things makes a second face.
+YF0039|JEWL|A|N|push|soft|real wood|light|Top view, haze of light clears off the glass and the dial becomes sharp, green strap on dark wood. Light leaving the glass is a reveal.
+YF0040|JEWL|B|N|push|hard|real wood|light|Diagonal strap, leaf-shadow light on grey wood. Diagonal is livelier than upright.
+YF0041|JEWL|B|N|lock|flat|white|none|Almost still, digits right. Use a photo instead.
+YF0042|JEWL|B|N|pull|flat|white|none|In then far out: watch gets smaller to the end.
+YF0043|JEWL|B|N|turn|flat|white|none|Holds front for 4 s then turns to show strap: good order, but digits changed from 10 to 18 on the way.
+YF0044|JEWL|B|N|turn|soft|white|none|Turns to a perfect side profile, ends with no dial. Play it backwards.
+YF0045|JEWL|C|N|tilt|soft|white|none|Goes under the case and comes back to a different dial. Leaving the face and coming back resets it.
+YF0046|JEWL|B|N|lock|flat|white|none|Skeleton gears hold because nothing turns.
+YF0047|JEWL|C|N|turn|flat|white|flare|Dial goes dark and garbled as it tilts under changing light. Fine gears need a fixed angle.
+YF0048|JEWL|A|N|turn|soft|real grey|none|Watch stands on rough stone, turns only to three quarters. Rough stone makes steel look finer.
+YF0049|JEWL|A|N|push|soft|real grey|none|Leaning on stone, slow push, steel edges bright on dark grey, gears intact. Lean the watch: standing alone looks unreal.
+YF0050|JEWL|B|N|tilt|hard|real grey|none|Climbs from clasp to gears macro: strong order, then 9 flash cuts lose it. Bracelet, bezel, gears, stop.
+YF0051|FASH|B|N|tilt|hard|colour|none|Tall boot beside window light on a same-brown wall. Colour family right, toe cropped at the end.
+YF0052|FASH|C|N|lock|flat|white|none|Square picture sits inside a wide frame with white bars. Wrong photo shape is copied into the film.
+YF0053|FASH|C|N|turn|soft|colour|none|Foot cropped off for all 8 s. A tall product needs a tall frame.
+YF0054|FASH|A|N|tilt|warm|colour|none|Starts at the toe, climbs the shaft past warm columns in the same brown. Tilt suits tall products: foot first, top last.
+YF0055|FASH|B|N|turn|soft|colour|none|Whole boot small in frame, heel shape clear. Whole pair would sell better.
+YF0056|FASH|C|N|slide|flat|white|none|Third boot appears during the slide. Sliding past the photo edge breeds extra products.
+YF0057|FASH|C|N|slide|flat|white|none|Slides until half the boot leaves the frame.
+YF0058|FASH|A|N|turn|soft|grey|none|Full turn with a solid boot, logo returns right. Bulky shapes survive turns, flat ones do not.
+YF0059|FASH|B|N|pull|warm|real wood|none|Workbench, dark wall, low lens: best mood. But warm light made dark brown leather tan: name the leather colour and a neutral light.
+YF0060|FASH|B|N|slide|warm|real|none|Workshop blur behind, side light, stitching sharp. Same colour shift to orange-tan.
+YF0061|FASH|B|N|slide|flat|white|none|Pair turns into a line of overlapping boots; the shape holds but which one is the hero?
+YF0062|FASH|A|N|push|flat|white|none|Slow push from pair to stitching and tongue label, label stays readable. Push into the label, not past it.
+YF0063|FASH|A|N|turn|soft|white|none|Side view turns to a full front standing alone at the end. Side to front suits boots; colour paler than the photo.
+YF0064|FASH|A|N|orbit|soft|real shelf|none|Pair on wood before a dark rack of the same boots out of focus. Repeats behind the hero say "made by people who know boots".
+YF0066|FASH|C|N|pull|flat|white|dissolve|Ends in a half-finished dissolve of three pictures. Last frame must be a clean single picture.
+YF0067|FASH|C|N|turn|flat|white|none|Rubber boot folds and melts into others during the turn. Photo with two overlapping shoes gives broken turns.
+YF0068|FASH|B|N|turn|soft|grey|none|Boot stands on its own upturned sole: clever way to show grip and shape at once, but far too small.
+YF0069|FASH|A|N|turn|soft|grey|none|One boot upright turning, the other lying down with sole to lens. Upright plus sole is the best two-boot set.
+YF0070|FASH|C|N|multi|flat|white|none|Enters by falling from the top, then sole ends as broken slits. Fall is a good entrance; stop there.
+YF0071|FASH|C|N|tilt|flat|white|none|Never shows the whole boot in 10 s.
+YF0072|FASH|C|N|tilt|flat|white|none|Shaft to toe, top lost. Wide frame cannot hold a tall boot.
+YF0073|FASH|B|N|turn|soft|grey|none|Full object on a turntable, boot became shorter than the real one. Say the height: "knee-high".
+YF0075|FASH|A|N|pull|flat|white|none|Starts on the toe tip, moves back and round until the full tall boot stands. Detail to whole with one move, clear ending.
+YF0076|FASH|B|N|pull|flat|white|none|Buckle macro, slow back to reveal the insole name. Diagonal product fills a wide frame well.
+YF0077|FASH|C|N|turn|flat|white|dissolve|Name changes, buckle vanishes, ends in a half dissolve.
+YF0078|FASH|B|N|turn|soft|grey|none|Side to back. Black suede on grey is grey: needs an edge light.
+YF0079|FASH|C|N|orbit|soft|real room|none|Clog floats and grows holes in the toe; ends on a crop. Extra holes come from guessing a side.
+YF0080|FASH|B|N|turn|flat|white|none|Side, three quarter, front from above: right three views in order.
+YF0081|FASH|B|N|lock|flat|white|dissolve|Nice grain, then dissolve to a pair. If two views are needed use a hard cut.
+YF0082|FASH|C|N|lock|flat|white|flare|Light falls until brown foam is a black blot. Dark product with falling light disappears.
+YF0065|FASH|B|N|turn|flat|white|none|Turns twice in 10 s, solid. Faster than the eye wants: one turn is plenty.
+YF0074|FASH|A|N|pull|hard|grey|none|Black boot against a wall with one slab of window light, pulls back until the full height shows. Bright wall behind black leather draws the outline for free.
+YF0083|FASH|C|N|turn|soft|grey|none|Different clog with holes and a button. Pretty light, wrong product.
+YF0084|FASH|B|N|lock|soft|grey|none|Nothing moves for 8 s. Shape perfect; add one light sweep.
+YF0085|FASH|B|N|turn|hard|white|none|Drops from tilt to flat side view. Only three frames readable.
+YF0086|FASH|B|N|turn|soft|white|none|Buckle, wood and sole keep shape through a half turn, sole cropped.
+YF0088|FASH|B|N|turn|soft|white|none|Wood grain is the selling point and stays right; ends on the back.
+YF0089|FASH|A|N|turn|soft|cream|none|Quarter turn side to three quarter on a cream sweep, whole shoe always inside. The right amount of turn.
+YF0090|FASH|B|N|slide|soft|colour|none|Peach backdrop makes black leather and wood richer than white did.
+YF0092|FASH|C|N|slide|flat|white|none|Fur lined slipper seen only in crops, never whole.
+YF0094|FASH|A|N|slide|soft|real room|none|Slippers on white in a bright room; slide from one shoe to the pair with a plant blurred behind. Room says comfort, product stays largest.
+YF0095|FASH|B|N|turn|soft|colour|none|Pair leaning on each other: sole, lining and top in one picture.
+YF0096|FASH|B|N|turn|flat|white|none|Name on the side turns into odd marks at the heel. Text on a curved side breaks during a turn.
+YF0097|FASH|C|N|turn|flat|white|none|Full circle and the name is gone at the end.
+YF0098|FASH|C|N|turn|back|grey|none|Glowing floor and reflection are premium, but the shoe gained holes.
+YF0099|FASH|A|N|orbit|edge|dark|none|Black shoe on black, one top light rolls along the shape as the view moves. Shape lit by a moving highlight makes a plain work shoe look designed.
+YF0100|FASH|A|N|push|back|grey|light|Black screen, light wakes, shoe on its reflection, slow push. Simple three step film: dark, light, closer.
+YF0101|HOME|C|N|turn|flat|white|none|Case cropped top and bottom, mint turns to strong green.
+YF0102|HOME|B|N|turn|soft|grey|none|Whole case with handle up on a concrete floor. Handle up gives scale without a person. Small in frame.
+YF0103|HOME|B|N|orbit|hard|real loft|none|Window light in a loft, case fills the height; pale mint became bright green. Colour must be named: "very pale mint".
+YF0104|HOME|A|N|turn|soft|colour|none|Case rolls in on pale pink-grey, mint kept true and all wheels visible. Soft opposite colour keeps a pastel honest.
+YF0105|HOME|C|N|tilt|flat|white|flare|Turns into a white outline drawing by 8 s. Long clips on plain white decay first.
+YF0106|HOME|A|N|lock|soft|grey|action|Case lies flat, stands itself up, handle rises, then holds still. The product does its own action, no hand needed.
+YF0107|HOME|C|N|lock|warm|real loft|action|Same stand-up idea, but yellow lamps painted the case half gold. Warm mixed light changes product colour.
+YF0108|HOME|A|N|pull|soft|real grey|none|Wheel macro, camera circles back until the whole case stands. Working part first, whole second.
+YF0109|HOME|C|N|pull|flat|white|none|Good until the camera climbs the handle and drops the case.
+YF0110|HOME|B|N|turn|soft|grey|none|Clean turntable on concrete, small.
+YF0111|HOME|C|N|tilt|hard|grey|none|Wheels to handle; last frame is only a handle.
+YF0115|HOME|A|N|turn|hard|grey|none|Deep blue against slabs of window light, three quarter to front and grows a little. Ends front, wheels in frame.
+YF0119|HOME|B|N|tilt|hard|real room|none|Grey case in strong sun, real depth, but ends on the handle again.
+YF0087|FASH|B|N|turn|flat|white|none|Turn finishes by 7 s and nothing happens after: cut there.
+YF0091|FASH|B|N|turn|flat|white|none|Fur lining and label seen from the heel: the inside is the selling point for slippers.
+YF0093|FASH|B|N|turn|soft|grey|none|Side to inside view, one move, shows wool. Colour went from tan to khaki.
+YF0123|FASH|B|N|orbit|soft|real stone|none|Glasses leave the frame in the middle and come back. Hinge in gold is the point: go there and stop.
+YF0127|FASH|B|N|orbit|warm|cream|dissolve|Lovely 5 s of tortoise frame in window sun, spoiled by a dissolve to the back. Cut at 5 s.
+YF0131|FASH|A|N|turn|hard|grey|none|Hard sun, long clean shadow of the frame on white disc, turns to front. The shadow is half of the picture for eyewear.
+YF0135|FASH|C|N|turn|flat|white|none|Front to side, front cut off at the end.
+YF0139|FASH|C|N|push|flat|white|none|Pushes into the bridge until no glasses are left.
+YF0141|JEWL|A|Y|lock|soft|dark|action|Hand turns a pin against a black velvet neck; stone flashes at each turn. Skin plus velvet plus gold. Trim the white flash at the start.
+YF0144|JEWL|A|Y|lock|soft|dark|action|Two hands place the pin on black cloth, hand leaves. Hands without face keep the jewel as hero.
+YF0146|JEWL|B|Y|lock|warm|cream|none|Pin on an open palm: true size at once, but quite still.
+YF0149|JEWL|A|Y|lock|soft|white|action|Fingers set a rose pin on the palm, white dress blurred behind. Red is the only colour.
+YF0151|JEWL|C|Y|lock|flat|white|none|Hand is pasted in a square inside the frame. Square reference copied as a border.
+YF0154|JEWL|B|Y|lock|soft|white|action|Fingers tilt the piece so stones catch light. Shape bends a little.
+YF0156|JEWL|C|Y|push|soft|real shop|talk|Presenter fills the frame, pin is a small green dot. Face wins, product loses.
+YF0159|JEWL|A|Y|lock|soft|dark|none|Big stones rest on the back of a hand over black cloth. Scale, sparkle and colour in one still pose.
+YF0161|JEWL|C|Y|lock|soft|real set|talk|Shopping channel look, tiny pin.
+YF0164|JEWL|A|Y|lock|soft|dark|action|Pinned on a black lapel, then the hands leave and it stays. Hands leaving is a clean ending.
+YF0166|JEWL|B|Y|lock|soft|grey|none|Hands frame the watch from above. Fingers hide the strap.
+YF0169|JEWL|A|Y|lock|soft|grey|light|Two fingers hold the watch upright, one glint crosses, numbers exact. Product is 60% of the height.
+YF0171|JEWL|A|Y|lock|soft|dark grey|action|Thumb presses the button and the dial glows blue in a dim room. The function is the event.
+YF0174|JEWL|B|Y|lock|soft|white|action|Same press, digits turn to nonsense after it. Digits survive until the screen has to change.
+YF0176|JEWL|C|Y|lock|edge|dark|text|Printed its own title and the watch lost its face.
+YF0179|JEWL|A|Y|follow|soft|grey|action|Shown in the palm, turned, fastened on the wrist, one glint. Whole use in one 8 s take.
+YF0181|JEWL|C|Y|lock|soft|real room|talk|Presenter in the middle, watch not readable.
+YF0184|JEWL|B|Y|lock|flat|white|action|On the wrist, true size, digits drift.
+YF0186|JEWL|C|Y|lock|edge|real office|talk|Man in suit points at a wrist; dial is a dot.
+YF0189|JEWL|A|Y|push|soft|real office|none|Same watch and suit but the face is left out: cuff, wrist, dial moving closer. Crop to the sleeve and the watch is the hero.
+YF0191|FASH|B|Y|lock|soft|colour|talk|Boot held up beside her at full height, blouse pale, boot dark. Fair size for a presenter shot.
+YF0194|FASH|A|Y|push|hard|grey|none|Black suit, no face, brown boot held upright in window light, slow push. Dark clothes hide the holder.
+YF0196|FASH|B|Y|push|soft|real workshop|talk|Workshop and jacket fit the boot. He lifts it towards us at 4 s: do that first.
+YF0199|FASH|B|Y|lock|soft|cream|action|Chin-to-waist crop with boot in front, brown jacket too close to the boot colour. Second boot appears.
+YF0201|FASH|A|Y|lock|warm|real workshop|action|Maker shows side, then sole. Place, apron and order make trust.
+YF0206|FASH|C|Y|lock|flat|white|talk|Whole person standing, boot small, second pair on a box even smaller.
+YF0209|FASH|C|Y|lock|flat|white|action|Many turns, boot splits into two.
+YF0211|FASH|B|Y|lock|warm|real set|none|Tall boot whole beside a cream dress, blue lamp behind takes attention.
+YF0214|FASH|B|Y|lock|soft|white|action|Bright blue jacket shouts louder than a black boot. Holder should wear the quiet colour.
+YF0216|FASH|C|Y|lock|flat|grey|talk|Tiny clog, ends on the reference photo.
+YF0219|FASH|A|Y|lock|soft|cream|action|Linen clothes, waist crop, clog shown side, front, side. Calm, natural, product centred.
+YF0224|FASH|C|Y|lock|flat|grey|action|Foam clog vanishes at the end. Always end with the product in the hands.
+YF0226|FASH|C|Y|lock|soft|grey|talk|Three clogs in frame, all small.
+YF0229|FASH|A|Y|lock|soft|cream|action|Black dress, waist crop, finger points to buckle, wood, footbed in turn. Finger as pointer explains features with no text.
+YF0231|FASH|A|Y|lock|warm|real room|action|Hand turns slipper from wool inside to sole by a warm lamp. Warmth is the benefit and the light says it.
+YF0234|FASH|A|Y|lock|soft|real room|action|Knit sleeves, hand goes inside the wool, then the pair to camera. Feeling the inside is proof; the clothes share the texture.
+YF0236|FASH|C|Y|lock|flat|white|talk|Presenter far, shoe black on black skirt.
+YF0239|FASH|C|Y|lock|flat|white|none|Full body in a white hall, shoe 3% of the frame.
+YF0241|FASH|B|Y|lock|soft|pale blue|action|Feet leave the frame for 2 s. Mark the floor: "stays centred".
+YF0244|FASH|A|Y|lock|soft|grey|action|Front, side, lift heel to show the red sole, side. On-foot film in four poses, pattern edge right.
+YF0245|FASH|C|Y|multi|flat|white|none|Camera goes up to a T-shirt: forgets the product.
+YF0246|FASH|A|Y|lock|soft|white|action|Walk poses, then a cut close at 7.6 s to the cut-out pattern. Wide then close is the right order for on-foot.
+YF0249|FASH|A|Y|push|soft|white|action|White trousers, pink sandal, ends on a big side view. White clothes lift a pastel.
+YF0250|FASH|B|Y|lock|flat|white|action|Steps without a stop, no shot is held.
+YF0251|FASH|A|N|turn|flat|white|none|Full circle of a sneaker with brand marks right on both sides. Bold high contrast marks survive a turn, small ones do not.
+YF0254|FASH|A|Y|lock|soft|grey|action|Step, side, front, still for 3 s. Colour true, logo true.
+YF0255|FASH|B|Y|lock|flat|white|action|Good lifts of heel and side, feet a bit crowded.
+YF0256|FASH|A|Y|lock|soft|white|action|Hands at chest, product fills width: front, side, inside, sole. Full buyer check in 10 s.
+YF0259|FASH|A|Y|lock|soft|white|action|One hand holds, one points, then heel, inside, sole. White shirt gone, only hands: cleanest demo of the set.
+YF0260|FASH|C|Y|lock|soft|grey|action|Laces grow on a slip-on after it turns over. Going to the sole and back resets the top.
+YF0261|FASH|C|Y|lock|flat|white|action|Legs tall, shoes at the bottom edge. Film shoes from the knee down.
+YF0264|FASH|A|Y|lock|soft|white|action|Knee-down crop, toe bend shows the flexible sole. Bend is the action for running shoes.
+YF0265|FASH|B|Y|lock|soft|white|action|Heel lifts and sole view in the middle, good size, no still ending.
+YF0266|FASH|C|Y|lock|flat|white|talk|Half body, sandal small; the sole view lasts one second.
+YF0269|FASH|A|Y|lock|soft|colour|action|Blue shirt, waist crop: point at strap, turn to sole, front. Dark brown on blue is clear.
+YF0270|FASH|B|Y|lock|soft|colour|action|Same order; face enters at the end and takes the last frame.
+YF0271|FASH|A|N|slide|soft|white|action|Fingers touch strap and sole edge, camera close all the time. Touch at each feature equals a caption.
+YF0274|FASH|B|Y|lock|soft|pattern|action|Good order, but a loud flower dress fights a dotted sandal. Plain clothes for patterned goods.
+YF0275|FASH|B|Y|lock|soft|pattern|action|Same fault, paler; top view of the footbed is a good opening.
+YF0276|FASH|C|Y|lock|soft|dark|action|Fast hand moves blur the shoe. Ask for slow hands.
+YF0279|FASH|B|Y|lock|soft|colour|action|Brown shirt makes navy and red clear; last frame jumps to the white photo.
+YF0280|FASH|A|Y|lock|soft|colour|action|Side, front, sole, side, tilt: every view held about a second, always centred.
+YF0284|FASH|A|Y|lock|hard|real street|action|Paving at ground level, side, step, sole, front. Lime lining is the only colour. Real ground beats white.
+YF0285|FASH|B|Y|lock|soft|grey|action|Clean, heel lift, no still end.
+YF0286|FASH|C|Y|lock|flat|white|none|Flat shoe product shown as a full woman in a small square.
+YF0289|FASH|C|Y|lock|hard|real room|none|Pretty light on a pleated skirt; the shoe is what is for sale.
+YF0290|FASH|C|Y|lock|flat|white|none|Same fault on white.
+YF0292|FASH|A|Y|turn|soft|white|action|Neck-to-hip crop, sleeve opened to show the sheer cloth, back to front. Return to first pose closes it.
+YF0294|FASH|B|Y|turn|flat|white|action|Small turn, front hold for 2 s. Black on white loses seams.
+YF0295|FASH|B|Y|turn|flat|white|none|Front, back, front, back, front: one of each is enough.
+YF0296|FASH|C|Y|tilt|soft|white|none|Rises to the shoulders and leaves the garment half shown.
+YF0298|FASH|A|Y|turn|soft|white|none|Front, back, front, then still for 3 s. Reliable clothes recipe.
+SD00160|APP|B|N|lock|glow|dark|light|Line, ring, emblem, name: clear order in 6 s, then the name's letters overlap the ring and stay hard to read. Leave air between mark and name.
+SD03562|TECH|A|N|push|soft|colour|open|Keycap lifts like a lid, a tiny player sits inside, camera enters the screen. A part of the product opens into a world. Ends in the world: come back out to the keyboard.
+SD01797|AUTO|B|N|multi|edge|real night|none|Still in traffic, badge, roof, escape, moon becomes logo. Round moon to mark is a sound ending; car leaves at half time.
+SD00132|APP|C|N|lock|flat|dark|particles|White logo sheet flashes first, then hearts and bubbles crowd the word.
+SD04509|APP|B|N|lock|glow|dark|light|Same emblem from one dot to a ring: dot, line, circle, mark is a clean build.
+SD02068|APP|A|N|lock|soft|dark|character|Small dragon wakes letters one at a time and each lights in a colour. A character that acts on the logo beats an effect.
+SD04526|STORY|N|N|||||Anime title film.
+SD04508|APP|R|N|||||Repeat of SD00160.
+SD04505|APP|R|N|||||Repeat of SD00132.
+SD00161|APP|R|N|||||Repeat of SD04509.
+SD02679|FOOD|B|Y|multi|glow|real night|text|Two riders, clock promise, cheese pull, logo. The promise is one picture (a clock). Pizza gets one shot of eight.
+SD02253|STORY|N|Y|||||Robot film.
+SD01289|APP|A|Y|multi|soft|real snow|light|37 s, 21 cuts: snow, huge dark object, glowing sign, back outside, sign alone. Long film held by one cold blue world and one unknown shape.
+SD04489|APP|R|N|||||Repeat of SD02068.
+SD03764|BEV|B|Y|multi|warm|real desert|liquid|Heat for 6 s, can at 6 s, sip. Problem is longer than the answer: show the can by second 3.
+SD00254|TECH|A|Y|multi|soft|real-to-white|none|Noisy train, headphones on, white silent room, city passes, product alone on black, face. Colour and noise vanish when the product is used.
+SD04632|BEV|B|N|multi|glow|cg|energy|35 cuts of football energy pour into one can in the stadium. All power flows to the product, but the can has 2 s.
+SD02014|APP|A|N|lock|glow|dark|particles|Dot, cloud, ring of shapes, one mark, dark hold. From chaos to one simple line form.
+SD00356|BEV|B|Y|multi|soft|real street|none|Tired runner gets a silly drink, runs on. Title at both ends in the same place.
+SD00117|APP|C|N|lock|soft|white|text|Mascot falls, brush letters land. Funny, no product or service named.
+SD04562|BEV|B|Y|multi|soft|cg-to-real|change|Cold blue office to warm beach at half time, can large at the end. Colour turn is clear; can should be the thing that opens the beach.
+SD04456|APP|A|Y|multi|soft|real sea|text|Tiny line on the water, action, then name in the sky over calm sea. Start and end share one frame, action lives between.
+SD04350|STORY|N|Y|||||Game fight.
+SD03425|FASH|A|Y|multi|glow|real stadium|text|Ball waits alone in low view, kick, net, mark behind the player. Ground level ball is the hero until the logo.
+SD01999|STORY|N|N|||||Cartoon day.
+SD01981|BEV|B|N|lock|hard|real pool|animal|Monkey sips tea in an orange ring: one joke, one shot, one bright colour. Cup has no name.
+SD00294|FASH|B|Y|multi|soft|real court|creature|Logo animal comes alive in the game. Prompt sheet left on screen: crop it.
+SD04267|HOME|B|Y|multi|warm|real-to-grey|smoke|Smoky old kitchens, then the machine pulls smoke, then clean grey. Good before and after; product name missing.
+SD02871|BEAU|A|Y|multi|edge|dark real|none|Stone, hand, steam pool, one drop by candle, stone again, house in mist. Brown and grey only, each shot one quiet touch; the stone returns. Best spa rhythm in this set.
+SD02474|BEV|A|Y|multi|warm|real-to-stage|change|Dull corridor, golden can, sip, golden stage, can as the last hero. Gold belongs only to the can until it spreads to the whole world.
+SD02624|APP|R|N|||||Repeat of SD04456.
+SD03499|AUTO|B|Y|multi|hard|real city|none|30 s: space of the city, road, mirror eyes, side, rear, then the empty road. Falling from sky to car is strong; last frame has no car.
+SD01007|AUTO|A|Y|follow|warm|real home|dark|Toy on a sunlit carpet drives into dark under the sofa and out as a real car. Darkness is the hidden cut.
+SD00710|FOOD|C|Y|multi|edge|dark real|fire|Chef drama, no dish to want.
+SD04363|FOOD|B|N|multi|soft|cg|liquid|12 cuts in 5 s, starts on the character sheet. Chocolate making is clear; sheet must be hidden.
+SD03257|HOME|A|N|lock|soft|cg|build|Blueprint, white model, structure, lights, grass from one fixed high view. Fixed view makes the build believable.
+SD02816|STORY|N|Y|||||Stadium joke.
+SD02401|UGC|B|Y|follow|flat|real shop|talk|15 s one take in a shop, picks a carton and brings it close at 9 s. Real place is convincing; labels are nonsense.
+SD02221|STORY|N|N|||||Game screen.
+SD01491|APP|B|Y|multi|hard|real sea|none|Old captain uses a map phone. Wrong time joke; ends on empty sea instead of the app.
+SD00890|BEV|A|Y|lock|warm|real room|character|Painting reaches out for a cola, hides it, then can under one lamp with a line. One set, one joke, one clean pack ending.
+SD00717|AUTO|A|N|lock|soft|real factory|build|Frame, doors, cabin, body, front view, drives off down the hall. Same factory light in all shots; car leaving is the ending.
+SD00577|BEV|R|Y|||||Repeat of SD04562.
+SD03011|FASH|A|Y|multi|edge|dark|none|Line of light, velvet folds, bodice, train on gloss floor, whole dress. Cloth for 3 s before the person. Dark wine on black works because of side light.
+SD03010|AUTO|A|N|multi|soft|dark grey|water|Water beads in macro, beads on the bonnet, grille, whole car on reflection with a 2.5 s hold. Material first, whole last, one grey world.
+SD02369|TECH|B|Y|lock|flat|drawn|character|Comic car talk; passenger disappears, phone wins. Same frame throughout makes the gag clear.
+SD01413|BEAU|A|Y|multi|soft|dark-to-light real|none|Dim tired face for 1.2 s, then white marble: tube, foam, rinse, towel, tube. Problem is one short shot; pack at 1.3 s and at the end.
+SD01265|FASH|A|Y|orbit|soft|real places|spin|Spin hides each cut: city, desert, palace, mountain; clothes change with place. Turn speed must match on both sides.
+SD01059|AUTO|A|Y|multi|warm|dark studio|touch|Hand on wet paint, cloth on chrome, door, wheel, dials, then whole car in haze. Touch before view: senior way to sell an old car.
+SD00643|AUTO|A|N|follow|soft|real street|build|Card thrown down the road grows a frame, body, doors. Camera keeps travelling, so the build never feels like a cut.
+SD04721|FOOD|A|N|lock|back|dark|liquid|Bee draws a gold ring, honey forms an apple of comb, drips, bursts into a gold stream. One material, one light, black. Fast cuts only at the end.
+SD01684|TECH|C|Y|pov|glow|mixed|energy|Speaker, armour, monster: 38 s of new ideas, speaker gone after 3 s.
+SD04734|STORY|N|Y|||||Person in a mall.
+SD04282|APP|A|N|multi|soft|built sets|character|Blue ball mascot in five jobs, then an army of them, then address. Same face, new costume explains many uses.
+SD04241|BEV|A|N|push|hard|real wood|none|Paper cup with a branch of tiny doughnuts, bean turning, small words with hours. Quiet top-side light, one bean as bridge, text on black.
+SD03946|FASH|B|Y|multi|edge|dark real|none|Film shown over its own board of 12 frames: proves that board to film works for cycling, dark blue and low sun.
+SD03722|BEAU|A|Y|multi|soft|white marble|none|Lab glass, metal ball, tool macro, on cheek, on marble, glow. Rose gold only colour. Board of frames kept order.
+SD01249|STORY|N|Y|||||Portrait in a car.
+SD00061|AUTO|B|Y|follow|soft|cg hall|none|Wrist call, car comes, wheel macro, drift. Watch and car fight for hero.
+SD01151|AUTO|C|N|multi|soft|mixed|none|Seven cars in 10 s, none remembered.
+SD09850|FASH|R|N|||||Already in the first study (HH09850).
+SD09849|TECH|C|N|multi|glow|cg colour|flare|Shape changes, colours change, rays over the mark. No one learns what it is.
+SD09793|FOOD|B|Y|push|warm|real kitchen|action|Camera walks through the kitchen to the box being put down in front of us. Name printed twice.
+SD09771|FASH|B|Y|lock|edge|real gym|text|Low view between the rings, words behind the arms. Borrowed famous slogan: never do that.
+SD09613|TECH|R|N|||||Already in the first study (HH09613).
+SD09749|TECH|B|N|turn|glow|colour-to-dark|snap|Loud colour while turning, then black and still: calm end after noise works.
+SD09657|FOOD|B|Y|multi|warm|real kitchen|none|Hand-over then a box logo held for 2.4 s, food hidden. Open box beside it would sell.
+SD09513|TECH|B|N|multi|glow|colour-to-dark|light|Stage, colour, macro of metal with drops and a warm mark. Only the last part looks premium.
+SD09413|TECH|C|N|turn|glow|colour-to-dark|light|Three different devices in one film.
+SD10045|APP|A|N|lock|soft|mixed|micro|Four banners each with one small moving thing: gloss, clouds, yolk, line. Text stays right because only one part moves.
+SD09893|FOOD|A|Y|multi|back|dark real|smoke|Smoke and beams, chef, black box slides to lens with a warm lit mark. Dark box plus one lit mark is a strong pack moment.
+SD09457|FOOD|R|Y|||||Already in the first study (HH09457).
+SD08105|APP|R|Y|||||Repeat of SD01289.
+SD09935|HOME|A|N|lock|edge|grey|smoke|Smoke pulled along the slots from below, then the clean panel with lights. Smoke direction is the whole demo.
+SD09890|FOOD|B|Y|multi|warm|real bar|surprise|Serious dinner, snack bag appears with his head behind. Contrast joke; pack arrives in last 0.6 s.
+SD09998|APP|C|N|lock|flat|colour|none|50 s of a web page on a gradient. Zoom to one feature at a time.
+SD09926|TECH|A|N|orbit|edge|dark|light|Tablet is a thin outline, the screen wakes, camera falls to a side view that shows thinness. Outline, face, edge.
+SD09557|FOOD|R|Y|||||Already in the first study (HH09557).
+SD08556|JEWL|A|N|lock|warm|dark|build|Sand turns, gears rise, case closes, dust falls, front view still. Sand and rose gold share one colour. Watch face complete for 2 s.
+SD08535|FOOD|R|Y|||||Repeat of SD00710.
+SD09865|APP|A|N|lock|glow|dark|particles|Burst breaks to pieces and the pieces become the mark, dust gone at the end. Pieces already have the shape of the mark.
+SD09683|TECH|B|N|orbit|edge|dark|light|Back, face, edge in 3 s. Ends cropped.
+SD09529|APP|A|N|multi|glow|dark|particles|Warm burst, then cold steel plates fly in and lock. Warm to cold marks the switch from energy to brand.
+SD09463|HOME|R|N|||||Already in the first study (HH09463).
+SD09429|APP|B|N|lock|glow|dark|particles|Same burst idea with bokeh, slower to read.
+SD09931|FOOD|A|Y|lock|warm|real bar|surprise|One shot: serious stare, crisp bag rises from under the table. No cut makes the joke dry and strong.
+SD09899|HOME|A|N|multi|back|dark-to-light real|smoke|Storm clouds in the kitchen, smoke pulled in, then a clear bright room. Dirty air as weather, clear by the end.
+SD09861|FASH|A|N|multi|back|cg sky|change|Feather, swan, jacket in the same sky and place. Material story with a turn at the same position; text at the end covers the jacket.
+SD09799|HOME|A|N|follow|soft|real|smoke|Follow the steam up from the pan into the hood, name at rest. One move explains use: source, path, product.
+SD09554|FOOD|B|Y|multi|warm|real bar|surprise|Neon street opener adds nothing; the bag reveal behind wet glass is good.
+SD10001|STORY|N|Y|||||Course seller talk.
+SD08540|TECH|B|Y|multi|soft|real market|talk|Host at a market gate, watch tapped close at 5.6 s, host. Place proves the low price; real close-up is only 3 s.
+SD05043|HOME|B|Y|push|flat|real room|talk|Bottle beside the face and just as tall all the time: right size for a presenter. Nothing is shown about what it does.
+SD08472|TECH|R|Y|||||Repeat of SD01684.
+SD04684|STORY|N|Y|||||Street joke.
+SD01710|FASH|A|Y|multi|edge|bw-to-colour|change|Black and white dress through the ages, spotlight silhouette, then colour, neon and red lips. Colour arrives at 60% as the turn.
+SD03972|FASH|B|Y|multi|warm|real street|none|Board of frames under the film; suit colour repeats on the bus and shop. Keep the board off screen.
+SD00840|FOOD|B|Y|lock|soft|real shop|talk|Bowl stays large in the lower half, one macro in the middle. Food twice as large as the face would be better.
+SD03794|AUTO|A|N|follow|glow|real night|smoke|Silver car waits, turns, slides out past lens in one take, wet road mirrors neon. Leaves an empty street: end on the car.
+SD03476|BEV|A|N|multi|warm|cg autumn|surprise|Empty machine, sad boy, cans burst out, one rolls to him, sip. Orange world equals drink; empty then plenty.
+SD10635|STORY|B|Y|multi|warm|real city|day|One man's day in a high flat; car from above and small time stamps link it. No product owns it.
+SD09790|FOOD|A|Y|lock|warm|real restaurant|swap|Serious man, then a snack bag shoved at the lens fills the frame. One joke, pack huge at the end.
+SD09563|HOME|A|N|push|low|real night|smoke|From the dark tower through the window to the hood: steam is drawn in, then clear air. Camera ends on the product.
+SD09518|TECH|A|N|multi|edge|cg dark|reveal|Black slab under blue beams, screen wakes, then one corner. Shape, screen, edge: three truths.
+SD09649|FOOD|A|N|push|soft|cg sky|change|Cloud in a plane window becomes an ice cream in one move. Same position and size hide the change.
+SD08993|APP|A|N|push|flat|graphic|type|Real interface cards on glass, one button and one number enlarged, then the name.
+SD08902|TECH|B|Y|multi|soft|studio grey|none|Bright white opening then grey studio; model leads and the headphone is clear in only one shot. Add a second product close-up.
+SD08808|TECH|A|Y|multi|warm|real restaurant|surprise|A ring box moment opens on earbuds. Case close-up in the middle, one ear close-up to finish.
+SD08558|BEAU|B|Y|multi|soft|real bathroom|demo|Tired, foam, rinse, clear, tube. Clear order but the dull-to-bright skin claim is made with lighting.
+SD07849|FOOD|B|N|multi|soft|cg street|character|Burger fights pizza. Fun, but the loser on the floor makes one of the foods unappetising.
+SD09637|BEV|C|N|pull|warm|real cafe|none|Starts on cup and steam, ends on a wide cafe where the cup is gone. Reverse the order.
+SD09318|TECH|B|N|orbit|soft|studio pale|reveal|Tablet turns from face to thin edge, logo holds. Ends on the weakest view with the screen foreshortened.
+SD09248|APP|B|Y|multi|soft|real sea|surprise|Old explorer uses a map app. Good idea, but the last frame is empty sea with no phone.
+SD09064|TECH|B|N|multi|edge|studio dark|reveal|Edge light draws the phone, then back, then name. Letters on the macro are broken: keep text out of macros.
+SD10969|HOME|A|Y|multi|soft|real kitchen|hand|Coffee machine through grind, press, pour, milk, sip in 30 s. Each shot is the next cause. Fades to black with no machine at the end.
+SD10760|BEAU|B|N|multi|warm|real vanity|character|Cat does a skincare routine, jar close-up second. Test bars at the end break the mood.
+SD10370|STORY|N|N|push|glow|graphic|logo|Off topic logo crack.
+SD09930|AUTO|C|N|multi|glow|cg|none|Three places in 3 s and the car changes its face between them. Lock one car reference.
+SD09858|AUTO|C|N|multi|soft|cg|none|Car gets smaller in each of three shots. Size should grow or stay.
+SD09810|STORY|N|N|multi|glow|cg|none|Off topic action scene.
+SD09765|STORY|N|N|push|glow|graphic|logo|Logo burst only, no product.
+SD09758|AUTO|B|N|multi|warm|real road|match|Driver's view held through city, forest, coast. Fixed view joins places, but the car is never seen.
+SD09754|TECH|B|N|orbit|edge|real desk|reveal|Back flips to a lit screen on a stone desk; the swing crops the tablet at the end.
+SD08561|AUTO|A|Y|multi|warm|real road|story|Hands, wheel, rain, dune, door with child, home from above. The car is the thread and the reason arrives late.
+SD08548|FOOD|A|N|multi|warm|real plate|liquid|Texture, syrup, bite, inside, then whole shape from above. The shape is withheld until the last shot.
+SD07672|FOOD|A|N|multi|soft|drawn|making|Drawn prawn tempura: prepare, coat, fry, cut, plate. Eleven fast cuts work since each is one action.
+SD05186|FOOD|A|N|multi|warm|drawn|making|Drawn takoyaki in sixteen cuts, all macro, whole plate last. Top-down for filling, side for sauce.
+SD10218|FOOD|A|N|multi|warm|real wood|hand|Box, wrapper, tear, bar, break, inside. Hands only. Thumbs up at the end adds nothing: end on the broken bar.
+SD10036|STORY|C|Y|multi|glow|real fair|type|Sale poster with several badges, list and spin. Nothing can be read in time.
+SD09843|BEV|B|N|multi|soft|cg|character|Painted figure steals a sip, can alone at the end. Good joke, too many worlds in 3 s.
+SD09833|FOOD|C|N|push|glow|cg space|making|Glowing figure pours sweets among planets; food looks like marbles.
+SD09507|BEV|A|N|multi|edge|cg gallery|character|One painting, one theft, one satisfied face, can on black. Same idea as SD09843 but one place, so clearer.
+SD08544|AUTO|A|Y|multi|warm|real garage|hand|Hand on wet bonnet, cloth on chrome, wheel, dials, whole car in mist. Touch first, whole last.
+SD00222|STORY|N|N|lock|flat|graphic|match|Off topic shape study; useful only as proof that one centred shape can carry many changes.
+SD04116|HOME|B|Y|multi|soft|real flat|day|Smart home through a day; even light and one palette, but no single product.
+SD03147|AUTO|A|N|multi|edge|cg factory|making|Cell, pack, body, robots, finished car, road. Blue sparks thread it; car stays white throughout.
+SD03009|FOOD|A|Y|multi|low|real kitchen|making|Dark, one flame, hands, sauce, plate in front of the chef in shadow. Plate holds the only light.
+SD02555|AUTO|A|Y|multi|warm|real beach|change|Van becomes a friendly robot, passenger inside its head. Pastel colour never changes, so it is still the same van.
+SD02109|AUTO|C|N|follow|warm|cg game|none|Game look with changing dials and invented signs. Car seen from behind only.
+SD02105|HOME|A|N|lock|soft|real plot|making|House builds itself from one fixed view with one sky. The fixed frame makes it believable.
+SD02104|AUTO|A|N|multi|glow|real night|parts|Engine, scissor door, cabin, side, whole in one neon street. White car keeps its shape against pink.
+SD01923|BEAU|B|Y|pull|hard|real bathroom|match|Face glitter turns the morning into a party and back in one take. No product visible.
+SD01204|STORY|N|Y|multi|back|real field|none|Wedding film, off topic; cloth lit from behind is the useful part.
+SD00737|HOME|A|N|orbit|soft|graphic|change|Floor plan rises into walls, roof, then real garden. One object kept centred through every state.
+SD00475|JEWL|A|N|multi|edge|cg space|parts|Movement, press test, wrist, launch, moon boot, watch. Every shot proves one claim. Real history needs permission and true facts.
+SD00281|HOME|B|Y|multi|warm|real bathroom|none|Bath from three heights in one warm light; ends on the face not the bath.
+SD00199|FOOD|C|Y|multi|soft|real street|story|Nineteen cuts about delivery and the food is never opened.
+SD00094|AUTO|B|Y|multi|warm|cg ruin|story|One amber world, hands and wheel. Ends on a frightened face not the car.
+SD00042|HOME|A|N|multi|edge|cg space|demo|Pocket knife does three jobs in space, hand only. Wrong place makes ordinary uses interesting.
+SD04907|TECH|C|Y|multi|glow|cg|change|Speaker opens the film then vanishes for 30 s of armour. The product must return.
+SD09058|TECH|A|N|lock|hard|real street|parts|Phone drops, bursts to parts, returns whole. Fixed camera, one action and its reverse; same place for start and end.
+SD08567|STORY|N|Y|multi|glow|graphic|none|Side by side model test of a show trailer, off topic.
+SD08562|UGC|B|Y|lock|soft|real bathroom|talk|One take, bottle beside the face the whole time, nothing else. Steady, though 15 s with no texture shot is long.
+SD02025|FOOD|B|N|push|soft|real city|scale|From space down to a cafe table in one fall. The burger is small in the last frame: go one step nearer.
+SD10007|STORY|N|Y|lock|glow|screen|talk|Fourteen minute screen tutorial, off topic.
+SD09984|APP|C|N|lock|flat|screen|demo|Fifty seconds of scrolling a page inside a frame. Enlarge one feature instead.
+SD08396|AUTO|A|N|follow|soft|real street|parts|Key card lands, chassis rolls, body builds, truck parks in one street. Small object becomes the big one.
+SD05029|SHOE|B|Y|multi|soft|real street|type|Shoe, face, eye, run, slogan. Strong crops, but the shoe leaves after two seconds.
+SD10065|AUTO|A|N|lock|edge|studio dark|making|Engine, chassis, doors, whole car in 5 s on one dark stage. Subject stays centred while parts join.
+SD02279|APP|B|Y|multi|warm|real office|type|Service sold by what disappears: empty inbox, calm desk. Final wall of small pictures is too busy.
+SD00388|TECH|B|Y|multi|soft|studio pale|change|Cloth hides its wearer, empty plinth, one word. Clean, though the product ends invisible.
+SD11897|APP|B|Y|lock|warm|real park|talk|Presenter walks away and comes back in one take, big captions. App itself is not shown.
+SD10810|HOME|B|Y|multi|warm|real house|day|Family enters, points, walks into sun. The house is the light, but smiling family is common.

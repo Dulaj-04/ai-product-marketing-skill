@@ -1,0 +1,523 @@
+s0 NNNNNCCCCCCCCPCFFFFCCCCPNCCCHCCCCCCANCCC
+v0 FNHFFFFFPFCCPPPPANPAPAHFFFFFFFAFAAAFFPFFFF
+# s5 viewer problem typed over a stitched clip, host cut-out in front, then the exact screen: problem to fix in one frame
+# s15 same opening line "Watch me turn X into Y" across a creator series, ends on the made thing
+# s23 product as light: laptop lids turned into handmade glass and light objects, split screen process vs result
+# s35 one flat illustrated tree bends under a hanging appliance, only wish text changes: cheap repeatable series
+# v2 foldable: white void, two hands only, three states of one object; no set needed
+# v5 toy monster and phone share one warm light: a character shows the battery claim
+# v8 performers in black void then the same burst inside the screen: match real action to product
+# v15 old TV, new TV, empty spotlight: teaser holds back the new product
+# v18 white set, two words beside the product, product changes size and side
+# v20 storage full as a red barrier in a city, car passes when fixed: spec turned into an obstacle
+# v36 design film matches product colour to car, room and light
+# v37 colour-matched set, flat lay, then thin edge profile: three different truths about one shape
+s40 PCHFCCCAPPCNPFAPCHCFCHFFFFCFFCFAFFPFCFNC
+s80 NCNNNNNNNNNNPNNNCCCCCNCCNNNNNNNNNNNNNNNN
+v42 FNCPPFAFFFFFNHHNNPFNNNNCFCCCCCFNCFCFCFFFFP
+v84 FFFFFFAAFFFFHHPHHPHCHHPPHFFFAFAFFNFFFFNNFF
+# s40 same stand and framing, three rooms and three big verbs (Watch, Play, Relax): one position, changing use
+# s43 famous ring scene language "light as a feather, thin as a blade" then phone floating in black
+# s47 fake magazine cover: pet models the tag, only accessories change
+# s49 "Where's my key?" then objects buried in sand get tagged: question, then full answer in one flat lay
+# s52 four stacked strips run together: phone charge against shower, coffee and door. Time claim shown by real chores
+# s55 fold viewed as a symmetrical mountain shape, fabric screen echoes product colour
+# s62 colour launch: product alone on matching stone, then the same colour in wardrobe
+# s69 dog's day as timestamped security clips: product seen only through its picture
+# s92 dark grey gradient, one rim light, case then bud then port: three macros, no copy
+# v46 exploded view: inner parts float apart in line on one axis, then macro of the driver
+# v55 old and new sensor side by side in identical scene and time: strongest proof format
+# v83 speaker on a wood block, big orange type above and below, never across the logo
+# v86 whole house as a cutaway model to explain an invisible wireless feature
+# v98 transparent version of the machine shows the part that does the work
+# v99 identical stains on white tile before cleaning: problem made graphic and clean
+# v107 product repeated into an army, symmetrical hall: scale from copies
+# v112 toy-scale workshop builds the shoe: craft story in miniature
+s120 NNNNNNNNNPNNNNNNNNNNNNNNHNNNFNNNNNCNAAFF
+s160 FFFFFFFFFFFFCCCHFNNCNNHFFCFFFFPFHPCCHCCP
+s200 FCPPPFFCPFFFFPAFFPFNNAFFPFFFFACNFFCNNNNN
+v126 FAFCFFPFPPFFFFCFFFFFFFFNFFFFPPPNNPNNNPPPNN
+v168 NNPNFFNNANPPNNFFAPPPPNPAPHPPPPPNHHHHHHFFFF
+# s129 old product filling the frame edge to edge, logo locked in the same place while products change under it
+# s144 store shelf ASMR with fingertips: the shop becomes the texture shot
+# s160 one shoot cut into about 12 versions: opening gesture and end card change, footage does not
+# s175 fake shown beside real: warning format teaches how to recognise the genuine product
+# s182 hands build a paper vision board under one spotlight, then real product lands on it
+# s190 stop-motion parts jump out of a stocking on one olive colour: cheap, clear, seasonal
+# s202 same spec film assets recut for different claims
+# s204 glass-clear machine lit yellow, water on black, tiny full product at the end
+# s208 white void, one small object, then shoe, then asterisk line: joke lives in the empty space
+# s213 near-black car outline, five red lights, white-out: reveal borrowed from a race start
+# s217 paragraph types itself while a black cat walks and becomes the shoe: story in one frame
+# s224 technical labels build around the shoe one by one
+# v132 shoe returns to the same position after one macro: closed loop on white
+# v134 shoe under factory sparks: making shown as spectacle
+# v154 raw gold blocks, one crown, then lume in darkness: three states of light
+# v155 metal bars become the numeral shape, then the watch: component to whole
+# v163 colour variants filmed with the same camera path; only sky and sea colour change
+# v178 tiny mascots work around a still, sharp watch: play around the product, never on it
+# v179 dial changes three times while watch and character stay fixed: perfect variant format
+# v194 real zebra pattern matches carved panel then jewel: shape echo across three materials
+# v198 jewel animal moves through a marble and water set made of its own colour
+# v205 drawing, dial parts in a grid, finished watch in hand: idea to object in three beats
+# weak v163: three almost identical wide shots, too little change for the length
+s240 NNNNCHFNHNNHCNHNNHNHFFFFACFFPCFNFPFFNFNN
+s280 FFFFNNCCNPCCFCCNCCCFCCPCHCHPNNHNNPNNNNNP
+s320 PPNPNNNPNNNNNPNPNNPNNNNNNNPPPPNNNNPNNNNN
+s360 PPPNNNNNNNNNNFFNCPPPPFFPHPNPPFFNFFFFFHHH
+v210 NNNFNNPFFPPNNFFFFFPNNNNNNNCFCCFCNFANFCHCFF
+v252 FFFFCFFFFPFCHFFFPNCFFCFCCCCCCNFCFCHFFNFFFF
+# s245 gift-guide clips on one grey concrete set: gloved hand turns shoe, one label at a time
+# s251 giant hand picks shoes from tiny people: scale trick explains "up close"
+# s268 three macros only, one short benefit word on each, logo at end
+# s273 finished shoe slides into its own sketch notebook
+# s289 boots laid on matching shirts, same overhead frame, hard swaps: catalogue as rhythm
+# s302 shoe wrapped in blue flame on black, macro of weave inside flame: effect follows product edge
+# s306 three boots held at one height, name above each: clean comparison
+# s307 shoe found in a sink of dishes: a funny wrong place makes people ask why
+# s320 numeral macro, hero angle, then full watch small in space: scale steps macro to whole
+# s323 hand turned into a compass-like macro, orange as the only colour
+# s338 festive line: pure red ground, watch crop, half, full. Season from colour only, no props
+# s349 light opens from black, reveals bezel, returns to black: seamless loop
+# s361 three strap and metal variants morph in the same position on pale grey
+# weak s362: same watch, same framing, no visible change across the film
+# s377 cub nudges open boxes in snow: animal brings the action, box stays still
+# s387 numbers of parts (114, 171, 200+) appear while the parts gather: craft made countable
+# s388 bracelet winds through giant letters that spell its name
+# s397 maker's hand gives scale: opening mouth, moving joints
+# v216 necklace, real butterfly, then archive cards on wall: source then object
+# v228 snow mountain, archive car photo, bottle: destination told in three images
+# v251 before, half, after repeated with the same face and light
+# v264 hotel bell, tray and red desk turn a gift set into room service
+# v268 tray fills with red boxes at each bell ring: one action multiplies the offer
+# v272 sea rock, spray on skin, bottle on wet sand: scent told by place
+# v286 dropper over an open white bottle, texture contradiction in words "rich cream / feels like serum"
+s400 NNNPFFFNNPFFFFFFFFFPPFFFFPPPPFFFFHNHFNNN
+s440 NNNNNNFHNPFPFPPCCHCFCCPFFPPFPFPPPFNHFNPF
+s480 CCHHHCCCHCPHNHPPCCHCCCCCPHCFHCCHCCHPPPHH
+s520 PCPPCCFPFFHCCHHCCCCCFFFFCCCCHCPHCCCPHCCC
+v294 NFFNAAHHHHHCHNNFFFFPFPFPFPPFFFFFFFFFFFFCCF
+v336 FPFFPPHPFFFFFPPPPPNNNAAFFFFFFFFFFFNPPPPFFF
+# s403 ink drawing, stone and drawn ribbon on paper: jewel completes the illustration
+# s419 necklace circles the gift box, ribbon moves, nothing else: one brand colour for all
+# s420 bracelet, two facing silhouettes cut from the padlock shape, city: brand shape becomes set
+# s425 ribbon rises like smoke and ties into the ring: fabric tells the name of the product
+# s427 two pale sculpted hands suspend a ring on threads: hands as set design, not models
+# s428 curve macro, cut-through, mist: whole film in one brand colour
+# s435 molten glass drop, archive bottles, finished bottle on white
+# s447 bottle on white, amber liquid is the only colour in frame
+# s449 snow scene, label macro through amber, stopper against blue: warm product in cold world
+# s451 bottle turned so large it becomes abstract colour, only name readable
+# s454 cabinet doors with logo open, two bottles in shadow, close: door as start and end
+# s457 coin-slot style jar opening, patch pulled out: satisfying mechanism is the hook
+# s462 laser line engraves the glass name: making the label is the reveal
+# s466 split screen, product above and ingredient below, colours matched
+# s471 products burst from a shopping bag over a famous building: place plus store in one image
+# s472 pink airport: luggage belt, plane and clouds all in product colour, launch as travel
+# s478 fruit flicked on white table, no product: flavour teaser
+# s488 pears painted on the jar beside real pears
+# s490 factory line with a joke caption "me and the squad stepping out"
+# s494 blanket texture, bottle macro, knife of colour: teaser from textures
+# s504 drawer packed with product, top light: abundance shot
+# s511 three products over three swatches in same order
+# s516 lid lifts off on dark red velvet, white cream swirl is brightest point
+# s523 gift boxes build a tree tier by tier on a stage
+# s555 bathroom shelf in frosted light, things change place in stop motion
+# v295 coffee drop crown, dark green silhouette, two-word end card in six seconds
+# v313 bar bursts to cherry pieces then reforms with name, one pink sky: impact, ingredients, name
+# v320 almond bar pressed in its own chocolate sheet: background made of the product
+# v332 rival's mascot in a taste test: conflict in one image
+# v340 split white hardware and ketchup drip; triple repeat of the same pour
+# v342 label side shown first, "read our fine print": ordinary pack detail becomes the hook
+# v349 beer-keg reveal: product filmed in another category's visual language
+# v350 "nowhere to put the ketchup": irritation, empty space, new pack
+# v351 same shape found in fries boxes across cities: evidence montage
+# v353 question with a chip in the hand, pour macro, new jar
+# v371 empty cup, toppings fall, finished pair on clean pink: same camera height throughout
+# v372 variants line up in a diagonal with their own colours
+# weak v364: crowded green texture and many labels make the cookie pack hard to read
+# weak s550: many-panel mosaic in the same reds, no clear subject
+s560 HCHCCCFCCCHHHCHCCFCCHNHCNHPHFHPFFFFFFFFA
+s600 FFFPFPFPPHHFFFFFFFFFHHCHNHNNHFFHCNNNNHPF
+s640 PHPCFAHFCCHPFCHFFFCCCCAHHHHFFFFFFHCCCCCN
+s680 NCCCCCCCCHCCACCACCCCPNNNNNNNNNNNNNNNFNNN
+v378 PPPPPFNFNFFPAFFFFPFFFFFAAFFHCFNNNNNNPPNPPN
+v420 NNPFPNFCFFFFCCCCCCCCCFFFFFNPNFFPFPFNFFCHFN
+# s560 hand slides one more matching bottle into the row for each pairing line
+# s562 three small bottles become one big one: size news without a number
+# s566 staff member dressed as a gift box in the street; s577 same costume being ignored: one prop, several jokes
+# s580 product placed over game footage with "mission passed"
+# s585 capsules ride a small ferris rack; hand takes one
+# s587 three colour worlds of the same gift, each fully matched
+# s591 door sign changed to "Please Disturb": one word changed in a known phrase
+# s597 fake incoming call from the ambassador, end card with two words
+# s601 empty office on blue, then crowd on orange: before and after through colour
+# s607 machine, crema layer, app: three-part system in same tan world
+# s614 crunch of face, bar cracking in its own chocolate, reaction: bite, proof, pleasure in six seconds
+# s620 someone had to say it; tub, scoop, spoon macro in a steel bowl
+# s623 bar design matched to real pink and purple clouds
+# s628 POV line and freezer drawer opening onto wrapped bars
+# s637 cola served in fine china: high and low culture clash
+# s638 can hung on tree and "tree's looking thirsty": object personified by a caption
+# s639 cans in wool hats watching a piano: product as audience
+# s640 cans cooked in a pan as "signature dish"
+# s641 two glasses labelled Me and You, unequal pour: story with hands and labels only
+# s645 "pause to see what you're sipping": fast loop makes viewers stop and replay
+# s646 foil tray opens to reveal cans rather than food
+# s650 can opening as a "perfect white noise machine": sound becomes the benefit
+# s651 fake premium wording "free range Pepsi" over plain pour
+# s662 finger on logo, logos turn to numbers, answer in caption: touch game
+# s663 same fryer, plate and sauce order for a new team weekly: recipe series, ends asking what next
+# s668 ketchup packet used as a football red card
+# s672 "food stylists have tricks... one thing they can't fake": myth-bust opener
+# s689 cookie steeped as a tea bag: wrong use, clear pun
+# s692 giant cookie flown over a real landmark
+# s700 small hot-pepper puppet carries a spicy launch
+# s701 confession booth: same red frame for 17 people; consistent, but product absent
+# v382 empty yellow retro play place: nostalgia through set only
+# v389 three burgers same angle, name labels, then all in a row
+# v391 price shown first and last around one bite
+# v414 car hidden in backlight, name inside a translucent engine, then lit reveal in same place
+# v417 white car on grey, three-quarter, open door, small in frame: form without effects
+# v418 red tail-light line, single headlight, name: teaser from light alone
+# v431 model, front face, tiny car in huge place: person, detail, scale
+# v447 plain grey yard, car simply changes angle; clear but no idea (weak)
+# v451 exhaust and rear light close, black, badge: show the part that makes the sound
+s720 NNNNPNHPHCPPAHHFCCPFPPPNFHPPHFFFHHNNNCHH
+s760 CHPHCPHHHAPHCCHCPHPPNPNNPPNPPPPPPPPPPPPP
+s800 PPPPPPPPCCFCCCCCPCCPPCACPPPPPNPPCCPPPCPC
+s840 FPPPPHACFPAPPPPCPPPPPPPPPPPPPPHPPHPFPFPP
+v462 PPFNNFFFNNNFFCFFFFFFFHFFNFPPPPFNFNFFFNFFFF
+v504 FFNFFFFFFFNNNFFFHFFNNNPPNFNPPNPFAAHHFFPFFP
+# s724 cup spins in place, drink changes at each turn, name above: best menu loop
+# s726 one hand dips each fry in a row of sauces: slow sweep, one line of humour
+# s728 film-credit typography under a held burger
+# s731 empty cup, blue fill, cream top, one locked camera: fill as story
+# s732 toy silhouettes over the cup: guess who
+# s738 normal tray changes into film-themed tray from the same angle
+# s745 wrapped burgers placed on a home grill: absurd shortcut
+# s746 burger as a cure for self-diagnosis, still frame with a strong caption
+# s762 rates places to put a cup on a plane, score each: tiny problem, ranked answers
+# s765 whipped cream cup gets a cookie topping, "best dressed at the party"
+# s770 bear cake pop focused in a real forest as "bear spotted": scale joke with one prop
+# s776 drinks lined up at a fireplace, camera slides along
+# s781 far, near, away: a three-distance car film works without story
+# s786 empty track, green light, car as blur: waiting creates speed
+# s789 car in sunset, badge, view from inside the cabin
+# s801 car small under birds and red sky; quiet scale
+# s804 car in snow, open door spills gift boxes
+# s831 wish list text over three cars
+# s850 pencil line drawing fills with colour and fog to become the car
+# s851 full car, then tiny model by its wheel: scale surprise
+# s854 three generations in the same frame, place and angle, year below: heritage in seconds
+# s856 dark detail, top view, side view in one studio, pink and blue light
+# s861 sewing machines embroider seat: process with own rhythm
+# s864 engine cover fills vertical frame with live figures, then car: data over texture
+# s873 spray, masked parts, finished colour
+# s878 focus ring turns blur to sharp hood: camera itself is the reveal
+# v462 ring, boot and cup sit in a mossy forest like small creatures; no people needed
+# v463 boot walks alone through the forest: product behaves as a character
+# v488 spiral stair to trunk on rooftop at sunset: shape first, product second
+# v490 clock face to trunk in an empty square: place gives age
+# v518 drawn animals move real shoes and bags: mixed media holds product real
+# v526 whole kitchen, one front, logo: calm catalogue, slow but clear
+# v534 variants repeat identical camera path so shoppers can compare
+# v539 plain brown set, hand touches lamp and light fills it: instruction can still be beautiful
+# v542 roller in water, robot climbing a threshold: claims proved by obstacles
+# v545 bands in fan shape on white; many colours, still tidy because spacing is even
+# weak s743: footage has almost no product; caption carries everything
+# weak v489: long view and copy, trunk appears late
+s880 FPPHANNPAAPAHAAANNNNNNAAAAANNNNNNNNNNNFF
+s920 FPFFFFFFFFFFFFNFFFFFNFFFPNNNNNNNNFFFFFFF
+s960 FFPPHNFFPFFFPFPNFPNPFFFFFNNNNNNNNNNNNNNN
+s1000 NNNNNNNNNNNNAPAAPPPPPPPFPCCCCCCCPPPPPPNH
+v546 PFPPFPFPCFNNNNNPNNNNFNNFNFFAFFFFFFCFFFFCCC
+v588 CHHHHNCHHHHHPNFPHHPFAPPCAFCNNNFFFFFPCCCCCA
+# s882 real leaves lie over the printed scarf until fabric and garden merge
+# s883 hands carve the product story in wood shavings; s892 tiny carved shopfront lit from inside
+# s886 translucent coloured horses packed into the frame: candy-like material close-up
+# s887 pencil, wooden headphone, orange paper disc: product recreated by hand
+# s890 bracelet suspended in a clear coloured block, light passes through
+# s904 fluffy letter with eyes in grass: brand initial as creature
+# s921 trunk pattern, lock macro, name tag: race cue comes from a checker line only
+# s933 water hits a coat, person still: material claim shown as one freeze
+# s944 flower then deep red translucent form: scent as colour and matter
+# s960 phone screen acts as a magnifier over an outfit, zooming to bag then shoe
+# s962 shoes tied with ribbon on deep red
+# s963 product built from cut photo tiles on white paper
+# s964 cake decorated like the brand's pattern, finished by hand
+# s968 rail, knit front, then stitch macro: distance tells texture
+# s969 body split in two rows, tops and bottoms swap like slots
+# s977 three rows of shoes slide in opposite directions: whole range in one loop
+# s979 bag on stool, side macro, bag in second colour on lilac
+# s1013 same phone, same hand, screen darkens at an angle: privacy shown by moving only one thing
+# s1015 fixed phone back, content changes in the small screen
+# s1016 grey wrap off, screen glows red in the dark, pull back
+# s1017 real or generated animal, then the same animal on the phone: scene to screen in three beats
+# s1019 red liquid and phones move through a white factory: colour made as an ingredient
+# s1021 white phone stays, world behind matches the picture on its screen
+# s1024 one frame, country name changes: localised launch from one layout
+# s1032 single-spec cards, one spec each; clear but static and small text (weak as film)
+# s1036 real drop machine beside live phone: test rig gives proof
+# s1038 "how many Santas can you spot": counting game makes people rewatch the product's footage
+# s1039 mystery pouch opened to show drone, then folded into candy scene
+# v548 two gold curves turn like a sculpture on white, then drop in the case
+# v549 thin edge line in black, corner, then all colours on white: dark tease, bright answer
+# v553 mountain, car small in the mist, tent roof opens in the same frame
+# v572 line drawing, product with balloons, product and drawing together
+# v595 split screen: what camera sees on left, how it is moved on right: ideal demo layout
+# v606 chair alone on a rocky shore facing a giant creature: ordinary object in an epic place
+# v609 green light runs along the earphone wire, words appear beside
+# v610 black outline, controller lit from both sides, logo
+# v618 person with a product head walks through nature: mascot made from product box
+# v623 red dot, curved edge in darkness, mark: three frames enough for a colour launch
+# v626 two lab coats on flat blue, everyday objects tested: dry comedy with fixed set and palette
+s1040 OOOPOOOOOOOOOOOOPAOOOOHOCOOOOOHOHCOOOOCO
+s1080 OOOHPOHHOOPPPPPPPPPCPFFFCCCCCCCFPFCCPCCP
+s1120 APACHCNCCCCCNFCCNCNNCHFCHAHHHHHHFPPHPPPF
+s1160 FFFAFFFFPFFFPPNNFPNNNCCFCFHFFHHHHHCHCPHF
+s1200 FFHF
+v630 FPFFFAFFFFFFFPPAAFPFFCCC
+# s1056 white camera filmed in extreme shallow focus as it turns to face viewer: device looks alive
+# s1057 bird head moves above, camera gimbal copies below: animal comparison explains stabiliser
+# s1062 same action, phone sound then product microphone: side by side proof
+# s1071 "rear-mounted camera, this": device placement first, result second
+# s1079 fake plane window made at a desk, reveal of trick: shows how, then result
+# s1086 case picked up, sticker character revealed on the front
+# s1090 grey background, two crops of the same product, bow version with name: cheap gift template, reused on many items
+# s1095 "Gifting mishap #008": pile of wrong gifts falls, right product answers
+# s1112 vibration drawn as contour lines around the device: invisible feature made visible
+# s1121 pause-the-video game with product cards
+# s1144 red digits run in macro, then whole player: detail holds mystery
+# s1146 overhead, black table, two hands, one line of instruction; five tutorials in one format
+# s1151 box contents laid into place from above, colour strip first
+# s1153 speaker wrapped by logo ribbon on dark red; s1154 same red, plain product: one set, several films
+# s1155 white-gloved hands tie ribbon around speaker, metal catches light
+# s1157 headphones hang on blue strap over pale ground, gently swing
+# s1165 light cone falls over speaker in black, then warm home: studio beauty then real room
+# s1166 round speaker is a moon in black, same position in a home: matched cut keeps shape and size
+# s1191 countdown clock for three-minute charge while hot chocolate is made: spec against a task
+# s1192 "how to not wake the baby": feature named by problem, not tech term
+# s1197 blue speaker, blue pool, blue towel; s1201 three colours in three matching worlds stacked
+# s1200 same walk across home shows time passing
+# v643 speaker low in frame as a dark horizon, slides on a table show ideas
+# v645 huge year numbers cut to products as geometric blocks: brand history in shape and colour
+# v648 black rack, rear sockets lit one row at a time, one spec per view
+s2000 PPPPPPPPFNFFNFHHHPPHFFFPPPPPPPHHPHPPFNPP
+s2080 HCPCCFFCFCFFCFCCCCCCCCCHCCCHHHCHCCHCHCCC
+s2120 PCACHHHHPPAHPCAANNNPFFFPNNNNNNNNNNNNNNNN
+s2160 NNNNCCAHPCFCHFPCCCFFFFFFFFFFFFFFHPHHPCHP
+s2200 PPCCPC
+# s2002 daisy replaces the round ear plate: circle to circle match cut
+# s2005 slot of light rises across metal, "the invisible, made visible"
+# s2028 gold leopard builds in relief on white
+# s2034 bottle seen straight down as an eye, then standing: angle switch hides what it is
+# s2040 step counter 30, 653, 789 rises as the watch becomes whole
+# s2058 black and white archive, then amber bottle as first colour
+# s2071 chocolate sheet moves like cloth, then becomes the bar
+# s2072 one locked bar, chocolate falls from above and coats it, name appears: single action film
+# s2082 robot vacuum cut like a horror film: genre switch without changing footage
+# s2104 inner parts lit by red then macro with tweezers
+# s2116 blue drop on glass, dropper in bottle, puddle on white: colour and thickness prove texture
+# s2120 colour pour fills frame, then slides over bottle: texture first, pack second
+# s2129 candle flame lines up with brand line "flame grilled"
+# s2139 glasses float on pale green, hand shadow passes: lightness shown with shadow
+# s2143 one shoe top view, light angle alone changes
+# s2174 berries burst from pink lift, seen on security camera: product absent but flavour clear
+# s2198 drink labelled as perfume notes: top, heart, base
+# s2201 milk stream into black coffee, "forecast: heavy swirls"
+# s2204 dark, light and green grounds, pies same size: tidy menu grid
+s3040 CCFFFCCHCCHCHHCHPNPNFCHCCCCCCCCHCCCCCCCC
+s3160 FCPPFFFFPCPCHPPCCCHFFFFHCCCHHCHPHHHCHPFC
+# s3002 plate, folded napkin gift, chandelier: product as part of a table ritual, overhead symmetry
+# s3014 armour figure holds the bottle: one odd prop owns the film
+# s3019 paper forest and falling leaves around the candle, one amber palette: miniature set
+# s3021 lipsticks stacked tier by tier into a tree, white ground: product builds the symbol
+# s3034 three by three grid of packs changes pattern in place
+# s3039 one lipstick, cold grey, dead centre, shape morphs: least possible film
+# s3047 hard sun and hand shadow over handwritten swatches
+# s3058 pixel blocks hide the new colours: censored teaser
+# s3075 pink gel drips over amber light; product sound is the topic
+# s3085 overhead recipe with colour band top and bottom, labels by arrow: template series
+# s3098 search bar trims the tagline: two words and a rectangle
+# s3099 cut-open praline fixed in place on violet, filling changes per flavour, then full range: variant system, about eight films from one set
+# s3109 biscuit wall fills frame, then turns into the bar: ingredient texture to product
+# s3141 fixed header copy above, one action below; labelled "AI generated" on screen: a real brand labelling AI product film
+# s3145 kettle, spout macro, filter macro: pour is always backlit
+# s3162 product larger than letters, copy runs behind it: depth from type
+# s3170 beans, machine, two cups: input, tool, result
+# s3174 neon outlines of mixers over a dark counter fill in as colours: one outline, many variants
+# s3176 blender seen from above, colour vortex cold and hot: one split screen carries the spec
+# s3190 offer written in cocoa on foam; s3193 offer baked into pie crust: sales message made from the product's own material
+# s3188 right and wrong method in four panels
+s2040 HFNNFFFFHFFFFFFFFPPNFNFPHNPCNCCPPPPPPHNN
+s3000 FFPCFFPCFCFFFPPCFCCPPHFCCCCCNCCHCCPANHCP
+s3080 CPPCNHHHHHHHFFFFFFPPPFPPPPPPPPPFFFFFFCCC
+s3120 FFFFFFFFFFFFFFFFFFFFFHHPHHHHFFFFFFFFFFFF
+s3200 CFFFNCCCCCNFFFPFFFFFFFFFFNHNFFHCHPHPPHHH
+s3240 NFNHHHCCCCCCCCCCHCCCCCCCCCCAAANNNNNNNNNN
+s3280 NNPFHNPPFCNNPFFHFPHPPPPPAANPPPPPNNNNNNNN
+s3320 NNNNNNNNNNNNNNNNNNNNPNHHPFFFPFFPFNNFPPPP
+s3360 NPHHHHHHPHHHPHHPPHHPHHFCCCCFFHAHHPCCPAHP
+s3400 PCHNNNNNNNNNHNNNNNNNNNNNCHCCHHCHCCCCCCPN
+# s3212 brush upright against dark water, one benefit, same brush to end: seal badges crowd it (weak)
+# s3230 dial part stands on another machine's gauge: product hidden among its relatives
+# s3239 movement, dial macro, wrist; amber stage light gives music mood
+# s3243 watch movement on black, lit from low side: each metal edge separates
+# s3256 white gloves, black case, lume in darkness: three light states in one unboxing
+# s3267 tiny skier on snow which is watch parts; s3268 figure balances green boxes: miniature world, one white set
+# s3269 figure walks snow and leaves the logo as a track
+# s3286 watch on white with hard shadow; shadow gives the movement
+# s3295 arm with watch lifts a weight out of a locker: absurd single image
+# s3296 cat head in a black coat checks watch: portrait language used as a joke
+# s3300 torn paper hole frames each watch, colour of paper follows the watch
+# s3303 snowflake lands on dial: season enters at product scale
+# s3308 square dials change artwork on a fixed white watch
+# s3348 octagon box, ribbon, stone macro: box geometry organises whole film
+# s3351 necklace over blue stepped boxes; packaging becomes stage
+# s3368 card turns into pen on bare wood: simplest swap
+# s3372 bag on gifts, camera locked, push-in only
+# s3376 low side angle across pen and ink bottle, warm falloff
+# s3390 burger is bitten and becomes the watch, sauce splat shows date
+# s3392 magazine page turns; watch in print then real wrist
+# s3393 watch parts stacked in air on grey gradient: exploded view with clean spacing
+# s3396 watch upright on graphite gradient, name above, variants swap without moving
+# s3397 needle and lines as minimal poster animation: sound shown as line
+# s3438 wireframe to real earbud, one figure per card
+s3440 FCCCCHANFPNFFPFPFPPNNPNNNPPNNPFFPFFFPPNF
+s3480 PPFNFFPPPNNNNPPNPNNPNPPNNPNNACFAFAAAAFAA
+s3520 AHHFFCPNNCHCCCCCCHPFPFFPFFFNPFPCFPFNFHCN
+s3560 NNNNNNNNFNNPPCCHACCPFFPPCCFFFCFCFFFFFFFC
+s3600 F
+# s3445 paper model of the car built from cut campaign prints on a cutting mat
+# s3453 five colours in a row, camera height fixed; s3455 same bay, car colour swaps
+# s3466 car alone in black on ice-blue ground, gifts appear around, red inside: two-colour film
+# s3469 track line, car, single line drawing: road becomes drawing
+# s3472 straight top-down, red car on dark ground draws a circle: motion as graphic
+# s3476 headlight crop, high three-quarter, low three-quarter on grey: complete form in three angles
+# s3481 old and new model side-on in the same spot, year above
+# s3508 creatures carry the crate past on an orange set; s3513 same crate on a conveyor
+# s3514 can on dark wet soil, low lens, monster behind out of focus
+# s3521 drinks frozen into ice cube grid, then mixed: colour grid gives the recipe
+# s3526 bottle inside a cowboy boot, copper light: wrong container
+# s3538 fire on red, no product, four words: mood card
+# s3540 boots walk by themselves over gravel, straight down
+# s3543 syrup pours out of the boot and leaves the logo on a pancake: colour of material becomes food
+# s3550 sole macro, boot reflected on wet table before skyline
+# s3571 shoe revealed inside a butter-coloured fridge: name of colour turned into set
+# s3572 shoes hang in haze, sole writing readable
+# s3576 flat drawn world, real shoe flying through
+# s3583 black bag on black, edges only, then open: rim light then content
+
+# ROUND 2 lessons
+# n47 bottle, raw red mineral, bottle: material between two identical product views
+# n63 cherry macro on white then red bottle on the cherry's colour: ingredient hands its colour to the product
+# n64 black, silver diagonal box, full bottle: angle first, upright last
+# n67 bottles lined in depth, front in focus, warm sun through all: repetition makes richness
+# n68 bottle on black, sun rising over a planet edge: rim light rhymes with sunrise
+# n80 shoe, bottle, flower macro in one pink: silhouettes compared
+# n86 chemistry balance weighs cards against a small bottle: scale tool as prop
+# n95 finger touches wood then ginger pieces beside a fixed bottle: note by note swap
+# n130 macro of lipstick swirl, tip in the dark, glitter cases as skyline
+# n146 products inside an old television frame: era set without people
+# n192 cream drop under a fingertip repeated with count 2, 5: number tied to texture
+# n207 sphere jar rests on black branch against soft dusk: quiet balance
+# n235 stacked bottles sideways, liquid and gold only: macro abstraction
+# n256 leaves turn in clear foam from above: formula idea with no pack
+# n263 same fridge shelf, bottles join the group: range built by hand
+# n295 scissors, cut paper circles become grapes, then the box: pack artwork comes alive
+# n300 to n315 one recipe action each, then the same milk-over-chocolate end shot: any content closes on one brand picture
+# n323 bells made of chocolates ring on cream paper: one long-lived simple film
+# n335 pack becomes kaleidoscope; packaging pattern as effect
+# n345 flower opens and tub sits in centre: flavour, shape and colour match
+# n346 white cream slides down chocolate, frame full: texture alone
+# n374 cans multiply on one railing: product as flowers
+# n376 can sits on a record player: sound of pour equals album
+# n377 small can on a huge bed sheet: tiny subject, big empty space, joke
+# n448 to n452 one bottle size, each use in its own colour and set, camera distance fixed
+# n463 ice, bubbles, name: no pack needed until the logo
+# n471, n473, n477 watch stands in moonlit mountains; gears form it; same blue world for a whole season
+# n470, n476 watch lifts out of the phone picture into the hand: screen to object
+# n486 to n488 same watch in cloud, dust and surf: one product, three elements
+# n491 crown macro, then watch on its own dial colour
+# n509 to n518 one grey set, black gloves, back then dial then macro: archive series with a fixed order
+# n532, n533 watch lies next to turntable or old phone of its period: one prop gives the date
+# n551 to n564 jewels lie on snow with cold side light and long shadows: cold set, warm metal
+# n557 whole, shape, stone: three scale steps
+# n571 honeycomb macro turns to embossed paper of same pattern: product pattern becomes background
+# n576 to n578 embossed white card, jewel, second jewel on blue block: repeated gift grammar
+# n579 jewel leaves become one ink stroke: drawing and product share a gesture
+# n590 real city square from above matches the necklace shape; n595 tower top; n599 cloud over skyline: brand shape found in the world
+# n597 rings stacked on black mirror with hard light: reflection doubles richness
+# n602 lime dial macro, crown, watch on a cricket green: sport by colour, no ball
+# n656 water jet frozen inside dark steel, n657 hot red coil: machine interior as epic space
+# n680, n681 speaker locked in same spot; place behind changes city by city
+# n687 record groove becomes a peony becomes the speaker: circle-led morph
+# n707 cases open like book pages, colour next to colour
+# n723 sole seen three ways on a red-brown ground: the forgotten side
+# n734 to n744 "did you know" pattern: evidence object, process, then the car alone on white
+# n738 door handle macro on plain background: car introduced as an object
+# n739 paper, wood, stone laid out from above then car detail
+# n766 figurine on ripples, car on a road seen as ribbon, purple name
+# n785 1959, 2000s, 2026 speaker centred at the same height: heritage as shelf
+# n815 car in portrait format turned on its side: "vertical doesn't do it justice"
+# n826 patterned car crosses painted ground, only name left
+# n830 car side-on, background colour jumps yellow to red
+# n831, n832 car as a dot in snow; tyre tracks draw the logo from above
+# n833 car vanishes in snow dust, empty white
+# n873 same black void, light only on roofline, three angles
+# n875 grille outline drawn by one thin light
+# n885 to n889 face cut from paper opens and shows bottle in the hole: mood series, one device
+# n911 three textures only: drop, puddle, wave
+# weak n874, n876 so dark nothing is learned on a phone
+# n935 to n941 one red-black set, one product; each short shows one step and a different line: seven films from a single light setup
+# n942 to n945 same grey table and light for every recipe; only bowls enter
+# n948 a single tiny cup in an empty black frame: silence as teaser
+# n966, n971, n978 split grid shows same action at four settings: comparison without voice
+# n1014, n1016 watch on white, hard side light, watch's shadow is as important as watch
+# n1017 old mechanism, number window macro, full watch: number travels from past to product
+# n1042 diamond window behind watch changes colour, watch does not
+# n1086 yellow threads of light trail off a pen; effect copies the engraving
+# n1089, n1090 colours stand in a row, seen from tip above then from front: angle change renews a simple trio
+# n1100 to n1102 one watch family, one built world for each material
+# n1142 car in snowfall never moves, snow does: cheapest motion
+# n1156 search box completes a sentence above a distant car
+# n1158 to n1164 soft green car on warm white, seven films by detail; body colour is the only colour
+# n1166 car filmed on its side to fill a vertical frame
+# n1191 boot beside ice lolly of the same colour, bite taken: colour and shape rhyme
+# n1192 shoe shadow falls on a leaf, then real shoe
+# n1198, n1199 shadow of a boot on wall is made by butter in foil: shadow lies, object surprises
+# ROUND 3 lessons
+# q92 watch carved in sand becomes the real watch in the same frame, then brand name: strong material-to-product match
+# q93, q94 real watch at mountain or beach-chair scale: small set, hard sun, one flag or parasol gives scale
+# q105-q111 one jeweller recipe repeated for seven watches: gloved hands raise it in daylight, close face on dark, still end frame with name. Near-identical edits
+# q118 blue haze first, then the blue watch appears from the same blue: colour before object
+# q126-q131 real cat and jewelled animal in matching poses on white: animal gives life, product keeps the shape
+# q127 fur eye pattern inside a stone lattice: product's own structure used as a frame
+# q141-q143 one red-to-orange ground, only the piece changes: a full season set from one light setup
+# q157 everyday bag, wallet, cup in one fixed kitchen frame: product benefit shown by swapping the object it protects
+# q160 top-down on black: laptop and four covers in their colours, one hand moves
+# q166 green product lit red and green in a haunted set: season made by light colour more than props
+# q169 drawn boot becomes the real boot on the same paper
+# q195 four hours of one day stacked in one frame: same car, light changes
+# q204 three cars tracked on the same road at the same angle and place: swap in place works with moving products (q205 is the same edit and was left out)
+# q207-q209 pale snow or cold-store light; car almost hidden by powder: atmosphere hides, then shows shape
+# q212 two concept cars from straight above in darkness: colour is the only light
+# q217 giant tube pours paint inside a real shop: scale joke, clear texture
+# q236 finger taps glass and changes drink, then machine: interaction gives a reason to cut
+# q250-q252 watch on white with one long hard shadow: shadow is the whole set
+# q260 loose coloured parts, then two finished dials: parts first, whole second
+# q261, q263 jewels on white cards over a coloured cutting mat: designer's desk as cheap, bright set
+# q275 necklace over green water ripples: background moves, product stays still
+# q290 boot made of soil grows a blossom tree: natural material claim turned into object
+# q331, q342-q345 single watch part being finished, then the whole watch: craft first, whole last
+# q334 dark raw rock, then dial cut from that stone: origin to product
+# q349, q351 gold metal against blurred dusk city, panther curve beside watch curve: shape rhyme
+# q366 lipstick smear with one word per shade: colour name, swatch, nothing else
+# q381 amber drop on dropper, bottle neck, full bottle: small to whole, one amber colour
+# q390, q393 person in a bottle costume with a complaint line: cheap mascot joke, but the real product is absent
+# q420 car emerges from a transporter in one fixed frame
+# q424 real car, cartoon gifts orbit it: simple season overlay
+# weak q34, q52, q95, q385 almost no change across the three stills
+# weak q88 too dark to read on a phone; q51 blurred teaser hides both product and reason
+# weak q41-q48 generic recipe shots, brand only at the end card

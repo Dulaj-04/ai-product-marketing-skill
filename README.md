@@ -1,13 +1,30 @@
 # AI product marketing skill
 
-Backup of the skill and the study behind it. Version of 24 December 2026.
+A skill that directs product commercials made with AI, mainly in Google Flow, with the study behind it. Version of 25 December 2026.
+
+**Main focus:** films with no creator, where the product is the hero. Creator-style ads are covered as an extra.
 
 | Path | What it is |
 |---|---|
-| `ai-product-marketing/` | The full skill: `SKILL.md` (strategies 14 to 136, sound guide, Google Flow steps, one-go prompts) and `references/` (modes 1 to 13 and the original guides) |
-| `study/playbook.md` | The new material in one file, for reading or pasting |
-| `study/video-study-log.md` | Every video studied, with length, shot count and notes |
+| `ai-product-marketing/SKILL.md` | The skill: principles, workflow, timing, sound, Google Flow steps, one-go prompts |
+| `ai-product-marketing/references/senior-direction.md` | Camera, lens, light, colour, effects, how products behave on camera, and how many videos stand behind each area |
+| `ai-product-marketing/references/long-films.md` | Films of 25 to 60 seconds joined from short clips, with two complete examples |
+| `ai-product-marketing/references/strategy-library.md` and `strategies-137-on.md` | Strategies 14 to 194. Modes 1 to 13 are in `modes.md` |
+| `ai-product-marketing/references/social-versions.md` | TikTok, Instagram and Shorts versions, captions, tests, creator style |
+| `study/playbook.md` | The main guides in one file, for reading or pasting |
+| `study/lessons/graded-lessons.md` | One lesson per graded video, sorted by product and grade |
+| `study/youtube/` | The brand video study: list with links, tags, notes and findings |
+| `study/video-study-log.md` | What was studied in each round |
 
-To use the skill in another Claude account, zip the `ai-product-marketing` folder and upload it as a skill.
+## What it rests on
 
-The prompts had not been test-run in Google Flow when this version was saved.
+- About 5,900 videos viewed as still frames, 4,679 of them in the latest rounds.
+- 1,560 product-only brand films tagged for camera angle, place, light and main device.
+- 322 clips checked from first to last frame for camera movement.
+- No TikTok or Instagram posts. Both sites bar this kind of automated viewing.
+
+Videos were not played with sound, and grades are one reviewer's judgement. The prompts have not been test-run in Google Flow yet.
+
+## To use it
+
+Zip the `ai-product-marketing` folder and upload it as a skill in Claude.

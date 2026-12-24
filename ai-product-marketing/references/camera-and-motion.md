@@ -11,11 +11,14 @@ Save multiple distinct moves for separate hard-cut beats.
 | Locked-off | "Camera: locked-off tripod shot. The camera remains still while the subject moves." | Product stability tests, food, UGC hooks, simple validation |
 | Slow push-in | "Camera: slow push-in from a medium shot to a close-up." | Product reveals, emotional beats, cinematic detail |
 | Dolly left/right | "Camera: slow left-to-right dolly with subtle background parallax." | Product ads, interiors, fashion, real estate, travel |
-| Orbit | "Camera: smooth [X]-degree orbit around the subject, ending in a hero angle." | Products, devices, cars, hero objects |
+| Orbit | "Camera: smooth [X]-degree orbit around the subject, ending in a hero angle." | Only with side and back photos or a fixed last frame. AI clips often turn too far and lose the label |
 | Handheld-but-smooth | "Camera: handheld but smooth, natural creator-style movement." | UGC ads, TikTok/Reels, direct-to-camera |
 | Crane upward | "Camera: slow crane upward, revealing the larger environment." | Cinematic scenes, travel, real estate, music video |
 | Macro close-up | "Camera: macro close-up with shallow depth of field, focused on [specific texture/detail]." | Beauty, food, luxury product detail |
 | Combined orbit+push | "Camera orbits [X]° around the subject from [angle A] toward [angle B] while pushing in from [distance] to [distance], both moves completing together at [timestamp]." | Studio reveal openers needing a single, precise, describable compound move |
+
+**Label-safe order of choice:** slow push-in, small slide, or a locked camera with moving light. State where the move
+stops. Evidence by move is in `senior-direction.md`, section 13.
 
 ## Motion library (phrase the *rule*, not just the effect)
 
