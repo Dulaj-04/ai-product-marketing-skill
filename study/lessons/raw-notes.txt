@@ -1,0 +1,333 @@
+SD10223|BEAU|A|Skincare order that reads with no words: hold, pump on palm, foam macro, towel, bare cheek, bottle. The skin macro sits right before the pack, so the pack gets the credit.
+SD10702|BEV|B|Whip-pan blur used as a hidden cut between market and picnic. But one bottle splash on black in the middle of a sunny story breaks the light.
+SD03969|BEV|A|Can-tab macro early, then the sun gets lower shot by shot; last frame is can in sand with empty sky kept free for the title.
+SD10975|BEV|A|Coffee cream swirl held as pure texture for a full shot between two face shots; end pack on the same wood and window light.
+SD03611|FASH|A|One red object family: red desert, red shoe, red trail. Setting colour chosen from the product colour makes a strange idea feel branded.
+SD10927|BEAU|C|Subtitles sit across the product and hands. If captions are needed keep them off the pack, and never burn them in with the model.
+SD10367|BEAU|B|Flat top view then the same jar open at a lower angle reads as a clean step. The ad ends on a face, not the jar, so the brand is lost.
+SD10620|FASH|A|Low camera on the ground looking up between the shoes makes the wearer a tower. End line sits above the pair in the empty wall.
+V300308|BEV|A|One locked frame, hard side sun, one pour to a finished glass. A single 7 s action with real light needs no cuts.
+SD10887|BEV|C|Same beats as other juice ads: smile, splash, market, orchard. Stock lifestyle steps with no own idea are forgotten.
+SD03362|FRAG|A|Fabric and liquid share one gold-on-black look, so silk can turn into bottle without a cut. Sun disc at start returns as spotlight at the end.
+SD03186|UGC|B|Works by scale change: face, bottle to lens, cheek macro, thumbs up. Fine for social proof, wrong for premium.
+SD03812|FOOD|A|Drone shoreline, then marinade, flame, bite, pack: from the widest to the smallest shot, then back to pack among finished food.
+SD10647|BEV|A|Plain grey studio snaps into brand-red poster world; the bottle outline becomes a window that holds each scene. Product silhouette as a frame is reusable for any pack shape.
+SD10996|BEV|B|Low energy, drink, power up, win, hand holding the drink against the sun. Cartoon style fits kids and sport, not premium.
+SD04060|HOME|B|Cool blue morning grade kept through bed, fridge, gym. One grade ties many places; product is only seen twice so it reads as a lifestyle film.
+SD08545|FASH|A|Starts so close that hat ribs and eyes fill the frame, fingers touch the label, then pulls out to city bokeh. Texture first, person second, line last.
+SD08553|BEV|A|Wet black cap macro, dive into dark liquid with ice, exit to a clean hero with poured glass. Dark to light gives the hero its lift.
+SD10845|UGC|C|Shock costume and a held-up board. Gets a look but tells nothing about a product; damages a premium brand.
+SD03212|STORY|B|Sharp still person against blurred moving crowd: stillness inside motion pulls the eye. Good for one calm product in a busy place.
+SD03614|APP|C|Blue glowing brain, floating charts, robot head: the most worn AI-ad pictures. Show a real result on a real screen instead.
+SD08547|HOME|A|One drop falls on folded towel and soaks in: softness proven in one shot. Then cheek on towel. Proof before pretty.
+SD10750|BEAU|B|Cold white tile room makes the orange serum the only strong colour. Product looks best where nothing else shares its colour.
+VB00752|BEAU|A|Veo: tub turns, cream fills it in one swirl, lid drops on, all in one shot. A filling action shows product and pack together.
+HH09457|FOOD|A|Camera slides from cook, through steam, down to the box as he sets it in frame. Follow the hand: the logo arrives as the end of a real action.
+SD11093|BEV|A|Pouch, fruit and light all in the same yellow-orange orchard. End frame has pack sharp in front and the person soft behind.
+SD04187|BEV|B|Camera looks out from inside the fridge at a row of cans: colour range shown in one natural shot. Can flavour changes between shots, which breaks trust.
+SD08149|AUTO|B|26 cuts in 15 s suits a car launch only because every frame keeps the same blue and white light.
+SD08430|BEAU|B|Crown of water around the bottle looks rich but the pose never changes for 10 s. A hero loop, not an ad.
+HH09870|STORY|B|Same rider, same place in frame, world swaps desert, snow, city. Fixed subject plus changing world is a clean way to show range.
+SD10962|FASH|A|Lift doors open and close as curtains; copper walls warm the skin. A small closed set makes many cuts feel like one place.
+VB01205|FRAG|C|Hearts and sparkles added to a clean classic bottle make it look cheap. Luxury loses value with every extra particle.
+SD03623|FASH|C|Garbled stickers and signs reading BRAND. Ask for no written signs when no real text is supplied.
+SD08531|FRAG|A|Pink flowers, pink skin light, pink pack in one take; petals keep falling into the white end card so scene and card feel joined.
+VF00547|BEAU|C|Hair wraps the bottle into a creature shape. A literal metaphor turned odd: keep the pack untouched and let hair pass behind it.
+SD10225|STORY|B|Tiny person running across packs makes shelves into a landscape. Good playful scale device for snacks, no single hero pack though.
+VB00980|BEAU|C|Product photo pasted flat on a glowing background, headline cropped. Moving light around a flat cutout looks like a slide.
+SD04110|BEV|A|Bottle locked in the foreground at road level while the man comes from far and flips over it. Product stays still, world performs around it.
+SD07686|BEAU|B|Routine video: 16 cuts, dog, wardrobe, street. Perfume gets one second. Too many stops for one product.
+HH09435|FASH|B|Words change on the same spot as the body rises: text timed to effort. Works with one strong phrase only.
+HH09613|TECH|A|Flat full-colour screens change with each turn of the product, then the last blue holds. Colour cuts give speed without moving the camera.
+VO00022|BEAU|C|Asked for lots of small copy; came back as nonsense words and a wrong price. Never ask a video model for paragraphs or prices.
+SD03718|BEV|B|Real street, small stall, pour and first sip. Honest and warm, but no close shot of the coffee itself.
+SD05288|HOME|B|Whole day in one amber light; feels expensive because the sun direction stays the same in every room.
+SD07709|AUTO|B|Wet road at night doubles every light, so a dark car still has clear edges.
+SD08551|BEV|B|Can splits and fruit sits in the gap: good open-up idea. The web of lines behind has nothing to do with a drink.
+SD10099|HOME|A|Vacuum shown at floor level with raking sun: dust and boards become the proof. Low camera suits floor products.
+SD10247|BEAU|B|Dim yellow bathroom, handheld, truthful. Good for diary style; labels cannot be read in this light.
+SD10601|STORY|B|White top in every shot keeps the person easy to follow through 14 cuts. One fixed clothing item holds continuity.
+SD10993|BEAU|B|Cartoon with a problem, a funny failure, a fix and a pack card. 45 s works only because it has a story, not features.
+VF00875|BEV|A|Cap off, mist, sip, glass in front of the brand sign: four beats in 7 s, each with one clear thing. Black background keeps attention.
+SD02878|FASH|B|Bag seen in box, on shoulder, in mirror, on table. The last frame alone on marble does the selling.
+SD03444|BEAU|C|Nerve lightning for pain relief is a stock medical picture. The before and after of his face says it better.
+HH09557|FOOD|B|Cold teal city outside, warm kitchen inside; move from cold to warm brings appetite. City shot has nothing of the food though.
+SD10540|FOOD|C|Real cook with cartoon cat and mouse: two worlds fight, meat looks less fresh next to them.
+SD10597|FASH|A|Embroidery held up to the window first, then full dress, then turn. Detail, whole, movement is the right order for clothes.
+SD02781|STORY|B|Dark empty room lights up into a busy salon, ends outside at night with glowing windows. Before and after told by light alone.
+SD03102|STORY|B|TV broadcast look with score box makes a silly event feel real. Borrowed format needs exact camera height and overlays.
+SD04062|HOME|B|Text stays in one place across several shots so it reads easily. Logo on black afterwards feels cut off from the warm film.
+SD04949|APP|C|Shouting faces and a repeated jingle word: loud and memorable, but wrong for anything premium.
+HH09463|HOME|A|Steam is pulled into the hood, camera follows it in, logo lights up at the end. The unseen benefit is given a visible path to follow.
+HH09514|FASH|A|Rain beads on dark leather, small gold clasp as the only bright point. Water shows leather quality better than a clean surface.
+HH09768|FASH|B|Text behind the moving body gives depth. It fades before the hardest move, so eyes go back to the action.
+HH09850|FASH|A|Low push-in on a bag with cloud light rays behind: bag grows from small to monument in 3 s. Low angle plus slow push equals importance.
+HH09868|FASH|B|Empty hall held for half the clip before the athlete rises into frame. Waiting builds weight, but only if a sound carries it.
+OM09984|APP|C|Screen recording floating on a gradient with no zoom. Viewer cannot read any of it; crop to one feature at a time.
+OM10045|FOOD|B|Omni: four still banners each get one small movement (cream, waves, yolk, chart). Cheap way to make a poster feel alive: move one thing.
+SD10587|FASH|B|Heel at road level, face, overhead crossing, skyline, coffee. Good size changes; the skyline shot has no link to the clothes.
+SD10455|FOOD|A|Family at a low table in tungsten light, noodle lift, boy's grin, big retro lettering over the room. A real era look sells comfort better than a glossy studio.
+SD10767|BEAU|A|White messy studio to black salon with one red dress and lips. Gloved hands do each step; the last look repeats the first pose. Same pose, new person = clear result.
+SD02601|AUTO|B|Big words stand inside the scene behind the driver and lie on the road. Strong depth, but five words in 15 s leaves none remembered.
+SD08534|AUTO|A|Same car, same dark blue studio: front, badge, rear, flank, top, three-quarter, wheel. An inspection order with one light never confuses.
+V300880|BEV|B|Ice burst hides the can at the peak so it can come back smaller and cleaner. Good hidden reset; the burst covers the logo for nearly 2 s.
+SD02586|FOOD|A|Flour fall, glaze pour, berry placed, slice cut. The cut slice at the end shows the inside, which is the real promise of a cake.
+SD04640|STORY|C|Diamonds melt into lips: beautiful parts, unclear product. Viewer cannot say what is being sold.
+SD02672|BEV|B|Café mood with one long coat and slow sips; quiet and rich. Needs one cup close-up to be a coffee ad.
+SD04025|FOOD|A|Blossom road to bakery to bun torn open at the window. Tearing it by hand shows softness and filling better than a bite.
+SD03003|AUTO|B|Two cars in contrasting colours, red and white, are always easy to tell apart. Give rival items opposite colours.
+VO00246|APP|B|Problem shown by a tired child and a laptop in cold green light. Problem scenes should be cooler and dimmer than the solution; here the solution never comes.
+V300927|JEWL|C|Watches pour out of a phone: many watches make one luxury watch look common. Show one.
+VA00671|APP|C|Message bubbles, sparks, neon street, gangster look: nothing tells what the app does.
+SD00713|HOME|N|City tourism film.
+SD03585|FASH|A|White jacket against rough grey concrete with window shadows. Logo macro, touch, walk, sleeve stripes. Plain background lets three stripes be the only pattern.
+SD08433|AUTO|A|Engine alone, x-ray blue parts lock in, body closes, lights on. Inside to outside gives a car a reason to look strong.
+SD08533|AUTO|B|Model and row of cars on a wet bridge: reflections double the lights. The person takes the centre, so cars become a backdrop.
+SD02799|BEAU|B|Molten gold ribbon cut next to lipstick and palettes in the same gold. A liquid in the brand colour can stand for the brand between product shots.
+VP00166|BEV|A|Veo: mug steams alone, hand enters, camera follows it up to the first sip, all one shot. Natural follow move joins product to person.
+SD03638|HOME|A|Bomb disposal tension, timer hits zero, it is only a rice cooker. Tension with a silly release makes a dull appliance memorable; reveal at 70%.
+SD03770|AUTO|A|Tunnel blackness is used as the cut between road and sunset. Going dark and out again refreshes the eye before the hero view.
+SD02152|HOME|A|Toy parts, hand puts driver in, chest closes, then the toy fights alone. Show assembly first, imagination second.
+SD03582|FOOD|B|Large golden glass word MORNING fills with juice on the breakfast table. Word as object works; the camera passing through letters breaks reading.
+SD03664|JEWL|A|Hand places a stone on the tower and the tower lights up like jewellery. The landmark becomes the product, one idea carried to the end line.
+SD04016|FOOD|A|Pick, wash, cut, simmer, pour in the jar, eat. Red stays the strongest colour in every shot, so the eye follows the tomato.
+SD04071|FOOD|B|Steak, pasta, salmon, wine, table from above: rich but five dishes means no dish is the hero. Fine for a restaurant, not for one product.
+SD11258|FASH|B|White clothes in low sun with a long shadow walk; tilt from shoes to face shows the whole outfit in one move.
+V300516|FASH|C|Wrong brand mark appears over the shoe at the end. Ban all other logos by name and end on the shoe only.
+SD03662|TECH|B|Sketch in the eye becomes the product and returns to the eye. Good circle structure for design stories; small screens unreadable.
+SD03773|FASH|B|Heel out of a car on wet cobbles, dusk to night, one line. All black clothes vanish at night without a rim light.
+VB00507|BEV|A|Bottle lies in shallow sunlit water, fruit around, one ripple passes over. Top view plus water light is fresh, simple and keeps the label still.
+SD03448|HOME|B|Morning bed scene, curtain light. Pure mood; nothing to buy. Bedding would need a hand on fabric.
+VA00948|APP|B|Phone held in the street, flame grows out of the screen, name lands in front. Effect comes from the brand's own symbol, so it means something.
+VA00949|BEV|C|Can inside a phone inside a splash: three frames around one product make it smaller. Remove the phone.
+SD10632|STORY|N|Badminton sports film.
+V301182|APP|B|Receipt handed over on Everest: a dull app claim proven in the hardest place on earth. Funny because everyone stays serious.
+VA00812|TECH|B|Closed lid with light lines, opens, screen world bursts out, calms to a clean screen. Burst then calm is right; dragons distract from the laptop.
+SD11087|FASH|B|Runway push from full body to necklace, then light swirl changes the dress and city. Morph at the closest point hides the change.
+SD03948|STORY|N|Petrol station day-in-life.
+SD10916|AUTO|B|Door handle macro, wheel, city lights, garden. Touch point of handle is the best shot: it makes the car feel owned.
+V301076|BEV|A|Can opens, mist, wide-eyed sip, iced glass by the logo. Ending drink is clear water, not cola: always state the liquid's colour in the last shot.
+SD04240|STORY|N|Donkey stunt film.
+SD02217|FOOD|A|Bowl first, delivery ride, door, first slurp, street board. Green and cream brand colours sit on bike, helmet, bowl and box, so every shot is branded.
+VA00790|FASH|B|Box opens and cloth rises out towards camera; colours of scarves match the gift. The jump out of the box is the hook, start there.
+VA00310|JEWL|A|Logo metal breaks into watch parts that build the watch. Logo and product made of the same gold, so the change is believable.
+SD02262|BEAU|A|Red signs, red dress, red lipstick: one colour leads from street to lips to the wink. Story of a date in 15 s with product in the middle, line at the end.
+SD08546|BEV|C|Orange slice sits on the logo for most of the clip. Say: fruit stays behind and beside the can, never in front of the label.
+VB00964|BEV|B|Bottle flips on pure white and cap pops at the end. White is honest and cheap to match, but needs a soft shadow or it floats.
+VF01228|FOOD|B|Slow turn round a pizza on its own box; still and sharp. No steam, no pull, so it looks like a catalogue. Add one living thing.
+SD02304|BEAU|A|Spray, breath, fingers on cheek macro, dewy close-up, each with two or three words. Copy sits on empty green or skin, never on the bottle.
+SD02628|BEAU|A|Blind slats and prism light move across bottle, palette and face alike. One light pattern on everything ties products and person together.
+SD10893|STORY|N|Office lifestyle film.
+V300632|FRAG|A|Bottle on table in curtain sun, then balcony silhouette at the same gold hour; spray catches the sun. Two shots are enough for a scent.
+VF01029|FRAG|B|Pink smoke clears to the bottle and ribbon of light. One-colour neon hides the real juice colour, so use only if the bottle is already that colour.
+SD10313|UGC|B|Arm swatch in window light is the proof shot; mirrored brand name reads backwards in selfie view. Ask for non-mirrored label.
+SD03128|FOOD|B|Grey dead noodle city, hero brings flavour, colour returns. Colour return equals flavour; only works in cartoon form.
+SD03372|HOME|N|Yoga garden film.
+SD10753|BEAU|A|Lip macro bare to coated, then the full look in the same deep red. Starting on the tightest shot earns the wide one.
+SD03543|FASH|A|Front, fabric with hand, back, side, seated, front again: all six shots buyers ask for, in one plain beige room.
+SD10824|HOME|A|Cup held at lens, then on table, then drinking, always label-forward. Real size is clear because a hand is in every shot.
+SD02055|BEV|B|Clocks and blue office, coffee, orange fire frame. Hot colour equals energy. Neon signs full of broken words spoil the ending.
+SD05189|HOME|A|Green tank, spray, "3 hours later", clear tank. Before and after from the same camera position is the strongest cleaning proof.
+SD08559|FOOD|A|Sundae lifts apart into layers, a short coloured tag for each. Tags match the layer colour. Glass bends during the split: keep the cup fixed.
+SD11010|FASH|B|Sunglasses fill the frame first, then the suit. Accessory gets the first shot because it is the smallest item.
+SD10889|FOOD|B|Handwritten sound words (open, pour, wow) timed with each step. Friendly and works with sound off; not for luxury.
+SD04590|UGC|B|Bowl kept big in the lower half while she talks: food never leaves frame. Good rule for tasting clips.
+SD02372|APP|C|Body change in 15 s with no app shown until the last line. Show the app helping, and avoid promises of results.
+SD10954|FASH|N|Outfit trick skit.
+SD03964|STORY|N|Courier day film.
+SD03413|FASH|B|Jersey pulled off the rack, worn, then stadium box. Trying it on takes you to the place: garment as ticket to a feeling.
+SD08532|BEV|B|Lime squeezed over a steel shaker, juice drops backlit by purple light. Coloured rim light behind clear liquid gives drinks an edge.
+SD10706|HOME|B|Mat unrolls on wood in window stripes: product action comes first. Rest is exercise, not mat.
+SD10116|FASH|B|Date scene where she puts on the glasses and finally sees him. The product changes the story, so it is not just worn.
+SD02342|FOOD|A|Heavy runner wins, camera pushes into his belly until the food picture on the shirt fills the frame. Joke first, logo as the punchline.
+VA00947|FOOD|B|Bar jumps out of a phone, wrapper gives way to a full grid of chocolate. Ending on texture is right; made-up words on the phone screen are not.
+SD10735|STORY|N|BMX sport clip.
+VF01289|BEV|A|Long still bottle for half the clip, then cap bursts into dates and palms. Calm first makes the burst bigger; ingredients tell the flavour.
+SD03904|FOOD|B|Toddler, popcorn, remote: a true small home moment. Works for family snacks if the pack is readable.
+V301177|BEV|A|Cup as a tiny lit house on a night street, straw as chimney, almost no movement. A single strong image can carry 7 s with smoke and window glow alone.
+SD03438|FOOD|A|Glazed corn on fire first, friends second. Appetite before people.
+SD08542|TECH|A|Same logo disc macro returns twice in purple then blue light between city scenes. The repeated macro is the anchor in a fast montage.
+SD10787|STORY|N|Polo sport film.
+VA00295|BEAU|C|Whole shop listing with icons used as the video; end text is broken. Never feed a listing image with many panels; crop one clean product.
+SD02246|BEAU|B|Eye pencil macro is the only product proof and comes at the middle; ends on the face. Put the pencil in the last frame.
+SD11082|FASH|A|Pale blue jumper and pink bag against grey Paris stone and brown metro. Pastel clothes need dull streets.
+VF00199|BEV|C|Can pasted in a meadow with cows, nothing moves for 7 s and light does not match. Ground contact shadow and one motion are the minimum.
+VF00443|TECH|B|Macro mouse edge then pulls out to desk by the window. Small tagline came out misspelled twice: add it later.
+V300971|BEV|B|Bottle tilted across the frame gives energy even before it opens. The camera pulls out and shows studio edges: ask for a seamless background.
+SD10366|HOME|B|52 degree ruined city, heavy doors, blue pool. A door between bad and good world is a clean turn for resorts, fans, coolers.
+SD10529|FOOD|A|Flame, chop, toss in mid air, sauce poured, plated, tasted: heat, cut, toss, glaze, plate, bite is a full appetite chain.
+V300796|BEV|A|Orange to violet backdrop, red and steel can, fruit bursts away, tab macro, pour, both together. Two-colour backdrop echoes the can; leaked design notes at the end.
+SD02160|HOME|N|Supermarket stroll.
+VP00132|TECH|B|Lid lifts, device rises, family gathers in white space. Clean, but white on white loses the box edge; needs light grey fall-off.
+SD04654|FASH|B|Bag packed from above with hands is the clearest product moment in a long routine.
+VB01214|BEV|C|Screen on the beer mug with changing numbers: invented interface pulls the eye off the beer.
+SD02942|FOOD|A|Butter square alone on black iron, then steak, pasta, pepper, cut, drip: 17 shots of half a second, all macro, all same warm light. Speed works when shot size stays the same.
+V300507|BEAU|C|Hair covers the bottle after 2 s and it never returns. The product must own the last frame.
+SD02943|HOME|A|Motorbike folds into a suitcase in one unbroken shot. A continuous shot makes a trick believable; cuts would make it look fake.
+SD04078|HOME|N|Market stroll.
+SD03705|AUTO|N|Speedboat lifestyle.
+SD05005|HOME|N|Travel film.
+SD08563|BEV|A|Frost macro at minus 18 in a cold blue lab, then pour, then hot club lights. Extreme cold is proven before the party starts.
+SD10994|STORY|N|Day-in-life.
+VP00078|BEV|B|Espresso stream macro and dark sip are lovely; the light beam out of the cup looks like a game. Steam would be enough.
+VB00379|JEWL|C|Dial melts and reforms, watch changes model at the end. Mechanical faces must stay still: move light only.
+SD01460|HOME|N|City film.
+SD05055|HOME|N|City film.
+VO00093|APP|A|Need, tap, driver arrives, then three kinds of users side by side. Problem, one tap, result, who it is for: a clear service order in 7 s.
+SD02379|FASH|N|Basketball clip.
+SD03022|FASH|C|Seven different sets, grades and clothes in 15 s; feels like seven ads.
+SD08573|FRAG|A|Whale tail cap leads everything: real tail in water, ring of fish, logo, bottle on calm blue. Build the world from the pack's own shape.
+VB00950|BEAU|C|Lips and nails sharp but label letters slide and change. For hand-held clear bottles keep the turn under a few degrees.
+V300496|TECH|B|Rail charger comes to the car and plugs in, then wide view of the full car park. Close working part then full scale answers how and how big.
+V300918|FOOD|C|Giant leaf hands, powder and valley: fantasy scale hides a simple kitchen product. Colour match of orange powder and pack is the good part.
+SD11538|BEAU|B|Tube to mirror, gel in palm with two ingredient words, foam, rinse, tube on sink. Clear use order; keep for social proof.
+SD08042|BEV|B|Cold robot office to warm beach through one drink. Contrast is strong, but the drink arrives only at 9 s of 15.
+SD02789|FASH|N|Match day vlog.
+SD10863|TECH|N|Shop skit.
+SD11120|FASH|N|Lift scene.
+SD04017|STORY|N|Snooker film.
+SD04944|BEAU|A|Bare skin on black, wet red polish brush, liner, lips, then red-carpet pose. Red only appears on products until the end, so product owns the change.
+SD08570|TECH|A|Car, jet, glass shards, phone, all in blue-black with the same edge light and flying direction. Different objects feel like one idea when light and direction match.
+SD03914|AUTO|N|Racing day film.
+SD04679|FASH|N|Beach walk.
+SD03528|STORY|B|Travel sold as a time: sea, coach, grapes, feast, one title at dusk. Last wide shot returns to the first place, darker.
+SD03738|FASH|A|Full body, shoes on wet ground, face, all in the same pink and blue night. Three sizes are enough for an outfit.
+SD04011|FOOD|B|Cat chef but food shot like a real food ad. If the character is silly, keep the food serious.
+SD03500|APP|B|Man keeps walking the same line while rooms change around him. Constant walk hides each change; charts and wheels say nothing.
+VF01188|FOOD|C|Delivery on a mountain with a floating bill that cannot be read. Same joke as another ad but messy: too many props.
+SD02665|BEAU|B|Weather forecast for nail colour, then yellow polish under a glass dome. Glass dome is a cheap way to make a small item precious.
+SD02889|APP|N|Talking head.
+VB00024|FOOD|A|Cheese pull held for the full 7 s, box and slice only. The stretch is the whole ad: start on it, do not build to it.
+V300380|FOOD|A|Honey jar set down on wood as the camera backs off to show the shelf wall. Pull back from one jar to many tells craft and choice.
+SD04748|FASH|N|Alley mood film.
+SD10288|AUTO|B|Heel, red leather seat, glasses, coast road, title over sea. Old car and script letters fit together.
+SD10297|FASH|A|Model floats sideways in a sunny park with a true shadow on the grass; wide trousers fall by gravity. The shadow makes the trick believable.
+VF00496|AUTO|C|Car changes colour from black to silver between cuts. Lock paint colour in every shot line.
+V300907|FOOD|B|Biscuit dips in green cream and comes back stacked. First frame shows the pasted reference photo: always say never show the reference image.
+SD02404|TECH|B|Dark sad room to bright phone and white end. Text half garbled. Mood change by light is good, joke about heartbreak is dated.
+SD10245|AUTO|N|Rally film.
+VB00624|FASH|A|Slow push to the strap buckle and back out, one move, tan shoe on brown set. Same-family background makes leather look rich; umbrella light in frame should be excluded.
+VB01081|BEAU|A|Soap in a dish of golden oil with almond pieces and a towel; only light moves. Ingredient, texture and use in one still frame.
+SD05290|FASH|A|Shoe macro, then the same running step through city, forest, rock, sand, then shoe back alone. Footstep is the joining motion across places.
+V300626|BEV|C|Climber at a waterfall drinks something we cannot see. Product size under 2 percent of frame: no ad.
+V300795|FOOD|A|Bar pulls apart, caramel stretches from the break, then stacked pieces. Break plus stretch shows two textures at once; plain cream backdrop.
+SD01479|APP|B|Real toy car, phone scan, model on a screen, logo. Clear chain from real to digital; neon city shot is not needed.
+SD04032|FOOD|A|Fixed top view, two blades, kiwi mash turns into rolls. Never move the camera when the hands do the work.
+SD10835|BEV|B|Can huge beside lemons then a person holds it. White kitchen, yellow only from can and lemon. Splash shot has different light from the kitchen.
+SD08527|FASH|B|Black and white street to colour with red lips as the dress changes era. Colour arriving late marks the present day.
+SD10740|BEV|C|Floating cup trick ends on a paper sign for ad space; styling pulls eyes off the cup.
+SD08821|FASH|B|Veil against low sun makes fabric glow; smoke rays in arches. For dresses put the sun behind the cloth, never in front.
+SD04746|FASH|N|Alley mood film.
+VO00054|JEWL|B|Open dial, water, cuff adjusted, flare, wrist. Hand fastening the watch is the premium beat; plain water shot in the middle says nothing about a watch.
+VA00648|BEV|A|Leaves lift from a tea field and fold into the pack standing in the same field. Origin becomes product with no cut. Pack colour flips at the end: fix with a last frame.
+SD02980|FOOD|N|Cartoon kitchen skit.
+SD02843|BEAU|B|Wide, three macro steps, wide in the same white room. Match first and last framing to show the change in the face.
+SD08528|AUTO|B|Slow dawn field for 4 s, then train at speed and wide valley. Quiet opening gives speed its size.
+VF00409|BEV|B|Drinker framed by floating oranges on an orange wall. All one hue is bright and cheap to match, glass has no label though.
+SD10436|FOOD|A|Drawn tofu dish: cut, sauce, simmer, glaze, bowl from above. Every step ends in a rounder, redder picture; colour grows with flavour.
+SD01487|AUTO|A|Hands on wheel, dark car outline, city edge, icy tyre, home and daughter, logo. Car stays dark until the family: warmth is the reveal.
+SD10874|FASH|N|Morning workout routine.
+SD00792|APP|B|Small bug creatures as problems, software sweeps them away. Give a software problem a body so viewers can see it leave.
+SD10487|HOME|N|Island build.
+SD03665|HOME|N|Tokyo travel.
+HH09331|AUTO|N|Donkey stunt.
+VB00386|BEAU|A|Clear oil bottle in hard kitchen sun, herbs behind, shadow slowly moves. Sun through the oil makes it glow; bottle needs light from behind, not front.
+VB01047|BEV|B|Sign lights up behind the can. Neon letters came out misspelled around a correct can: keep giant background text out.
+SD10089|HOME|A|Floor plan rises into rooms, walls, roof, garden without a cut. Plan to finished object suits homes, furniture, kitchens.
+VA00191|HOME|A|Closed box shakes, bursts, room furnishes itself around it, box gone. Everything lands in the same fixed frame, so the change is clear.
+SD02446|AUTO|A|Blue car, black dogs, red leather, grey coast. Two strong colours only; the dog in the red seat is the picture people remember.
+SD03966|FOOD|B|Lift, crust, turn, top, friends, slice, all in 6 s. Pull shot first is right; watermark-like text and app logo at the end cheapen it.
+SD11264|AUTO|B|Fuel warning on the dash makes a small worry. Good for a service ad, bad for the car itself.
+V301209|BEV|B|Tea box and glass, only steam moves. Steam rising past the logo adds life; ask for steam to stay beside the pack.
+SD10572|STORY|N|Prank clip.
+SD10381|BEAU|A|Pink robe and pink light first, product row, foundation stripe macro, lash macro, black dress in mirror. Product line-up shown before the steps.
+SD07659|STORY|N|Prank clip.
+SD09238|FOOD|N|Skit warning about false health claims.
+HH09425|FASH|A|Feather, wing, white down jacket, sun: each picture is lighter and warmer than the last. Material story in 5 s.
+SD03216|STORY|N|Monster scene.
+SD04754|FASH|N|Hillside mood film.
+SD11117|FOOD|N|Animated cooking film.
+SD03230|STORY|N|Football film.
+SD10723|STORY|N|Archive film.
+V300829|BEV|B|Purple powder drink fills a beige kitchen with purple shapes. One brand colour entering a neutral room shows energy; floating shapes look added on.
+V301230|HOME|N|Forest drone.
+SD04704|STORY|N|Village mood film.
+VF00265|BEV|A|Fruit spins round the syrup bottle, falls away, bottle tips by itself and pours into ice. Ingredient, pack, use, in one shot on one bar.
+SD00165|BEV|A|Milk pour in one still frame, eye level with the cup, coloured lights blurred behind. Hand skill at true speed needs no effects.
+SD10123|STORY|N|Village mood film.
+SD00003|FOOD|B|Tomato with dew, knife, fire, table, then 8 s of someone eating far away. Ending goes away from the food; hold the plate instead.
+SD11894|STORY|N|Childhood film.
+VB00728|FOOD|A|Bowl from above: water pours, green card wipes across, noodles are ready with onions, pack slides in. Colour card as time jump is simple and clean.
+SD09059|BEV|N|Cartoon café chain reaction.
+SD11684|STORY|N|TV game.
+SD08541|FASH|B|City, wall, ball, dunk, line on graffiti. Busy wall hides the text; place type on a calm area.
+HH09634|AUTO|N|Donkey ride.
+VB00501|FOOD|B|Chilli paste jar on red and gold pattern, ingredients pop into circles with arrows. Good explain layout; small names came out as nonsense.
+VA00828|BEAU|C|Mascara tube cropped so the brand name is cut and wrong. If the label is long, show the whole pack.
+SD08508|AUTO|A|Toy car rolls under the sofa into black, two lamps light, real car bursts out. Darkness is the doorway between small and real.
+SD10766|FOOD|C|Snack eaten in a wide office shot, pack the size of a coin. One wide shot never sells a snack.
+SD04185|STORY|N|Window dream film.
+SD10571|HOME|B|Washing liquid bottle used in a real laundry. Blue cap is the only colour in a grey room, so the eye finds it.
+V300868|FASH|A|Hand on wool, coat on street, rail of coats, boots laced, mirror. Beige and brown all through; touch comes first.
+SD00293|AUTO|A|Countryside projected onto the car body in a black studio, then light front view. Projection shows curves and freedom without leaving the studio.
+SD02282|HOME|A|House on a cliff lights up at dusk, pool, wine, name. Lights turning on is a strong opening for homes and hotels.
+SD02532|FOOD|B|Bite opens a sweet world. The real cake at the start looks better than the fantasy; keep the world short.
+SD03542|FASH|B|Runner as a silhouette against the sun: great shape, no clothes visible. Silhouette suits shoes and mood, not garments.
+SD04478|AUTO|A|Violet car, violet dress, violet wall. Matching car paint and dress ties person to product.
+SD04673|STORY|N|Rainy morning film.
+VF00545|HOME|N|Building shot.
+VF01308|HOME|A|Empty grey room, small box opens, kitchen builds itself. Black and white set makes appliances look designed.
+V300387|AUTO|B|Old car by a lava field, bridge at sunset, name under the grille. Headlights on in every shot keep an old car alive.
+V301272|FRAG|C|Bottle changes shape in the hand and the end card is another bottle. Use the same reference in every clip.
+SD00850|AUTO|A|Same toy to track idea; hand shadow and carpet fibres make the small world true. Size is proven by texture, not by words.
+SD04733|FASH|C|Shark joke lasts 38 s before the board is shown. Product must be more than a prop.
+SD07687|APP|B|Poster with only light rings and stars moving. Fine for a pre-order story post, not for a film.
+SD10458|STORY|N|Beach walk.
+VA00693|FOOD|C|World of giant burgers with a tiny man: more food, less appetite. Scale without texture looks like plastic.
+VB00420|JEWL|A|Gears and dust gather over piano keys into the watch, slow push, logo on black. Grey only; the piano suggests timing and sound.
+VF00059|JEWL|A|Pink box in an empty bright room, lid opens, the shop fades in around it. Box stays in the exact same place: the still point of the change.
+VF00930|FOOD|A|Pistachios drop into thick chocolate, make slow rings and stop. Heavy liquid is shown by short, slow waves. One action, macro, done.
+SD01347|APP|N|Speech.
+SD10398|STORY|N|Dance.
+SD08093|AUTO|C|Six different cars in six places: no single hero, no memory.
+SD10438|FASH|N|Lingerie-like styling, not product work.
+SD10214|BEV|B|Tin opened, steam, mug, book, blanket in dim lamp light. Tea is a mood of slowness, so each shot lasts 2 s or more.
+SD00286|STORY|N|Basketball.
+SD02277|AUTO|A|Upright version: toy, sofa, dark lamps, real car, glove, eyes. Works tall because each shot has one centred subject.
+SD08565|TECH|A|Black stand on black, thin edge light draws its outline, phone shows a bright tunnel, hinge macro, logo. Edge light alone can sell a simple metal object.
+SD00272|FASH|C|Dress mostly in darkness, a cartoon panel in the middle, black ending. Clothes need light.
+SD00017|BEAU|A|Lion gets a perfect glossy haircut, filmed like a real salon ad. Straight face plus real hair shine makes the joke sell the shine.
+SD02996|BEV|C|Every wall, cup and jacket carries glowing text; nothing is the hero.
+SD10549|FOOD|N|Game show skit.
+SD11358|UGC|A|Bag lifted to the lens, glasses put on, then glasses alone on a table. A clean product-only frame inside a creator video resets attention.
+SD02266|UGC|A|Pink bottle, pink cardigan, plain bedroom. Creator tips the bottle and shows the front twice; outfit colour picked from the pack.
+SD10356|STORY|N|City attack film.
+SD10885|FASH|B|Grey street lets the detailed dress stand out; hem, waist, top, then full walk. Wide end repeats the wide start.
+VB01085|FOOD|B|Bee flight weaves past cups to the honey jar. Camera has a reason to travel, but the red jam drip steals the look.
+VF00965|FOOD|B|Pull back from chips moustache to rider on an open road. Pack shrinks as camera leaves: end closer, not farther.
+V300388|FOOD|A|Twelve tins in a grid, turn to edge, become a circle with coloured smoke by flavour. Best way to show a range: grid, turn, ring.
+V301268|FOOD|B|Round bee view opens to a normal frame at the honey jar. Mask opening marks arrival; finger dip at the end feels unclean.
+SD00152|UGC|C|Screen recording of a tool, not an ad. Never post the workspace as the ad.
+SD10234|STORY|N|Volleyball.
+SD11685|FASH|B|Red velvet gown on a mannequin in a grey street. One saturated object in a grey crowd; missing face reads strange.
+VB00134|AUTO|B|Card breaks into red pieces that build the station. Pieces keep the card colour, so the link is clear.
+VF01012|FASH|A|Shoe turns to the heel while blue light lines circle it, gum sole stays warm. Cool light with one warm part keeps shape readable.
+SD03947|STORY|N|Day in a life.
+VA00151|HOME|C|Restaurant scene, no dish visible. Name the food and give it a close shot.
+VA00751|HOME|B|Printed box opens and the themed room lands. Same box trick again; the flying mess is dark and unclear for a moment.
+VB00186|JEWL|A|Rings and chains against black leather and blurred street lamps. Silver needs dark matter next to it; hands move slowly so metal can flash.
+SD01989|STORY|N|Transformation.
+SD03390|STORY|N|Transformation.
+VA00979|BEAU|B|Small bottle on black, camera drifts out, soft gold bokeh. Label stays right, but black sides of the bottle melt into the set: needs edge light.
+SD01743|FASH|N|Game fight film.
+SD04385|BEAU|A|Yellow dim worry, then white bathroom, squeeze, foam, rinse, tube beside a clean face. Light colour tells before and after without words.
+SD04532|BEV|B|Runner gets a silly drink mid-race; title first and last. Odd product, played straight; drink itself has only one close view.
+V300352|FRAG|C|Box and bottle cropped at the top for most of the shot, slow slide finds the cap late. Frame the whole bottle before moving.
+SD04739|STORY|N|Tape memories.
+SD10452|FASH|B|Glasses on, place changes; glasses off, back home. Product acts as the switch, which makes it needed in the story.
+SD03449|APP|N|Cartoon parcel joke.
+SD02997|FOOD|N|Horror skit.
+SD01521|UGC|B|One talking shot 15 s, bottle at chest height always in view. Honest look, but no drop on skin is ever shown.
+SD10773|BEV|A|Drawn bottle latte: morning city, cap twist, sip, office, two bottles side by side. Ends with the exact pack twice.
+SD00252|FASH|B|Red hood outfit in rooms lit red to match. Strong colour rule; too many poses.
+SD03169|BEAU|B|Stretch, cream, watch, bike, sun road. Skin care as first step in a day; product seen once only.
