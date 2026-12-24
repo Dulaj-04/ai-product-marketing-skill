@@ -498,3 +498,162 @@ SD08587|FOOD|A|Whole fish, thin slices held up, hot pan, stock, spice and oil on
 SD03529|BEAU|B|Plain face, foam in slow motion, clean face, tube. Good three steps; plan sheet and studio logo take half the time.
 PX9444773|FOOD|B|Phone shot moves from pastry to strawberry. Real light but no clear end point; know where the move will stop.
 PX6430767|FOOD|A|Cake stack low in the frame, big empty wall above; hand drops chips, sets the top. Empty space above leaves room for the hand and for words.
+VA00529|HOME|C|Cartoon room is already bright and full, then the bed vanishes at the end. Things that arrived must stay.
+VF00463|FOOD|B|Knife slices a blue glass berry, clean ringing slices. Satisfying cut, but not food people can buy.
+SD03779|STORY|N|Cat joke.
+SD04941|BEAU|A|Mirror, bottle on marble, gold oil drop, hair flowing like the same gold liquid, foam, mirror, bottle. Liquid and hair share colour and curve: best kind of match cut.
+SD03460|APP|B|Notebook set on the floor of a white void and an office grows. Product starts the change, but people crowd it out.
+SD02574|STORY|N|Basketball.
+VP00049|AUTO|C|Split screens, broken words, tags. Too much in 7 s.
+VB01103|AUTO|B|Tiny toy car drives a snowy big city. Low camera sells scale; falling signs distract.
+V301265|BEV|C|Bottle bursts and becomes a rocket, label garbled. Weapon like shape near a mouth is wrong for a drink.
+SD02205|FASH|B|Messy room to wardrobe to stage; dress only on the last third. Light grows from grey to gold with her mood.
+SD04115|FOOD|B|Cartoon wok: smoke, chop, toss, sauce, plate, taste. Ends on a worried face, not a happy one.
+SD03492|STORY|N|Video chat trick.
+SD05185|STORY|N|Rain wait.
+VP00235|TECH|A|Several robot cleaners join into one, then it slides under the sofa. Low camera at floor level shows the slim body: the benefit is the last picture.
+SD02611|FOOD|B|Night noodles: fridge, onion, flame, plate, eat. Flame shot full frame is the peak; too many wide shots of her back.
+SD03610|FASH|A|Paint lifts off a plate, spins, becomes a red dress on canvas. Colour is the actor from start to end.
+SD03644|UGC|A|Shoes to lens, sole press, mirror, walk, feet from above, talk, knit macro, street. Review shows bend, fit, walk and texture.
+VA00489|JEWL|B|Tag necklace, water beads, wrist, face by water. Cool steel tone all through; phone screen bar at the top was copied from the reference picture: crop references clean.
+VO00371|TECH|B|Tiny off-road toy in snow between boots and taxis. Speed and scale good, toy is dark and small.
+VA00288|TECH|C|Same idea; toy car changes shape three times. Lock the toy by reference.
+VB01168|APP|B|Dull living room, woman steps in close with a pizza app, green name card. Phone near lens is readable; dark face hides joy.
+VF00969|FASH|N|Friends pose.
+V300152|FOOD|C|Penguins, film gear, snowflake, ice cream. No hero.
+PX6757663|FOOD|B|Top view crepes on black wood, fork and knife work. Real food, dark on dark hides edges: use a paler plate.
+PX4051878|BEV|A|Two pale cocktails in a white scene, a hand takes one away. White on white with green only: soft summer look. Taking one is a tiny story.
+PX8698072|BEAU|A|Colour gel macro: pink and green blend, red drop spreads. Real liquid colour play, no object: a good opening texture.
+PX6200528|HOME|N|Holiday table.
+PX6430768|FOOD|A|Top view: sandwich cookies packed in paper by hand. Packing shows care; linen and wood are the only props.
+SD11004|UGC|A|Bottle, drop on hand, spread shine, cheeks, point down in 5 s. Four beats and a pointer to the link: shortest full creator ad.
+SD08555|FASH|A|Black and white dressing, then only red car and carpet have colour. One colour kept for the peak.
+SD11505|BEAU|A|Salon steps in a drawn style: oil, foam, rinse, comb, shine. Warm gold set, black hair gets the light line.
+PX6430755|FOOD|A|Pink wall, pink drink, red cream; hand builds the stack a layer at a time. Food low in tall frame. One colour family in three strengths.
+PX6430758|FOOD|A|Same stack, candle set and lit. A single small event is enough for 20 s.
+PX8892160|HOME|B|Dry grass moves in a light wind, soft grey stage. Still life with only air moving; no clear hero.
+PX9444766|FOOD|C|Dirty plate with crumbs. Never show used plates.
+PX6757665|FOOD|A|Pancakes with lemon, falling oats, huge grey wall above. Side window light, one third food, two thirds empty.
+SD02230|BEV|A|Spices roll into a ring, cup lands, tea and milk pour, sugar and hands make a clock. Top view stop motion where the ring frames the cup.
+VA00702|JEWL|C|Gold smoke rises out of a pile of black boxes. Crowded trays kill the one necklace.
+VB00826|FASH|B|Runner in backlight, water trail, glowing logo, shoe at the very end. Shoe needs more than one second.
+SD02616|STORY|N|Tokyo day.
+VF00066|FOOD|C|Cake cut with two forks while staring at the lens. Cake is dark on dark cloth: light it.
+V300523|TECH|B|Best of the snow toy car set: same car all the way, boots as giants. Low lens, near ground.
+SD00315|APP|N|Game card pull.
+SD02784|STORY|N|Ringside.
+VF00625|FOOD|B|Gift box throws sweets, they rain and rest round it. Box survives the burst and stays the hero: right idea.
+VB00310|TECH|C|Phone shown as a pure white glow, no design visible.
+SD04847|APP|A|Old ship captain checks a map app on a phone at sea. Wrong time joke explains the use in one look; screen gets its own close shot.
+SD10772|STORY|N|Riverside walk.
+PX6757660|FOOD|A|Honey dipper over crepes, top view, lemon halves as sun spots. Slow hand, thick thread, warm side light.
+PX6398610|FOOD|A|Black round plate in the centre of pale grey; toast is built by hand. Circle in the centre makes a target.
+PX6107292|FOOD|C|Raw chicken with dark sauce. Raw meat is not a selling picture; show it cooked.
+PX5617204|FOOD|A|Party table from above; glasses meet in the centre, then leave. Hands come from every side and go: a clean event.
+PX5617084|FOOD|B|Slow slide over a full table. Good for catering; no hero dish.
+PX14010575|BEV|B|Pink cups and sparkling water, slide back. Bubbles in glass are the live part.
+PX4114172|BEV|A|Glass, ice in, cola poured, can set down again in the same place. Hard sun gives crisp shadow on grey wall. Real film proof: 21 s with no cut can hold if each act changes something.
+PX2342561|FOOD|C|Still picture with nothing moving for 12 s. Use a photo instead.
+SD03912|FOOD|A|Tree, olives, stone mill, jar and oil, salad, bottle at sunset. Field to table in one gold light.
+SD10818|STORY|N|Not product work.
+PX16664747|BEV|A|Bar drinks film, 47 s, 14 shots: one glass per shot, smoke, pour, lid lifted, all on black with small warm lamps. A longer film lives on the same light and a new act each shot.
+PX9444778|FOOD|B|Phone slide from pastry macro back to the table. Good texture start; background guests distract.
+SD02645|FASH|A|Cyclist film, 28 s, 19 shots: zip, chain, road, rain, face. Pink kit is the only colour in every shot, so 19 cuts read as one film. Best long form proof so far.
+SD01934|APP|A|Glass cards slide past, one button, a number rises, all shrink into the name. Pale blue air and one orange line; screens float, no phone needed.
+SD11316|STORY|N|Bike swap comedy.
+SD03726|FASH|A|Tiny figure on a huge roof, cape in wind, jewels close, night skyline with a line. Far, middle, near, far.
+SD04635|STORY|N|Girl next door film.
+VA00045|APP|N|Street phone call.
+VF00586|BEV|B|Can close-up jumps to black, fruit gathers in splash, bursts into the can under lamps. Middle to end is right; drop the first two seconds.
+VB00384|HOME|C|Shop photo with people passing fast. Sign cut off; add no crowd until sign is clear.
+VB00618|HOME|C|Toy on white, hand in, then a loud painted room. Room fights a loud toy.
+VO00144|FOOD|A|Fried chicken pile, dip, drip, break apart with steam. Look, dip, break: three acts for any fried food.
+VO00179|FASH|C|Street trick with water in the face. No product, unkind joke.
+VB00062|APP|B|Man in a misty crowd, billboard behind lights up with the name. Billboard is a natural place for text.
+VB00936|FOOD|B|Chip opens a triangle door to a neon world. Shape of the chip becomes the door: strong idea; people inside too small.
+VB01189|FOOD|A|Pizza on a board, chef adds sauce, basil, cheese, fixed low angle. Flour on steel catches back light.
+VF01005|HOME|B|Man sits by a wide sea window. Sells view, not sofa.
+V300594|FOOD|A|Flower, bee, hive, comb, label card. Origin in five pictures, each closer to the product, all yellow.
+VA00998|FASH|C|Lightning and fire behind a dancer. Dress lost in effects.
+SD02472|STORY|N|Roof chase.
+SD10868|STORY|N|Sword rider joke.
+VF01314|FASH|C|Shoes on moving stairs; one shoe is left alone. Looks like an accident.
+SD04688|FASH|A|Round lens wall shot, glasses macro, flowers, boots on stone, full look. Each accessory gets a turn while the outfit stays black.
+PX14208866|FOOD|C|Fruit bowl on a messy table. Clear the table before you shoot.
+PX13815452|BEV|B|Coffee, water and sweets on a blue tray, slow move. Nice set for a cafe; sun missing.
+PX18531556|HOME|A|Comes out from behind a curtain past a chair to a lounge. Reveal from behind a near object feels like walking in.
+PX14208831|FOOD|C|Same bowl; hand hides the fruit most of the time.
+PX6757664|FOOD|A|Honey over crepe from above, cup of tea, lemon, linen. Hand turns honey stick slowly: a loop for social.
+PX6398612|FOOD|A|Plates and bowls slide into empty slate one at a time till table is full. Empty to full is a story with no words.
+PX12109324|STORY|N|Kitten.
+SD10966|FOOD|B|Drawn midnight pancakes, 30 s, 32 shots: fridge light, whisk, pan, rise. Fast cooking rhythm holds; the finished plate comes too late.
+SD10598|FOOD|A|Rider view all the way from road to gate, meal always in the front basket. Product fixed in frame while the world moves.
+SD07716|FOOD|A|Big burger first, then five short bites by different people, then a code to scan. Food, faces, action.
+SD01422|FASH|B|Dress turn by a bright window. White dress in a white room lacks edge; use a pale colour wall.
+SD00910|UGC|B|Market front, host, watch close-up on wrist, host. Place proves low price; watch seen for only 3 s.
+SD03378|FOOD|N|Cartoon ice cream story.
+SD10736|STORY|N|Shop suspense.
+SD10104|STORY|N|Confession.
+PX12009197|FOOD|A|Burrata bowl in 11 shots, 26 s: tomato, cheese set, cut open, bread, dark glaze, basil. One bowl grows, camera angle never changes much.
+PX6757670|FOOD|A|Pancakes, pink wall, honey thread falls from the top of frame. Thread links empty space to food.
+PX6463449|BEV|A|Milkshake dressed piece by piece on grey: cream, straw, biscuit, stick. Fixed frame, jump by jump.
+PX4764770|BEV|A|Ice, milk, whipped coffee spoon, fixed frame, 32 s on cream white. Layers show through clear glass.
+PX10303927|BEAU|B|Oil bottles through leaves, camera drops to labels. Leaf in front gives depth; end is out of focus.
+PX8943204|BEV|A|Dark clay jug, steam in side light, candle. Dark behind steam is the only way to see it.
+PX8210728|HOME|N|Party table.
+SD05287|STORY|N|Stadium tears.
+MV0003|FASH|A|Sports film, 60 s, 59 shots, all black and white. One grade over portraits, matches and studio shots lets very different pictures live together.
+MV0004|FASH|A|One player, one empty court, one lamp glow, 30 s, 25 shots. First shot 3 s, middle under 1 s, last pose 3.7 s, red word, mark. Slow, fast, slow.
+KB0006|APP|A|Three coloured faces of a solid open flat to make a logo on dark grey. Short logo folds have one move and one stop.
+OM10007|FASH|B|14 min screen lesson: sneaker on plain blue, then the same shoe with paint clouds, used as a scrolling web page. Useful idea: make first and last frame, let the paint move between them.
+SD02979|FASH|A|Four dresses, four worlds, back to the first garden. Turn of the skirt hides each change, and the loop closes.
+SD03008|STORY|N|Morning diary of a girl.
+SD10934|STORY|N|Lost camera romance, 2 min, 47 shots. One small camera passes hand to hand and ties the film.
+VB00799|APP|A|Cold bank hall breaks like a shell and becomes a warm home around a phone. Old way grey, new way gold.
+VB01078|AUTO|B|Night drive side view, city lights as bokeh. Calm, but the car itself is never seen.
+SD02851|AUTO|A|Wet race: cockpit, tyre, front pair, top view, side, straight, tail lamps. Every camera position is different while rain and grey stay fixed.
+V301328|APP|N|Coin logo in space.
+V300572|JEWL|A|Necklace, earring, rings on one woman, camera slides to each piece, beige coat. One move, three products, plain clothes.
+VB00133|FOOD|C|Crocodile in a shop with chips; pack art garbled. Mascot takes the shelf over.
+SD10661|STORY|N|Zombie shop.
+HH09631|AUTO|B|Barn, wheel macro, desert circle from above, snow jump with line. Good scale steps; four cuts in 3 s is a rush.
+SD02297|BEV|A|Host at juice wall, picks bottle, sips outside, then fruit at the market. Choose, taste, source.
+SD08152|STORY|N|Costume fantasy.
+VA00069|AUTO|A|Box bursts, smoke fills, car stands as smoke thins. Smoke is the join that hides a hard change.
+VB00318|APP|N|Cat with trading screens.
+VB00622|FASH|C|Red dress try on with grey bars moving at the sides. Start image was narrower than the frame: always make the image in the final ratio.
+V301316|UGC|B|Man in shirt talks; first frame has a white strip and wrong scale. Same ratio fault, then clean.
+SD03774|JEWL|A|Loose gears join into a glass bird that flies to a window. Parts, heart, whole, life: best build order for watches.
+VB00968|APP|A|Drawn eye blinks, shrinks to a badge, name types beside it. Logo starts as a living thing.
+V300687|FASH|C|Cartoon shark dances in blue shoes. Shoes small, nothing sold.
+SD02477|HOME|N|Shop made as a game.
+SD11021|FASH|N|Anime run.
+VF00213|UGC|N|Two friends.
+V300792|FOOD|A|Cucumber cut on wet black slate, back light on water drops, slices fall to lens. Low macro and black make a cheap vegetable premium.
+VB00546|FASH|C|Outfit turn, tiny in a wide white room. Fill the frame or use tall format.
+V301184|APP|C|Gym offer with big sale stickers and changing board text. Text drifts between shots; add text in the editor.
+SD10556|FOOD|B|Cartoon child makes kimchi. Red paste is rich, no brand.
+VA00312|FOOD|B|Man, noodle lift close-up, eating. Bowl is empty at first then full after cut: check food state at each join.
+PX4707083|BEV|A|Fixed glass; light colour moves from purple to blue to clear, 41 s. Changing only the light gives a whole film for one drink.
+PX14466520|FOOD|C|Pasta on a busy cloth under flat lamp. Same food would work on a plain plate.
+PX13916914|FOOD|C|Sugar bowl on green tray, slow pull out to nothing. A pull out needs a reward.
+PX13658668|FOOD|C|Peach opened in hand in a messy room. Opening is good, room is not.
+PX6430764|FOOD|A|Top view, ice cream sandwich made by hand on heart plate, strawberries around. Pink, brown, white only.
+PX6158845|FOOD|B|Hand sprinkles chocolate over pastries from above. Repeats the same act.
+PX6158843|FOOD|A|Empty cloth, plate slides in, topping, hand leaves. Entry, act, rest in 9 s.
+SD10151|AUTO|A|School pick up seen from the seat: wiper, cup, side door slides open, child in. Features shown through a normal day, one red coat to follow.
+SD05091|UGC|B|Live seller style: face, screen, tablet, link card. Eight cuts in 11 s keep it alive; loud.
+SD11699|UGC|N|Child selfie.
+SD08293|APP|B|Horror game: bed, phone camera shows what eye cannot, dark, logo of eyes. Phone screen as the scare; name card clear.
+SD10372|STORY|N|Cat and mouse cartoon.
+SD04849|BEAU|B|Hot pool night selfie, steam and wet skin. Skin real, product never shown.
+PX20111632|FOOD|C|Food in a glass on a bright flowered cloth. Cloth wins.
+PX19958810|FOOD|C|Jelly on the same cloth. Same fault.
+PX16664748|FOOD|A|Restaurant: table, board, pizza with cheese, close, salad, shared table. Pink room and dark corners repeat in each shot.
+PX12009142|FOOD|A|Pasta dropped in bowl, green, cheese snow, hands turn the bowl. Four cuts, one angle, bowl never leaves.
+PX11487648|FOOD|A|Pot slides into a waiting empty space from above, small turn. Leave a gap, then fill it.
+PX9444765|FOOD|C|Phone moves too much around pancakes and ends sideways.
+PX8943207|BEV|A|Steam column up a tall dark wall, small pots below. Tall frame used by steam.
+PX6463442|BEV|A|Two jars, third slides in, hand fixes straw. Range shown by arrival.
+PX6463440|BEV|A|Milkshake topping by jump cuts, plain grey, long hold after.
+PX6430761|FOOD|A|Caramel thread falls through a tall empty wall to a cookie stack. Tall format gives long pours their space.

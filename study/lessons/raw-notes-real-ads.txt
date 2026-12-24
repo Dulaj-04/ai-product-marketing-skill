@@ -1,0 +1,90 @@
+AD000|APP|B|Blue home at night; one delivery app shape in bright green is the only odd colour. Save one colour for the brand.
+AD001|STORY|N|Dark art film.
+AD002|APP|B|Office joke, then plain white card with phone, clock and medicine. Story in dark, offer in white: viewer knows the offer has started.
+AD003|FOOD|A|A bus is wrapped with the burger brand while passing brick streets. Show the making of the stunt as well as the stunt.
+AD004|AUTO|A|Parked cars at dusk, quiet still frames, then a line about earning without driving. Still car is the idea, so the camera stays still.
+AD005|FOOD|A|Friends in a park do a silly trick for one euro, then a purple price card with burger. Joke explains the price before the price is shown.
+AD006|STORY|N|Health warning film.
+AD007|HOME|A|Yellow wall, green plant, hands; split frames and one line of words. One plant and one yellow carry every layout.
+AD008|FOOD|B|Many homes, taxi and shops lead to one tub of food at the counter. Product as the meeting point of many people.
+AD009|BEV|A|Dark fridge opens, bottle lit in front, pour, sip, day begins, three bottles in a row. Fridge opening is a natural curtain.
+AD010|APP|B|Old hunters and a modern worker share the same need. Matching faces across time makes one point; product shown late.
+AD011|FASH|B|Dark dream scenes with one bright shoe. Shoe is the only clean colour.
+AD012|HOME|A|Dull sofa day marked by a small switch word, then city in sun, then name with the same switch. A small sign repeated ties start to end.
+AD013|BEV|B|Bar photos and big words on dark blue and lime. When you have only stills, use strong type and two colours.
+AD014|HOME|A|Big hairy creatures make a mess on a warm set, then cleaner head pulls dark dirt from the carpet close to lens. Fun mess first, macro proof next.
+AD015|BEV|N|Road safety film.
+AD016|STORY|N|Family evening.
+AD017|STORY|N|Health talk.
+AD018|HOME|A|Hotel in many small stories, all in red, gold and wood with old film borders. Same room colours bind many guests.
+AD019|APP|A|Each web page turns into a real coloured room set. Screen design built as a real place; one flat colour per set.
+AD020|STORY|N|School walk.
+AD021|STORY|N|Social film.
+AD022|FOOD|A|Garlic and seeds in hard side light, jar half buried in spice, view from inside the jar lid, seeds fly, steak on fire, jar by the steak. Best real reference for spice: from raw to jar to meat, dark set, warm light.
+AD023|APP|N|Campaign report.
+AD024|HOME|C|Wood work that ends in a coffin: shock with no product.
+AD025|FOOD|B|People wear a paper crown on a simple backdrop. One cheap object from the shop becomes the symbol.
+AD026|FOOD|B|Snack mascot in a canyon adventure; pack flies in once. Big film, tiny product.
+AD027|HOME|A|Drawn waves, clay and old film burst out of kitchen appliances. Each feeling gets its own material but all start from the oven door.
+AD028|FOOD|A|Local jokes each tied to one burger part, then two burgers side by side on black. Ingredients told by people, not by labels.
+AD029|HOME|A|Plain white set, one object, short black words with a price. Quiet shop style: more space means more trust.
+AD030|BEV|A|Lonely keg in a dark empty bar, slow close views along the metal edge, name, then two beers beside it. Rim light on metal and slow moves turn a plain barrel to a hero.
+AD031|BEV|A|Wine bottle on black, gold painted people, only gold and black. People wear the label colours.
+AD032|FASH|A|Old TV, worn film of tennis, then shoes on blue court in the same film grain. History shown by film texture.
+AD033|TECH|C|Stock pictures with yellow text boxes each time. Reads as slides, no idea.
+AD034|BEAU|A|Dark snake winds through white letters and becomes the initials of the illness. One black form on white, one long move.
+AD035|HOME|B|Man sees horses in windows, cars and walls through the city. A single motif placed in each shot.
+AD036|APP|A|Two shoppers, each with an own colour world: red pink and green yellow. Colour tells who is who.
+AD037|FASH|B|Santa on holiday; text at the end by a fire. Funny contrast, product unclear.
+AD038|STORY|N|Health service film.
+AD039|BEAU|A|Father and baby in cream light, tin with spoon in the middle, tin alone on gold. Skin, light and tin all share cream gold.
+AD040|FASH|B|Tennis player with round monsters, each with own colour and name. Good way to introduce a range to children.
+AD041|BEV|A|Battle stops for a beer; title gives place and year; ends with glasses together. Heritage told as a joke.
+AD042|FOOD|A|Farm, old photo, table from above, cheesy bread pull. Heritage proof, then appetite.
+AD043|AUTO|B|People in shops and fuel stations, each with one green item. Brand green hides in every scene.
+AD044|APP|B|Friends joke, then product cards with prices on black and orange. Cards are clear but long.
+AD045|APP|N|Game clip.
+AD046|FOOD|C|Too dark to see; last line on fast food after people who do not eat there. Clever, needs patience.
+AD047|BEV|A|Match day crowd, drums built in the shape of the cans logo, two cans held in sun. Brand sign becomes a real thing to play with.
+AD048|STORY|N|Light show.
+AD049|TECH|B|Black cards with white words between real camera work. Clear chapters; many cards slow it.
+AD050|HOME|N|Town report.
+AD051|APP|B|Fake money placed in streets leads to a phone lesson. Stunt plus use.
+AD052|STORY|N|Social film.
+AD053|STORY|N|Friendship film.
+AD054|STORY|N|Talking people on cream.
+AD055|FASH|A|Coats in storm, sewing close, torn part and photo album pages. Repair service shown as memory, words stitched in.
+AD056|FRAG|A|Sea cliff with mark, face in wind, lava at night, name in burning light. Water to fire in one day; mark stays small in the corner.
+AD057|STORY|N|City thanks film.
+AD058|FASH|A|People as giants bending over a city, denim fills the sky. Scale trick makes cloth look like landscape.
+AD059|APP|B|Football in painted colours, green in all shots. Strong colour, name of service late.
+AD060|APP|B|Radio brand with blue and red sets. Colour fixed; many people.
+AD061|FOOD|A|Logo on dark tiles, buns fill frame with one word, eaters at night, car, burger at last. One dark night look makes the hot food glow.
+AD062|APP|B|Same joke told three times with logo between. Repeats can be chapters for a longer film.
+AD063|HOME|A|Makers at desks, each with own colours, machine always in view. Range of users, one tool.
+AD064|APP|N|Festival calls in tall frame.
+AD065|TECH|A|Phone, vacuum, fridge shown inside a mother and daughter tale. Many products, one home, one story.
+AD066|STORY|N|Split screen social film. Idea to borrow: left colour, right work, same pose.
+AD067|FOOD|A|Rider passes houses while huge social posts stand on lawns. Phone world placed in the real street.
+AD068|HOME|N|Graduate song.
+AD069|APP|A|Green light travels through night, sails and windows to a winter sky. One colour as the guide through a one minute film.
+AD070|STORY|N|Pharmacy talk.
+AD071|JEWL|A|People made of gold dust on black, then the watch in the same dust, then the group again. Product and people share one material.
+AD072|STORY|N|Talk pairs.
+AD073|AUTO|A|Safety system tested inside a crash game. Proof in the worst place.
+AD074|TECH|A|Same blender in 1989 and 2008 kitchens, then white kitchen and child. Age shown by room style, machine stays centre.
+AD075|STORY|N|Chicken street talk.
+AD076|HOME|B|Milk pack patterns linked to young people outside. Pattern copied in clothes; pack rare.
+AD077|APP|C|Dark family drama ends on phone texts. Link unclear.
+AD078|BEAU|B|Son and mother in pale kitchen, small bottle near the end. Warm but slow.
+AD079|BEV|A|Black set, white rim light finds the bottle edge, three sizes, giant logo crop, one word, cap turned. Best real study for bottles: edge, shape, name, detail.
+AD080|FOOD|A|280 seen as till number, room door, price and taxi. One number placed in each scene builds the price.
+AD081|FOOD|N|Food mascots picnic.
+AD082|STORY|N|Seat belt film.
+AD083|FASH|B|Dark blue cards with orange words between backstage photos. Works with stills only.
+AD084|FASH|A|Tilted low camera on a queue for new clothes, soft liquid card at end. Tilt means trouble, flat means calm.
+AD085|TECH|B|Six styles in one film: TV, neon, comic. Fun, loses the product.
+AD086|BEV|A|Can in hand, then a hand actor jokes in a red dark room, can by the glass in the last frame. Cheap set, clear joke.
+AD087|AUTO|A|Car seen through a closing door gap, roof glass, inside view with line. Looking through a gap gives want.
+AD088|AUTO|A|Wiper, tunnel, lamp, night view screen, wheel, whole car, all black and white. Macro parts first, whole car last: same shape as the user's perfume film.
+AD089|FOOD|A|Red card, night drones draw the logo, phone, burger on red. Stunt proof then food.
