@@ -331,3 +331,170 @@ SD01521|UGC|B|One talking shot 15 s, bottle at chest height always in view. Hone
 SD10773|BEV|A|Drawn bottle latte: morning city, cap twist, sip, office, two bottles side by side. Ends with the exact pack twice.
 SD00252|FASH|B|Red hood outfit in rooms lit red to match. Strong colour rule; too many poses.
 SD03169|BEAU|B|Stretch, cream, watch, bike, sun road. Skin care as first step in a day; product seen once only.
+V300620|APP|C|Paint city, 25, balloons, red cloth, big letters in one shot. Anniversary film needs one picture: the number.
+SD10312|STORY|N|Morning vlog.
+SD02420|APP|N|Tool demo recording.
+SD03312|BEAU|A|Curly hair, iron passes slowly, straight curtain of hair turns to camera. Show the strand while it changes, light bars behind make shine lines.
+SD00321|APP|N|Cartoon show trailer.
+SD02886|STORY|N|Evening walk.
+VA01074|FASH|A|Orange wallet arrives small, turns to show metal, cards, strap, then lands front on. Grey set with one top light; each angle answers one question.
+VF00285|TECH|B|Light draws a circle, mouse breaks apart and joins inside it. The ring is a good stage; broken plastic pieces look like damage, not parts.
+SD08897|AUTO|B|Factory line in fast time: frame, dash, body, car rolls out. Good proof film; workers blur so nobody distracts.
+VB00479|HOME|A|Slide along the desk edge while its light changes colour, then wide of the set. Edge macro first, full object after.
+SD04771|STORY|N|Room walk film.
+SD08550|AUTO|A|Glass-like blue outline of engine turns solid, cabin, then white car under lamps for 8 s. Ghost to solid explains engineering, long hold sells beauty.
+SD00055|JEWL|A|Watch lies on cracked lava, camera rises from low side to straight top view as cracks glow. Light under the product comes from the ground, so metal looks hot and heavy.
+SD01345|JEWL|A|Sand spins, gears rise out, case closes, sand falls away, clean front view on dark. Material and metal share gold, so the build feels natural.
+SD03647|HOME|A|Bulb wire grows into tiny lit streets, camera pulls out to the bulb again. Start and end on same framing: closed loop.
+SD04090|FASH|B|Bed, necklace, wardrobe, heels, lift doors, street. Doors opening act as the cut to the outside; no brand shown.
+SD05103|FASH|B|Violet cloth cut and thrown on a dark bench, button macro. Tailoring as action; ends on smoke instead of the dress.
+SD07715|STORY|N|Home tape.
+SD08252|FASH|B|Shell dress breaks into birds then ink. Lovely picture, dress is lost half way: bring it back at the end.
+VA00480|FOOD|B|Courier walks in with a box and passes the camera, one shot. Box logo faces us only for 3 s: turn the box, not the man.
+VA01080|BEAU|B|Yellow mascara and box on pink, camera backs away. Yellow on pink is loud and fresh; long made-up words on the pack broke.
+VB00496|FASH|C|Studio lamps and a shop sign in view, boot melts in. Brown boot macro is good; start there and hide the lamps.
+VF00383|APP|C|Message icons turn to a tower in clouds. Too far from what the firm does.
+VF01008|HOME|C|Text only card with spelling faults for a furniture shop. No furniture shown. Add words in an editor.
+SD02034|APP|B|Album cover card with slow drift. Works as a still notice; no reason to be video.
+SD09142|BEV|A|Time stops as a man slips and coffee flies; camera walks round the frozen splash. Frozen liquid lets people study it: great for one drink shot.
+VP00317|FOOD|A|Flat bread slides in, rows of filling stack by stop motion, cream draws the bell logo. Food makes the logo itself.
+VB00175|BEAU|C|Label language changes, machine and herbs unrelated, busy green glow. Health jar needs calm white and one herb.
+VB00325|APP|C|Suits walking in a lobby, company name misspelled. Says nothing.
+VB00523|FOOD|A|One drop of sauce falls, waves up, wraps and bursts into the full plate, logo above. Black set, one start point, chain of cause and effect.
+V301281|AUTO|B|Branded crate walls fall outward to show the car, hall lights up. Walls falling out is clearer than an explosion.
+V301301|FASH|C|First frame shows another garment, then hoodie turn. Hoodie part is right: grey on pale grey with one window light. Trim the start.
+SD00466|FOOD|B|Cat cooks at one fixed table. Cute, but pancakes sit at the edge and are small.
+SD00524|FOOD|B|Bite, lens reflection, sea, back to plate. Taste memory with a return to the plate is a sound shape for origin stories.
+SD03915|STORY|N|Boat scene.
+SD08596|FOOD|A|Five pans in five close shots, each a new colour, then the full red table from above for 5 s. Many parts, one feast.
+SD10271|BEV|B|Jump in river, crowd passes a cold bottle. Old film look; bottle too small to name.
+VA00254|BEAU|C|Swatch list, face, three lines of moving text at once. The peel moment is the ad; show only that.
+VA00302|HOME|A|Plain box jumps, bursts, bedroom builds, yellow throw lands last. One coloured item landing last ends the build.
+VB00860|TECH|C|Hologram, smoke, glasses, sound wave, phone. Four products and four effects, none clear.
+VF00698|HOME|C|Family on a lawn, name at end. Nothing says what is sold.
+V300108|HOME|A|Same box idea with a pale room and one dark curtain. Pieces fly outward then settle; hold 3 s after.
+V300133|HOME|A|Smaller box makes the result feel bigger. Size gap between start and end is the wonder.
+V300356|UGC|A|Shop keeper walks in, reaches to the shelf, brings the jar to the lens. Reaching gives a natural reason for the close look.
+V300861|FASH|C|Bag bursts like a shell and leaves broken bits. Never damage a luxury bag, even for a trick.
+SD02377|APP|N|Phone habit film.
+SD02478|STORY|N|Eighties day.
+SD02695|FOOD|B|Candles lit, party, cork, toast. Event film; every light source is warm and small. Cake only seen once.
+SD05187|STORY|N|Family film.
+SD05271|STORY|N|Family film.
+SD10936|STORY|N|Crash scene.
+VA00391|AUTO|B|Old brown car turns to a black one at a traffic light with a bank sign above. Loan benefit in one gag; two cars side by side make it clear.
+VB00833|AUTO|C|Pod opens to glass car and many screens. Same trick with cold neon: car becomes smaller than its room.
+VB01025|JEWL|B|Gold see-through clock held still, warm backdrop same hue. Rich, but nothing moves: let gears turn.
+VB01125|HOME|B|Toy box opens to a themed room; captions name each stage and spoil it.
+V300882|FOOD|A|Cereal falls in a tilted white jar, milk follows, blue backdrop. Tilt lets us see inside; blue makes milk look colder.
+SD02577|BEAU|B|Towel, mirror, brush, lash. Clean white and stone, but no product is named or shown.
+SD03754|STORY|N|Surf film.
+SD05280|FOOD|A|Flame, butter, toss, salt, sauce, wipe, plate under one lamp. Black room and side light; every shot has one falling or rising thing.
+SD07690|STORY|N|Cat camera.
+VF00420|FOOD|B|Bitten ice cream bar stands in a gold kitchen. Busy gold behind competes; nut bumps show well with side light.
+VA00092|HOME|A|Box on pure grey unfolds to a bed set. No room at all, so eyes go to furniture. Good for shop pages.
+VF00624|APP|C|Logo card explodes to a class room. Logo first and garbled words after.
+VP00260|TECH|A|Box in box in box, each cleaner than the last, colour only at the end. Layers build want before the reveal.
+SD01865|FOOD|A|Cheese pull, oil drop, steam, chips fall, burger from far to very near. One texture per shot, dark set all through.
+SD04701|AUTO|B|Bike pair with glowing wheels, cockpit, city. Wheel ring in amber against blue city makes a clear signature.
+SD01209|HOME|A|Cliff house built in fast time from one fixed view, ends at dusk with lights on. Fixed view plus dusk ending.
+SD10495|STORY|N|Cartoon fight.
+SD02121|APP|N|Finance live stream.
+SD02924|FOOD|B|Raw meat, grill, sides, scissors, full table. Tight food shots good, but the plan sheet stays on screen under the film.
+SD04655|FOOD|A|Cut, sear, sauce, pour on rice, egg, bowl. Bowl shape returns three times and fills up: progress is easy to follow.
+SD10990|STORY|N|Diner comedy.
+SD10930|FOOD|B|Wide lens food challenge, item near lens in each place. Near-lens food is strong; five foods means no one hero.
+SD02237|STORY|N|Airport arrival.
+SD02473|STORY|N|Eighties day.
+SD02698|AUTO|A|Tiny capsule planted in soil, ground swells, car grows out. One silly promise carried in one macro frame, no cut.
+SD03599|FASH|B|Blue car, cream shirts, ice cream, instant photo. Photo at the end closes the day; clothes stay in one cream family.
+SD03950|FASH|N|Character board.
+SD05034|BEAU|B|Same face, same frame, timer on top, steps change. Locked face is ideal for before and after; timer numbers are wrong.
+SD02135|APP|N|Game trailer.
+SD02179|BEV|A|Shaker, dust, shake, pour on ice, foam, stir. Fixed black slate and cinnamon in the corner: hands bring each thing in.
+SD10189|JEWL|A|Tiny watch far on a desk, into the gears, a small steam train grows on the dial, back out. Go in, find a world, come out.
+VF01216|JEWL|A|Clear watch turns a full circle on mid grey. Turning glass needs grey behind, so both dark and bright edges show.
+V300474|FASH|C|Bag held near a bin with a phone look, slow zoom. Real, but setting makes it look second hand.
+V301147|AUTO|A|Thin light line draws a box, walls part, car stands in a white bay. Line light first, full light last.
+SD02219|FOOD|A|Stern cat cooks tomato eggs; pan from above, pour, plate close. Two strong colours, red and yellow, on black.
+VB00387|HOME|A|Blue box fills the frame, camera is already close; furniture comes out. Yellow blanket matches the logo: brand colour lives in the set.
+VB00731|BEV|C|Can sprays light and a night city party appears; can ends tiny. World got bigger, product got smaller.
+VF01279|BEAU|A|Green jar in a crown of green cream, camera out then in, label reads. Splash behind the jar, never in front of the label.
+V300228|FOOD|C|Dessert changes shape, then letters in red jelly. Three ideas in one bowl.
+VA00330|HOME|C|Box flashes white, class items fly about. White flash hides the build; it feels like a glitch.
+VB00888|BEV|A|Coffee bag floats and turns once under one top lamp, its shadow below. Shadow on the floor gives weight to a floating pack.
+VF00438|BEV|A|Dark can leans at an angle, slides close until gold crest fills the frame, foam glass beside. Gold on navy with stars from the label art.
+V300675|BEV|B|Can on a mountain, big fly over a cliff race, can with wings. Can at both ends holds it, middle is hard to read.
+SD00175|TECH|N|City drone flight.
+SD10862|HOME|A|Bare concrete to warm living room, order is walls, lights, wood, furniture, plants. Natural order of work makes it believable.
+VB00333|HOME|C|Room is already full of pattern, so the change is hard to see. Start empty.
+VF00815|FOOD|C|Bar snaps to show nuts and layers, lovely. But empty text slots were printed on screen. Never leave place holders in a prompt.
+VF01168|FOOD|A|Oil falls to a spoon, drips off, camera follows the thread down into a jar. Follow the liquid: one move, three stages, white backlight.
+V300408|FOOD|A|Chef sets the last flower, hands leave, plate stays under a warm lamp. Hands leaving is the ending.
+VP00063|FOOD|C|Two spoons and a stare behind a small cup. Face pulls eyes from the dessert.
+SD08566|BEAU|A|Face, brush through lashes in huge macro, closed eye opens, full figure. Eye opening is the reveal.
+SD08530|TECH|B|White line, bars, wave, circle, star, then name. Good logo film for sound or tech; not for objects.
+VA00474|APP|C|Design office with product on screens only. Too far from the product.
+VA00977|BEV|A|Frosted fridge door wiped and opened, rows of cold bottles, one taken. Frost first makes you feel cold before you see the drink.
+VF00462|FOOD|B|Bar pack on white just grows slowly. Safe for label but dull; add a light sweep or a fall of sweets.
+V300448|BEAU|C|Body model with moving colour in lungs. Claims of healing need proof and may be refused by ad rules.
+VB00579|BEV|C|Smoothie with fear text about doctors. Unsafe health claim and bad spelling: do not copy.
+VF00283|HOME|A|Sofa parts lift, turn and lock into a corner sofa in a brick room. Shows the parts idea with no words.
+VA00103|HOME|A|Box build, pale room. Green curtain is the frame edge which helps the eye rest.
+VA00104|HOME|B|Same build, box pieces stay on the floor at the end. Say box is gone at the end.
+VB00730|AUTO|A|Tall dark doors with light seams open to a white car. White car on black needs no other colour.
+VB01095|AUTO|B|Black car in a black hall, only lamps seen. Dark paint needs a white floor or long side light.
+VF00391|HOME|B|Too many pieces fly, some float at the end. Limit to ten items.
+VF00860|APP|A|Logo turns like a coin while sound lines circle it. Mark is readable at start and end.
+VF00918|TECH|A|Laptop opens by itself on a glass desk, bright screen reflects under it. Screen is the only strong colour.
+V300787|FOOD|B|Huge burger close-up, then the man bites. Sauce leaves in a strange string: ask for no flying sauce.
+SD03597|STORY|N|Football film.
+SD10322|BEV|A|Box, lid, sachet, flowers fall in the pot, tea turns gold, set together. Full ritual, one warm wood table, hands only.
+VP00302|HOME|A|Broken room is fixed by fast moving workers, then a box glows. Service firm shown by speed and clean result.
+VF00780|TECH|B|Box opens, cameras float in a loose group. Lay out items in a clean row, not a pile in air.
+VA00727|FOOD|B|Red hot blade cuts ice slowly. Hot and cold in one frame holds the eye; what is sold? The knife should carry its name.
+VB00355|AUTO|A|Car slides on snow, comes at the lens with lamps on, turns away. Blue grey world, lamps are the only warm white.
+V300501|HOME|B|Box takes a house shape before opening: cute sign of home. Rest is the common build.
+V301122|FOOD|C|Tiny drink cans poured on toast. Surprise only; no one wants to eat metal.
+SD01302|STORY|N|Cat run.
+SD02727|TECH|A|Phone back, light crack in the middle, parts drift apart in order, close again. Light line warns us before the split.
+VA00806|BEV|B|Cherry branch, hands, beans form a bell, cup with steam. Split screen in the middle breaks the flow; the rest is a good origin path.
+VB00035|TECH|A|Logo spins, melts to liquid metal, opens to show ear buds, case rises. Logo turns to product in clean white.
+VF00897|BEV|A|Can on white, camera climbs over the top, red fills the frame, white logo. Pack colour becomes the end card.
+SD02627|HOME|B|Desert dawn, room, coffee, curtain, pool, front. Wide to small to wide; too many holiday ideas but light stays the same.
+SD03515|HOME|A|Paper cut Japan pops up scene by scene on one cream paper. One material across all scenes is the glue.
+HH09503|JEWL|C|Space suit men and gears in blue. Watch never seen whole.
+SD10433|STORY|N|City illusion.
+VO00278|HOME|B|Green case opens to a clinic desk. Case matches the job, good for trade kits.
+VA00800|TECH|B|Machine in lightning, then clean on white. For factory gear skip the lightning; white view is what buyers need.
+VA00766|HOME|C|Black liquid makes a black bed in a black room, then bed vanishes. Hard to see and ends empty.
+VB00187|HOME|A|Box folds out into a big red bouquet with ribbon on a dim shop bench. Dark set makes flowers glow.
+VA00359|TECH|B|Real machine photo, shoe appears under the needle. Honest demo of use; shoe shape changes.
+VA00492|BEV|A|Green, pink, violet, blue juices fall in one glass on black. Straight streams, thick bubbles; colours stay side by side, not mixed to brown.
+V300603|TECH|B|Machine and shoe with bright sparks. Sparks on leather look like damage.
+SD08759|STORY|N|Ship scene.
+VB00466|FASH|A|Dot of light, lines, blue shoe drawn, real shoe lands on a track, three words above. Line drawing to real thing, then ground.
+SD02368|FASH|A|Shirt, trousers, jacket, watch, chain, glasses, mirror. Each item gets one close shot; wide only at the end.
+VO00328|AUTO|B|Blue engine drawing inside black car, wheels glow, hood opens in a strange way. Keep parts fixed when they open.
+VF00397|HOME|C|Starts with a ghost of two pictures over each other, then hard jumps. Tell it: one continuous shot, no fade.
+SD02132|STORY|N|Airport arrival.
+VO00377|AUTO|B|Driver view at night, rain on glass, badge in the centre. Strong feeling of owning; background too sharp and bright.
+VA00307|AUTO|A|Empty field photo, fuel station rises in the same view, cars come. Best film for a new branch or building.
+V301308|AUTO|A|Key floats, red beam, car builds under it in the same red. Key is small promise, car is the pay off.
+VF00935|HOME|B|Bed lifts from the box with gold dust; too dark at the edge. Warm glow sells comfort.
+SD10982|BEV|A|Drawn rain window, lemon picked, plant watered, tea with lemon slice. Rain outside, warm inside.
+VB00312|BEV|B|Long coffee pour from a brass pot to a small cup, cropped tight. Culture shown by dress and pot; end shows no full cup.
+VF00508|HOME|A|Photo frame, slow slide back, sun from side. Pictures inside carry small movement.
+PX6398608|FOOD|A|Top view on slate; plate, bread, olives, fork come in one by one by hand. Real tabletop: each item lands and hand exits before the next.
+SD03586|FOOD|A|Knife cuts a cola can and it is cake inside. One wrong expectation, one cut, bright plain kitchen.
+SD03821|FASH|A|Hide, buckle, stitch, bag on cream, bag worn, bag in bench light. Material, detail, whole, use, whole again.
+SD02961|JEWL|A|Parts in air, gears macro, blue dial, side crown, dial, full watch on dark. Blue dial against rose gold; ends on complete watch.
+SD03084|HOME|A|Red mixer: box, badge macro, flour burst in bowl, spin on white, logo. Flour cloud is the only effect and has a cause.
+SD03641|BEV|A|Barley, copper drip, barrel, nose at glass, glass by fire. Gold to deep amber as the drink grows older.
+SD04018|TECH|A|Speaker film in chapters: silence, signal, sound. One word per shot on dark walls; light ring behind the last shot.
+SD11514|FOOD|N|Kittens on a plate.
+SD01520|FASH|N|Dance film.
+SD08587|FOOD|A|Whole fish, thin slices held up, hot pan, stock, spice and oil on top. Slice held to light proves freshness.
+SD03529|BEAU|B|Plain face, foam in slow motion, clean face, tube. Good three steps; plan sheet and studio logo take half the time.
+PX9444773|FOOD|B|Phone shot moves from pastry to strawberry. Real light but no clear end point; know where the move will stop.
+PX6430767|FOOD|A|Cake stack low in the frame, big empty wall above; hand drops chips, sets the top. Empty space above leaves room for the hand and for words.
