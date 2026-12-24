@@ -88,3 +88,12 @@ AD086|BEV|A|Can in hand, then a hand actor jokes in a red dark room, can by the 
 AD087|AUTO|A|Car seen through a closing door gap, roof glass, inside view with line. Looking through a gap gives want.
 AD088|AUTO|A|Wiper, tunnel, lamp, night view screen, wheel, whole car, all black and white. Macro parts first, whole car last: same shape as the user's perfume film.
 AD089|FOOD|A|Red card, night drones draw the logo, phone, burger on red. Stunt proof then food.
+AD091|FASH|A|Jackets in a dark hall lit by a projector; clothes appear on the wall, then on the man. Projected image as the change device.
+AD092|STORY|N|Social film.
+AD093|BEV|A|Black and white coast, stage, city; the bottle arrives in soft colour at the end. Colour kept for the product.
+AD094|BEV|C|Loud text cards and beach pictures. Dated, no product feel.
+AD095|HOME|B|Man at a shop till with bulk packs dreams of fire dancers and sea, red card. Dull now, bright dream, back.
+AD096|AUTO|A|Black and white comic lines; the car in white with red seat; drawn sketch turns real. Speed drawn by hand.
+AD097|HOME|A|Paint shop: balls, rings, ribbons, tiles, each set in soft pink, green and rust with the name built in. A colour family makes many odd objects one brand.
+AD098|AUTO|A|Vans with different painted trades, tunnel, line up. Same body, new sign, shows who it is for.
+AD099|FASH|N|Football club film.

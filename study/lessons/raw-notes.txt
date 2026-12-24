@@ -657,3 +657,182 @@ PX8943207|BEV|A|Steam column up a tall dark wall, small pots below. Tall frame u
 PX6463442|BEV|A|Two jars, third slides in, hand fixes straw. Range shown by arrival.
 PX6463440|BEV|A|Milkshake topping by jump cuts, plain grey, long hold after.
 PX6430761|FOOD|A|Caramel thread falls through a tall empty wall to a cookie stack. Tall format gives long pours their space.
+V300965|APP|N|Bees and coin cartoon.
+SD10208|STORY|N|Door joke.
+SD08480|FASH|N|Costume change of a group.
+VO00202|FOOD|B|Fish plate, almost still slide. Safe and clear, no steam or drip to wake it.
+VA00049|FASH|B|Diver from board to water in one side view; surface line splits the frame. Clean path, no product name.
+SD03014|FOOD|C|Cooking steps are good macro but a masked face covers a quarter of the frame all the time.
+SD00277|FASH|B|Black leather backstage, mirror slit of light. Rich mood, then 4 s of black with nothing.
+VP00094|BEAU|A|Orange in hand becomes the bottle, then foam and water. Fruit to bottle in the same hand is a clean swap.
+V300174|FRAG|B|Bottle held at chest, smoke rises. Bottle size and place right; smoke covers face at end.
+SD10676|STORY|N|Yard work diary.
+SD11493|UGC|N|City travel diary.
+SD03125|BEAU|B|Make up steps, face close, short text each step. Order is clear; products never shown.
+VA00121|AUTO|C|Old red car outside, modern screen inside. Interior does not match the car.
+V300039|APP|N|Desert magic.
+V300589|STORY|N|Traffic night.
+VO00289|UGC|A|Gym host inside, camera moves back until the lit sign is above. Pull out gives a reward: the name.
+VA00873|UGC|C|Head cut in first frames, sign text changes. Frame the face first.
+VB00300|APP|C|Man in ring with fish and carts. Too many symbols.
+VB01182|FASH|A|Yellow dress, start on cloth, rise to face. Cloth first keeps the product as hero; green behind makes yellow pop.
+V300974|APP|C|Plane then paper list with broken spelling. Never let the model write lists.
+V301155|BEAU|B|Man takes syrup, pack on table, gold window. Pack on edge, clear light.
+VB00226|FOOD|N|Cat in fast food kitchen.
+VB00268|HOME|A|Wand of light turns old wood hall into finished furniture. Raw to made in one light burst.
+SD11266|HOME|B|Cartoon cat ignores toy, loves the box. Honest joke, but tells people the product failed.
+VA00109|BEV|B|Truck with box drives away in rows of plants. Lines pull the eye, product shrinks away: better play in reverse.
+PX5025812|BEV|C|Beer and food, table blurs at end. Two heroes.
+PX6200526|HOME|N|Candles party.
+PX4030685|BEV|C|Tea top view with rough jumps.
+PX2934978|HOME|A|Still room, only the sun moves and candle glows. Time of day as the only motion.
+PX18350075|FOOD|B|Steamed cake on leaf, steel plate. Local plate is honest; light flat.
+PX14141166|HOME|B|Lamp then slow turn through the room. Lamp start is good; turn too long.
+PX14050434|FOOD|C|Dates and coffee, wandering camera.
+PX13741243|BEV|B|Tea glass, hand turns it. Colour rich against pale stone; items behind should go.
+PX13741234|FOOD|C|Pizza tray among used plates and scissors.
+PX13730861|FOOD|B|Eggs arrive one by one. Count up works; plastic behind spoils it.
+PX13658717|FOOD|C|Apple becomes half apple by jump. Too near at end.
+PX10079689|FOOD|B|Orange close, tiny move. Colour strong, nothing happens.
+PX6757661|FOOD|A|Biscuit letters placed to spell the day beside pancake. Real letters on set are a safe text idea.
+PX6430752|FOOD|A|Cream, berry, top biscuit on white, all parts in view. Parts on the table tell the recipe.
+PX6398849|FOOD|A|Taco, corn, chip dipped on bright green. Flat green under orange and red food is a poster look.
+PX6279060|BEV|B|Mint cup on mint table, orbit. Cup and table in one colour; orbit loses the cup half way.
+PX6279057|BEV|B|Top view rises to show people sharing. Good reveal; end too wide.
+PX6158848|FOOD|A|Bread ring sliced from above on white, few props.
+PX6158846|FOOD|A|Cocoa dusted over the ring, spice sticks at edges.
+PX6158842|FOOD|A|Slices on black plate on white, one hand moves one piece. Negative space sells craft.
+PX6107295|FOOD|A|Meat sliced and fanned on black slate. Dark on dark with light only on food.
+PX4051879|FOOD|B|Muffin eaten, side angle. Fine, empty left side unused.
+PX7477046|FOOD|B|Spice jar base close, tiny move. Texture, no full view.
+PX7331309|FOOD|C|Breakfast plates cut off on all sides.
+SD10794|BEAU|A|One face, six hair styles, name of each on screen, same beige wall. Change one thing only.
+SD02255|BEAU|B|Live style skin care, face close, cream tube late. Show tube by second three.
+SD02449|APP|A|Poster stays still, only outline light and dust move. Cheap way to make a poster alive with text safe.
+PX11793723|BEV|A|Empty double wall glass, coffee, cream, stick, hand lifts it away. Full life of a drink, one angle, grey.
+PX4764773|BEV|A|Milk glass, coffee poured slowly over it makes a clean layer. Beige cloth, empty top for pour.
+PX10303932|BEAU|C|Oil bottles shot by a moving hand. Labels sideways.
+PX5617536|BEV|A|Red wine pour with candles behind, glass lifted. Back candle light shines through red.
+PX9444769|BEV|C|Cafe table slide with three drinks and no hero.
+PX7615356|HOME|A|Hand writes welcome on heart board near lamp and candle. Handwriting as text.
+PX6463616|BEV|A|Pink shake on pink wall, topping steps, last wide hold. Tone on tone with dark chocolate as contrast.
+PX6463444|BEV|A|Two shakes, one already done as target, second completed. Viewer sees the goal.
+PX6463439|BEV|A|Second flavour lands beside the first, straw set last.
+PX6092265|FOOD|A|Burger: sauce line, then lid placed. Pale blue behind warm bread.
+PX4523979|BEAU|A|Flower drops in water bowl on silk, ripples settle. Best simple image for gentle skin care.
+PX10303920|BEAU|C|Same bottles through grass, ends on a device.
+PX8943205|BEV|A|Candle steam from side, dark wall.
+PX8892157|HOME|B|Dry grass vase, candle, herb stick; very slow.
+PX8892154|HOME|A|Match lights herb stick, orange glow on hand against cool room. Small flame is the event.
+PX8892152|HOME|B|Same set, smoke hardly seen on a white wall. Smoke needs dark behind.
+PX6200968|STORY|N|Family at table.
+PX5617531|FOOD|B|Open sandwiches, hand takes one. Taking the first piece invites; back is busy.
+MV0000|AUTO|A|Car film, 108 s, 49 shots: a host in black suit walks from set to set, each door leads to the next, badge on a lit plinth held 10 s. A guide plus doors joins many places.
+MV0001|FRAG|A|Perfume film, 131 s: faces, red dress, roads, sea, then the bottle alone on pale cream for the last 10 s or more. Feeling first, one clean pack shot last.
+MV0002|TECH|A|Thin phone film, 150 s: opens on one 15 s side view with no cut, floating parts, dark room with one door of light, light on camera bar, ends in the same thin side view. One claim, thin, is proved by every picture.
+MV0005|UGC|A|Host with helper, 51 s, 36 shots: problem, install, saving shown on screen in red circle, free, logo. Claim, proof, repeat, link.
+KB0001|APP|A|Lonely at a window, then phone screens on white, then same window with a friend, logo. Same seat before and after carries 30 s.
+KB0003|APP|B|One minute of calm people with faint colour smoke; name only at the end. Too slow with no turn in the middle.
+KB0004|APP|C|Two minutes of text cards. Good colour blur backs, but it is a slide deck.
+KB0005|APP|B|App tour, one colour per part, phone right, words left. Clear chapters; too long.
+KB0002|APP|A|Clay figure, bed, hills, handshake, logo with button, 30 s. Material never changes so five places feel like one world.
+KB0008|APP|B|Still portraits, one per beat, dark logo end. Calm, message late.
+SD07665|STORY|N|Street fight city.
+VF01252|STORY|N|Student talk.
+SD01120|AUTO|B|Race car, tunnel, seven angles, neon. Angles strong, neon grid is the usual look.
+VA00159|STORY|N|Sad man and photo.
+V300590|APP|C|Man at camera door, marks drawn in the air. Security product not shown clearly.
+SD02826|FASH|N|Stadium candid.
+SD03478|STORY|N|Ring over city.
+SD10482|FOOD|A|Fruit macro, view from inside the trolley as items land, bag, out in the sun. Camera inside the trolley makes shopping a story.
+VO00036|FASH|B|White gym set, walk to camera until only face is left. Stop at waist up: clothes are the product.
+VA00015|APP|A|Points of light make a globe, globe breaks to a heart mark and name. One light colour on black; mark holds 3 s.
+VA00691|STORY|N|Neon street.
+VA00955|APP|B|Hands on chat screen, white fade, group at shop front. Clear but stiff.
+VB00195|HOME|B|Otter scoops rice from the cooker in warm morning steam. Charm and steam work; cooker name absent.
+VB00385|HOME|C|Crowd, robot at a shop, phone number changes. Numbers must be added in the editor.
+VF00490|APP|C|Watermelon sea, yacht, money. Nonsense stack.
+VF00528|BEV|A|Oranges and mint drop in clear blue water, bubbles, stay in place. Orange against blue is the strongest fresh pair; empty centre can hold a bottle.
+VF00631|HOME|C|Same robot shop again, logo changes.
+V300533|STORY|N|Plane above a park.
+V300654|APP|A|Quiet reader, giant green mascot breaks in, phone alert, thumbs up. Mascot in brand colour is the only green thing.
+SD04095|AUTO|A|Desert from above, low hero, wheel, side, cabin, sunset line. Orange sand and blue sky only; six shots, six distances.
+SD11005|STORY|N|Night market fairy.
+SD02748|FOOD|B|Shop shelf, one bar brings back a memory in a cross fade, she smiles. Memory joined by the pack in hand; pack too small.
+VF01311|HOME|B|Boat front, camera runs along deck to a face. Boat is left behind.
+V300991|AUTO|A|Car between lines of chargers to the horizon; camera closes in then back. Straight lines point at the car.
+SD05031|STORY|N|Goddess and gems.
+SD11108|HOME|B|Timber house turns on a plan sheet with lit windows. Drawing plus warm windows is good; form changes while turning.
+PX13916900|BEV|C|Tea glass cropped, wandering.
+PX13818116|FOOD|C|Red peppers in poor light, watermark-like items at side.
+PX13729492|FOOD|C|Brown food on bright blue plate under cold light. Blue kills brown food.
+PX13658656|FOOD|C|Cut peach, messy room.
+PX11895617|FOOD|B|Huge pan stirred from above. Size impresses, frame has no edge or steam.
+PX10079688|FOOD|C|Fruit with a knife across, no focus point.
+PX6581752|HOME|A|One red candle on pure black, flame breathes. Smallest possible ad: one object, one living thing.
+PX6477744|FOOD|B|Valentine flat table, all red and pink, no motion.
+PX6398606|FOOD|A|Small white dish on slate, hands set leaves on fish. One dish, one act, wide space.
+PX6398602|FOOD|B|Tin and small bowl on linen, fork enters. Good space, tin label turned away.
+PX5950372|FOOD|A|Plates of pasta slide on a dark table one after another between bread and herbs. Second plate gives rhythm.
+PX5907430|FOOD|B|Oven door, burger out, lettuce, bun. Order odd: whole burger already in the oven.
+PX4405852|BEAU|A|Bath items in a grid on beige; a hand takes one away at a time. Reverse of a build: take away until one is left.
+PX4114185|BEV|B|Many cola cans and bottles, hand turns glasses. Range display, no hero.
+PX8927785|HOME|B|Dark flower set, slow and moody, glass shapes nice. No product.
+PX8892158|HOME|C|Herb stick too bright and flat.
+PX8384431|BEAU|A|Pale blue table, small pills, purple gloves place a bottle. Glove colour adds the only accent; clean lab feel.
+PX6098173|FOOD|B|Slide over Christmas cookies and pine. Seasonal, no stop.
+PX5617087|HOME|B|Party table with glass and candles, slow slide. Pretty, crowded.
+PX5617051|HOME|B|Garden table pull back. Place, not product.
+PX18531413|HOME|B|High view of a lit dining table. Warm pools of light work; tilt is odd.
+PX15817054|HOME|A|Red candle cups on branches, dark, soft lights behind. Repeated blurred lights give depth.
+PX14132520|HOME|C|Walk through rooms with a phone, TV on.
+PX13917123|BEV|C|Tea glass cropped with busy cafe.
+YS00000|FASH|B|Belt split screen: macro, buckle, weave, worn. Same part shown on both sides each time; text tiny and broken.
+YS00001|FASH|A|Two belts side by side, office and casual wearer, both on white at end. Compare the same part at the same size.
+YS00002|HOME|B|Two green cases side by side, wheels, handles. Both same colour: viewer cannot tell which is which.
+YS00003|HOME|A|Grey soft case against blue hard case, zips, wheels, person for scale. Different colours make a comparison easy.
+YS00004|FASH|C|Shawl against belt. Not the same kind of thing: compare like with like.
+YS00005|FASH|A|Two wraps: cloth macro, worn front, worn back with arms open. Arms open shows shape and size.
+YS00006|FASH|B|Two ponchos, texture pair is useful, one gets most time.
+YS00007|FASH|A|Two sunglasses, hinge macro, one face with a split line. Split on one face is the clearest compare shot.
+YS00008|FASH|B|Two frames, face, then both on sand in leaf shade. End still is lovely; middle repeats.
+YS00010|HOME|C|Mint case on white, poles appear in the background, starts cropped.
+YS00011|HOME|B|Green case moves from white to black set by a jump. Black set gives edge; top cropped at the end.
+YS00012|HOME|C|Black case, top cut off for most of 10 s. Frame whole product first.
+YS00013|HOME|B|Blue case turns from corner to front on white. Clean, plain.
+YS00015|FASH|A|Glasses turn from three quarter to front on white with soft shadow. Small turn, true shape.
+YS00016|FASH|B|Same turn, arm slightly cropped.
+YS00017|FASH|B|Same, turns past the front and is cropped at the end. Stop on the front.
+YS00018|FASH|B|Front view, slow pull out. Product gets smaller to the end: do the reverse.
+YS00020|FASH|C|Top with the head cut off all the time, no movement of cloth.
+YS00021|FASH|A|Black body top: front, turn, open back held. Back is the selling point and gets the hold.
+YS00022|FASH|B|Check shirt turns fully. First frame is the flat photo; trim it.
+YS00023|FASH|C|Blue top changes light and crop, arm odd.
+YS00024|FASH|C|Work boot against cowboy boot, lace macro good, end card words are nonsense.
+SD11509|APP|N|Teacher writes on board.
+SD08269|APP|N|Office luck comedy.
+SD01114|STORY|N|Giant ape.
+SD04862|BEAU|A|One face changes step by step with brush, liner, hair, 15 s. Same framing makes each step count.
+PX19153763|BEAU|A|Hand places oil bottle among leaves and purple stone, orange behind. Label colours repeated in stone and light.
+PX19050208|BEV|A|Thick green drink poured in a curved glass, camera moves back, bar lights behind.
+PX12256677|FOOD|A|Fresh cheese opened by hand, honey, nuts, herb. White on white; honey is the only colour.
+PX10540862|BEV|A|Empty dark set, ice, coffee, milk pours in slow clouds, props join one by one. Dark wood and side light; milk clouds in coffee are the drink's best move.
+PX7612472|HOME|A|Hand writes on heart board, candle, lamp.
+PX6757671|FOOD|A|Pancake stack low in a tall grey frame, sugar falls. Stack low, space high, dust falls through it.
+PX6605706|FOOD|A|Chocolate eggs pattern from above, hand fills shells with sweets. Pattern first, one change in the pattern second.
+PX6430765|FOOD|A|Ice cream sandwiches in paper, cherries, hand takes one, gap left. Dark red, brown and white.
+PX6430757|FOOD|A|Pink sandwich stack, sprinkles fall from a hand at the top. Pink wall, pink filling.
+PX6430753|FOOD|A|Candle on a cookie stack lit then out. Tiny event with a clear start and end.
+PX6430751|FOOD|A|Scoop, press, lid on dark wood. The press squeezes the filling: best second.
+PX6092267|BEV|A|Burger on red, red can slides in, second burger. Same red on wall and can joins food and drink.
+PX4523983|BEV|B|Wine poured in thin glass, all pale. Glass almost lost; give one dark edge.
+PX4523977|BEAU|A|Rose in water, petals added one by one. Fills up slowly.
+PX10303929|BEAU|C|Bottles behind grass, ends on empty table.
+PX10303928|BEAU|B|Row of oils close then back. All labels readable for once.
+PX10303922|BEAU|C|Bottles lying, blurred end.
+PX10117498|FOOD|B|Red cake slice in front, cup with name behind. Name and food in one frame is good; hand crosses lens.
+PX9242790|BEV|B|Coffee pour next to a book with same orange. Pour lasts too long.
+PX8943206|BEV|A|Thin smoke line, tall dark wall.
+PX6099572|FOOD|B|Empty tray filled with holiday cookies. Fill idea works, light flat.
+PX19958811|FOOD|C|Half eaten bread on a dark flowered cloth.
+PX17454908|FOOD|B|Breakfast plate, soft garden behind, tiny move.
