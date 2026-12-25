@@ -379,4 +379,4 @@ No music, no dialogue, no on-screen text, no people, no extra bottles, no label 
 - Same light block in every still, text added later: https://www.capcut.com/create/ai-video-ad-running
 - Keeping a product consistent, using only the good part of a take: https://magichour.ai/blog/how-to-keep-products-consistent-in-ai-videos
 - Read by the earlier study session, not re-read for this version: dreamdrive.ai (longer videos in Flow), 1stdecember.com (image lock and review levels), imastudio.com (Kestos ad), absolutelyai.com.au (Kalshi ad), queststudio.io (Scenebuilder continuity), aitoolsguidebook.com (extend drift and colour)
-- Measured timing and threads: the project's own notes in `study/lessons/`
+- Measured timing and threads: the project's own notes in `research/ad-videos/` in the repository

@@ -3,16 +3,16 @@
 | Round | Videos | List | What was checked |
 |---|---|---|---|
 | 1 | 291 AI ads (282 different) | The table below | Every frame for cuts, 14 to 16 stills, sound measured in 258 |
-| 2 | 937: 838 mixed and 99 real brand ads | `lessons/raw-notes.txt`, `lessons/raw-notes-real-ads.txt` | Stills, one lesson each. 761 are product marketing |
-| 3 | 4,297 brand videos on YouTube | `youtube/video-log.csv` | Three stills each. 1,560 product-only films tagged for angle, place, light and device |
-| 4 | 353 AI clips and commercials, 339 of them new | `lessons/raw-notes-movement.txt` | Mostly seven frames from first to last, for camera movement and endings. 322 graded |
-| 5 | 43 clips from a public model test | `youtube/craft-findings.md` | Ten frames each, camera moves only |
-| Reading | 37 Instagram reels, from a written study supplied by the user | `reels/reel-study-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
-| Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `reels/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |
-| Reading | 167 portfolio films, from a second written study supplied by the user | `reels/volume-2-lessons.md` | Text only, not counted as viewed. Its author sampled moving video for 26, stills for 130, listings for 11 |
+| 2 | 937: 838 mixed and 99 real brand ads | `ad-videos/raw/notes-ad-videos.txt`, `ad-videos/raw/notes-real-ads.txt` | Stills, one lesson each. 761 are product marketing |
+| 3 | 4,297 brand videos on YouTube | `brand-videos/video-list.csv` | Three stills each. 1,560 product-only films tagged for angle, place, light and device |
+| 4 | 353 AI clips and commercials, 339 of them new | `ad-videos/raw/notes-movement.txt` | Mostly seven frames from first to last, for camera movement and endings. 322 graded |
+| 5 | 43 clips from a public model test | `brand-videos/findings.md` | Ten frames each, camera moves only |
+| Reading | 37 Instagram reels, from a written study supplied by the user | `written-studies/volume-1-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
+| Reading | 167 portfolio films, from a second written study supplied by the user | `written-studies/volume-2-lessons.md` | Text only, not counted as viewed. Its author sampled moving video for 26, stills for 130, listings for 11 |
+| Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `written-studies/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |
 
 Rounds 3 to 5 add 4,679 newly viewed videos. Rounds 1 to 5 together come to about 5,900 viewed. The YouTube list was not compared
-with the others video by video, so a few may appear twice. No TikTok or Instagram posts were studied.
+with the others video by video, so a few may appear twice. No TikTok or Instagram posts were viewed.
 
 ## Round 1
 
@@ -448,4 +448,4 @@ Short notes, by video ID.
 
 ## Comment study, 25 December 2026
 
-No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 270 Hacker News comments read as excerpts. Method and limits: `study/comments/comment-findings.md`.
+No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 270 Hacker News comments read as excerpts. Method and limits: `viewer-comments/findings.md`.

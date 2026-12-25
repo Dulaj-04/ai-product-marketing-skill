@@ -144,6 +144,6 @@ Not in this sample. Across the 1,474 product marketing videos with view counts f
 
 ## Files
 
-- `video-log.csv`: every video with link, brand, class and the four craft tags. References such as s320, v154, n63 or q118 match the first column.
+- `video-list.csv`: every video with link, brand, class and the four craft tags. References such as s320, v154, n63 or q118 match the first column.
 - `running-notes.txt`: class codes per sheet and the individual lessons.
-- `instagram-tiktok-findings.md`: platform rules, captions, labels and formats from published sources.
+- `../social-platforms/findings.md`: platform rules, captions, labels and formats from published sources.

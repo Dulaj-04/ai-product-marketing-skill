@@ -132,4 +132,4 @@ No dialogue, no on-screen text, no extra people, no extra fingers, no other prod
 - Instagram AI rule: https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/
 - TikTok AI rule: https://blog.hootsuite.com/ai-disclosure-policy-for-tiktok/
 - Pulled AI ad: https://novoads.ai/en/blog/bad-ai-ads
-- Creator lessons: the project's own graded notes in `study/lessons/`
+- Creator lessons: the project's own graded notes in `research/ad-videos/` in the repository

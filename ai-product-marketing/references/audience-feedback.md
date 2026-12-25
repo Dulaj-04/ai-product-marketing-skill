@@ -2,7 +2,7 @@
 
 Read this when choosing an idea, before posting, or when the user asks how to make AI product films more trusted.
 Based on comments from Reddit, TikTok, Bluesky and Hacker News, plus YouTube, X and Instagram comments quoted in articles.
-Counts, sources and limits are in `study/comments/comment-findings.md` in the repository.
+Counts, sources and limits are in `research/viewer-comments/findings.md` in the repository.
 
 **How far to trust it.** Comments show what bothers or delights people who write. They are not sales results. Strong AI ads have also scored
 well in ad tests while comments were angry. Items marked *Proposal* are our ideas built on the comments. Nothing here was test-run in Google Flow by us.

@@ -1,39 +1,61 @@
-# AI product marketing skill
+<img src="assets/banner.svg" alt="AI Product Marketing: the product is the hero. Light, sound and one idea." width="100%">
 
-A skill that directs product commercials made with AI, mainly in Google Flow, with the study behind it. Version of 25 December 2026.
+# AI product marketing
 
-**Main focus:** films with no creator, where the product is the hero. Creator-style ads are covered as an extra.
+A Claude skill that directs product films made with AI, mainly in **Google Flow**. Give it a product and it returns an idea, a shot plan with sound, and a prompt ready to paste.
 
-| Path | What it is |
+**Main focus:** films with no creator, where the product is the hero. Creator-style ads are covered too.
+
+## Start here
+
+| I want to | Open |
 |---|---|
-| `ai-product-marketing/SKILL.md` | The skill: principles, workflow, timing, sound, Google Flow steps, one-go prompts |
-| `ai-product-marketing/references/senior-direction.md` | Camera, lens, light, colour, effects, how products behave on camera, and how many videos stand behind each area |
-| `ai-product-marketing/references/long-films.md` | Films of 25 to 60 seconds joined from short clips, with two complete examples |
-| `ai-product-marketing/references/strategy-library.md` and `strategies-137-on.md` | Strategies 14 to 228. Modes 1 to 13 are in `modes.md` |
-| `ai-product-marketing/references/social-versions.md` | TikTok, Instagram and Shorts versions, captions, tests, creator style |
-| `ai-product-marketing/references/audience-feedback.md` | What viewers say about AI product films, fixes, Google Flow tips, strategies 229 to 240 |
-| `ai-product-marketing/references/concept-and-continuity.md` | Choosing the idea, connecting the shots, planning all lengths, strategies 241 to 254 |
-| `study/comments/` | The comment study: counts, sources, evidence and limits |
-| `study/playbook.md` | The main guides in one file, for reading or pasting |
-| `study/lessons/graded-lessons.md` | One lesson per graded video, sorted by product and grade |
-| `study/youtube/` | The brand video study: list with links, tags, notes and findings |
-| `study/reels/` | Lessons from a written study of 37 Instagram reels |
-| `study/reels/volume-3-lessons.md` | Lessons from a written study of 278 portfolio references, with the original file |
-| `study/reels/` | Lessons from two written studies: 37 Instagram reels, and 167 portfolio films with the original file |
-| `study/video-study-log.md` | What was studied in each round |
+| Use the skill in Claude | [Download the zip](download/ai-product-marketing.zip) and upload it as a skill |
+| See what the study taught | [What we learned](docs/what-we-learned.md) |
+| Pick an idea | [Strategy index, 254 ideas](docs/strategy-index.md) |
+| Make a film of 25 to 60 seconds | [Long films](ai-product-marketing/references/long-films.md) |
+| Read or paste everything at once | [Playbook](docs/playbook.md) |
+| Check the evidence | [Research](research/README.md) |
 
-## What it rests on
+Then ask Claude something like:
 
-- About 5,900 videos viewed as still frames, 4,679 of them in the latest rounds.
-- 1,560 product-only brand films tagged for camera angle, place, light and main device.
-- 322 clips checked from first to last frame for camera movement.
-- A written study of 37 Instagram reels, read and not viewed.
-- About 1,770 comments read as excerpts from Reddit, TikTok, Bluesky and Hacker News, mostly through published datasets. YouTube, X and Instagram comments only as quoted in articles.
-- A second written study of 167 portfolio films, read and not viewed. Its author saw moving video for 26 of them.
-- No TikTok or Instagram posts were viewed. Both sites bar this kind of automated viewing.
+> Make me a 10 second film for this spa bottle, 9:16, no people. Give me three ideas first.
 
-Videos were not played with sound, and grades are one reviewer's judgement. The prompts have not been test-run in Google Flow yet.
+## What is in the skill
 
-## To use it
+| Guide | What it does |
+|---|---|
+| [SKILL.md](ai-product-marketing/SKILL.md) | Principles, workflow, timing, sound, Google Flow steps, ready prompts |
+| [Senior direction](ai-product-marketing/references/senior-direction.md) | Lens, angle, light, colour, effects, how AI moves products |
+| [Concept and continuity](ai-product-marketing/references/concept-and-continuity.md) | Testing ideas, connecting shots, planning every length |
+| [Long films](ai-product-marketing/references/long-films.md) | 25 to 60 seconds from short clips, two complete films |
+| [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
+| [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
+| [Modes](ai-product-marketing/references/modes.md), [14 to 136](ai-product-marketing/references/strategy-library.md), [137 to 228](ai-product-marketing/references/strategies-137-on.md) | The ideas in full. 229 to 254 are in the two guides above |
+| [Prompt formulas](ai-product-marketing/references/prompt-formulas.md), [camera and motion](ai-product-marketing/references/camera-and-motion.md), [restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md), [campaigns](ai-product-marketing/references/spec-ad-workflow.md) | The working tools for writing and fixing prompts |
 
-Zip the `ai-product-marketing` folder and upload it as a skill in Claude.
+## What stands behind it
+
+| Evidence | Amount |
+|---|---:|
+| Videos viewed as still frames | about 5,900 |
+| Product-only brand films tagged for angle, place, light and device | 1,560 |
+| Clips checked from first to last frame for camera movement | 365 |
+| Graded lessons, one per video | 1,083 |
+| References read in three written studies, not viewed | 482 |
+| Viewer comments read | about 1,770 |
+| TikTok and Instagram posts viewed | 0 |
+
+**Honest limits:** the prompts have not been test-run in Google Flow yet, videos were not played with sound, and no sales results were studied.
+
+## Folders
+
+```
+ai-product-marketing/   the skill: SKILL.md and its guides
+docs/                   what we learned, strategy index, playbook
+download/               the skill as a zip, ready to upload
+research/               lessons, video lists, written studies, comments
+tools/                  rebuild and check scripts
+```
+
+**After changing a guide:** run `python3 tools/build.py`, then `python3 tools/check.py`. The first rebuilds the playbook, index, lessons and zip. The second checks links and numbering.

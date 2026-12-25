@@ -1,5 +1,7 @@
 # What the 37-reel file teaches, checked against our study
 
+Original file: `sources/volume-1.md`. The ideas went into the skill as strategies 195 to 207.
+
 25 December 2026. Source: a written study supplied by the user, "Cinematic Product Marketing Reels: 37-Reference Visual Research Dossier". R numbers are its entries.
 
 ## How far to trust it

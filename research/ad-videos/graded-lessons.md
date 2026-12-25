@@ -9,7 +9,7 @@ One lesson per video. The videos were viewed as still frames, not played with so
 193 more videos were viewed and set aside as off topic, and 14 turned out to be repeats. They are only in the raw notes.
 A lesson fits the product it came from. Check `senior-direction.md` before moving it to another kind of product.
 
-**Where the numbers come from**
+**Where the videos come from**
 
 | ID starts with | Source |
 |---|---|

@@ -1,6 +1,6 @@
 # What the 167-reference file teaches, checked against our study
 
-25 December 2026. Source: `volume-2-source.md`, a written study supplied by the user. E numbers are its entries.
+25 December 2026. Source: `sources/volume-2.md`, a written study supplied by the user. E numbers are its entries.
 
 ## How far to trust it
 

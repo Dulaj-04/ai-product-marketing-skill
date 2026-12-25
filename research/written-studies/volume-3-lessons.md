@@ -1,6 +1,6 @@
 # What the 278-reference file teaches, checked against our study
 
-25 December 2026. Source: `volume-3-source.md`, a written study supplied by the user. V3 numbers are its entries.
+25 December 2026. Source: `sources/volume-3.md`, a written study supplied by the user. V3 numbers are its entries.
 
 ## How far to trust it
 
@@ -48,7 +48,7 @@ pattern grids, dive into a watch, cloth moving around a still product, no orbit 
 ## Compared with the other written studies
 
 - It is the third part of the same series as the 37-reel file and the 167-film Volume 2. It says it leaves out their entries on purpose, and we found none of its main brands in Volume 2.
-- Volume 2 is on the branch `research-volume-2`, strategies 208 to 228. Some themes return: giant objects in real places (208, 211) and parts lifting into layers (217, 218). They were not repeated here.
+- Volume 2 gave strategies 208 to 228. Some themes return: giant objects in real places (208, 211) and parts lifting into layers (217, 218). They were not repeated here.
 
 ## Where we disagree
 
