@@ -1430,6 +1430,7 @@ Buyer questions often come weeks later, so pin the answer and check old posts. T
 - **Remade nostalgia and family emotion:** the largest backlash. Prefer a new small idea to a remake of a loved film.
 - **Words like real, honest, authentic, handmade** over AI pictures: do not use them.
 - **AI people as customers, or invented reviews:** never.
+- **Copying a famous show, film or character:** one start-up's AI spoof brought far more sign-ups, then a rights holder had it removed from YouTube. Take the format, such as a mock office comedy, and invent everything else.
 - **Food:** make the picture match the portion that is sold. Avoid extra-sharp texture and plastic shine.
 - **Labels:** say it is AI where the platform or law asks. One study found that telling people reduced clicks by 31.5%, but hiding it breaks rules and trust. Put the label in the app's own setting or a small line, not as the headline. Never remove or crop Google's mark.
 
@@ -1467,8 +1468,12 @@ Tips from tutorials, maker discussions and Google's own pages. *Reported* means 
 21. **Real pack over AI scene:** make a 5 s scene with a locked camera and one background movement, then lay a cut-out of the real pack over it with a soft shadow where it touches. It works while the pack stays still.
 22. If one model keeps failing a shot, try that shot in the other one. Veo 3.1 Lite takes a first and last frame, which suits a controlled change.
 
+23. **A new angle in the same world:** ask for the same scene from another angle, save a sharp frame, and use it as the start of the next shot. Only for sides of the product you have a photo of.
+24. **Moving parts to lay over a film:** make a first and a last still on one flat, bright colour, animate between them, then remove the colour in the editor. *Reported* by a maker using Flow with Veo.
+25. Do not count on Extend for a longer story. A Flow user found the joined parts did not hold together.
+
 **Checking**
-23. Save 5 to 8 frames and compare each with the product photo: label, cap, count of parts, colour, numbers. Then watch once on a phone.
+26. Save 5 to 8 frames and compare each with the product photo: label, cap, count of parts, colour, numbers. Then watch once on a phone.
 
 ### 9. The comment test, before posting
 

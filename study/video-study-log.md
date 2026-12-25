@@ -446,4 +446,4 @@ Short notes, by video ID.
 
 ## Comment study, 25 December 2026
 
-No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 170 Hacker News comments read as excerpts. Method and limits: `study/comments/comment-findings.md`.
+No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 270 Hacker News comments read as excerpts. Method and limits: `study/comments/comment-findings.md`.

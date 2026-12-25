@@ -18,7 +18,7 @@
 | Reddit | 5,035 posts and comments on ads and AI | about 650 | Published dataset, CC BY 4.0 |
 | TikTok | 553,950 English comments on 13,726 product videos | about 600 | Published dataset for research, names removed |
 | Bluesky | 1,430 posts | about 250 | Published dataset, CC BY 4.0 |
-| Hacker News | 1,661 comments | about 170 | Published archive, ODC-BY |
+| Hacker News | 1,661 comments in an archive, 514 through its live search | about 270 | Published archive, ODC-BY, and the public search service |
 | Shop owners' and Google forums | 4 threads | 49 replies, through page summaries | Public pages |
 | X | 0 | 0 direct, about 24 quoted in articles | News articles |
 | YouTube | 0 | 0 direct, about 14 quoted in articles | News articles |
@@ -26,7 +26,7 @@
 
 About 8 TikTok, 4 Reddit and 2 Bluesky comments also came from articles. Many excerpts were off topic and taught nothing.
 
-**Not opened, and why.** Reddit, X, Hacker News and Bluesky were blocked by this workspace's network. YouTube's robots file bars the addresses that load comments. TikTok's and Instagram's rules bar this
+**Not opened, and why.** Reddit cannot be reached from this workspace. X's robots file bars general bots. Bluesky's live search needs an account. YouTube's robots file bars the addresses that load comments. TikTok's and Instagram's rules bar this
 kind of automated reading, so no post there was opened.
 
 **Limits**
@@ -133,6 +133,14 @@ and 19 refuse to buy.
 | Shopify Community: [AI in place of shoots](https://community.shopify.com/t/can-ai-generated-product-videos-replace-simple-promotional-video-shoots/730468), [AI presenters](https://community.shopify.com/t/what-is-your-opinion-on-ai-ugc/570866), [AI tools](https://community.shopify.com/t/have-you-ever-tried-ai-agents-to-generate-the-videos-for-your-ecom/651704) | Real pack over AI scene, frame checks, no fake customers | 30 replies |
 
 One guide suggested cropping out Google's AI mark. That advice was left out on purpose.
+
+## Maker accounts from the live Hacker News search
+
+Most results were adverts for tools and were left out. Four were useful.
+- A start-up made a comedy episode in place of the usual founder video. It reported sign-ups rising from about 3 a day to 347 in a week, recorded its own voices, and later lost the YouTube copy to a rights claim. The post also praises the agency it hired. ([post](https://news.ycombinator.com/item?id=49471424))
+- A Flow user said extended clips do not hold together and that careful makers try ten times and pick one. ([post](https://news.ycombinator.com/item?id=47298339))
+- A maker asks Veo for a new angle and saves a frame from it for the next prompt. ([post](https://news.ycombinator.com/item?id=44764761))
+- A maker animates between two stills on a magenta background in Flow, then uses the cut-out. ([post](https://news.ycombinator.com/item?id=45238184))
 
 ## Comment sources
 

@@ -25,7 +25,7 @@ A skill that directs product commercials made with AI, mainly in Google Flow, wi
 - 1,560 product-only brand films tagged for camera angle, place, light and main device.
 - 322 clips checked from first to last frame for camera movement.
 - A written study of 37 Instagram reels, read and not viewed.
-- About 1,670 comments read as excerpts from Reddit, TikTok, Bluesky and Hacker News, through published datasets. YouTube, X and Instagram comments only as quoted in articles.
+- About 1,770 comments read as excerpts from Reddit, TikTok, Bluesky and Hacker News, mostly through published datasets. YouTube, X and Instagram comments only as quoted in articles.
 - No TikTok or Instagram posts were viewed. Both sites bar this kind of automated viewing.
 
 Videos were not played with sound, and grades are one reviewer's judgement. The prompts have not been test-run in Google Flow yet.
