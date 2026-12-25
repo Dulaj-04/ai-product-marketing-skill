@@ -12,11 +12,13 @@ A skill that directs product commercials made with AI, mainly in Google Flow, wi
 | `ai-product-marketing/references/strategy-library.md` and `strategies-137-on.md` | Strategies 14 to 207. Modes 1 to 13 are in `modes.md` |
 | `ai-product-marketing/references/social-versions.md` | TikTok, Instagram and Shorts versions, captions, tests, creator style |
 | `ai-product-marketing/references/audience-feedback.md` | What viewers say about AI product films, fixes, Google Flow tips, strategies 229 to 240 |
+| `ai-product-marketing/references/concept-and-continuity.md` | Choosing the idea, connecting the shots, planning all lengths, strategies 241 to 254 |
 | `study/comments/` | The comment study: counts, sources, evidence and limits |
 | `study/playbook.md` | The main guides in one file, for reading or pasting |
 | `study/lessons/graded-lessons.md` | One lesson per graded video, sorted by product and grade |
 | `study/youtube/` | The brand video study: list with links, tags, notes and findings |
 | `study/reels/` | Lessons from a written study of 37 Instagram reels |
+| `study/reels/volume-3-lessons.md` | Lessons from a written study of 278 portfolio references, with the original file |
 | `study/video-study-log.md` | What was studied in each round |
 
 ## What it rests on
