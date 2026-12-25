@@ -1,4 +1,4 @@
-# Strategy index: all 254 ideas
+# Strategy index: all 263 ideas
 
 Find an idea here, then open its file for how it is shot and how it sounds. Built by `tools/build.py`.
 
@@ -260,3 +260,12 @@ Find an idea here, then open its file for how it is shot and how it sounds. Buil
 | 252 | Two textures meet | Cuts | Two-step skincare, filled sweets | [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) |
 | 253 | What it was, what it is | Cuts | Reused glass, handmade paper, leather offcuts | [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) |
 | 254 | Rings from the part | One shot | Speakers, watches, game pads, lids | [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) |
+| 255 | One crack, whole film | Cuts | Chocolate, ice cream, wafers, biscuits | [material-events](../ai-product-marketing/references/material-events.md) |
+| 256 | Borrow the light, not the place | One shot | Bags, phone cases, cosmetics, scent | [material-events](../ai-product-marketing/references/material-events.md) |
+| 257 | The shape picks the set | Cuts | Bottles, lamps, speakers | [material-events](../ai-product-marketing/references/material-events.md) |
+| 258 | It leaves and comes home | One shot | Perfume, candles, tea | [material-events](../ai-product-marketing/references/material-events.md) |
+| 259 | One ribbon, then the lid | Cuts | Canned and bottled drinks | [material-events](../ai-product-marketing/references/material-events.md) |
+| 260 | Print meets liquid | Cuts | Young drinks, sweets, gum | [material-events](../ai-product-marketing/references/material-events.md) |
+| 261 | Three panels, one room | Cuts | Cushions, tiles, fabric, paint, ranges | [material-events](../ai-product-marketing/references/material-events.md) |
+| 262 | The glint that loops | One shot | Perfume, spirits, serum | [material-events](../ai-product-marketing/references/material-events.md) |
+| 263 | Clear the table as you come closer | Cuts | Balm, cream, make-up, stationery | [material-events](../ai-product-marketing/references/material-events.md) |

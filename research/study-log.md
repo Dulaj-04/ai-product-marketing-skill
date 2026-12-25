@@ -10,6 +10,7 @@
 | Reading | 37 Instagram reels, from a written study supplied by the user | `written-studies/volume-1-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
 | Reading | 167 portfolio films, from a second written study supplied by the user | `written-studies/volume-2-lessons.md` | Text only, not counted as viewed. Its author sampled moving video for 26, stills for 130, listings for 11 |
 | Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `written-studies/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |
+| Reading | 103 product films and references, from a written study (Volume 4) supplied by the user | `written-studies/volume-4-lessons.md` | Text only, not counted as viewed. Its author sampled 2 in playback, had maker's descriptions for 71, 12 mixed records and 18 weak leads |
 
 Rounds 3 to 5 add 4,679 newly viewed videos. Rounds 1 to 5 together come to about 5,900 viewed. The YouTube list was not compared
 with the others video by video, so a few may appear twice. No TikTok or Instagram posts were viewed.

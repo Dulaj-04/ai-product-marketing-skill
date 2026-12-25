@@ -68,6 +68,10 @@ Full guide: [senior-direction](../ai-product-marketing/references/senior-directi
 - For a magic change, make two stills with the same camera and light, then let a wave, cloth or pour hide the change.
 - Give each material its own behaviour. Honey must not move like water.
 
+- Check four things: what starts it, its path, its weight, and when it leaves the label in peace.
+
+Full guide: [material-events](../ai-product-marketing/references/material-events.md)
+
 ## How AI moves a product
 
 120 AI clips with no person, checked from first to last frame. These were not made in Google Flow.
@@ -95,6 +99,9 @@ Two more clips used several moves. Groups this small are hints.
 - Order that works: hook, detail, action, payoff, hold.
 - Across a cut, keep two things the same: place in frame, colour, shape, light side or direction.
 - Show the real order of events. Viewers notice latte art that exists before the milk is poured.
+- One true action can be the whole film: a crack already starting, the inside, then the product whole and still.
+- Lock the set as carefully as the product. One approved picture of the empty set stops each clip inventing a new room.
+- If the cuts work but the look does not, keep the cuts and remake the light and set.
 - Test an idea by swapping in a rival's pack. If the film still works, the idea is too general.
 
 Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) · All ideas: [strategy index](strategy-index.md)
@@ -104,6 +111,7 @@ Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-
 Sound was measured by script in 258 AI ads. Nobody listened, so tone advice comes from published research.
 
 - Choose one hero sound that sells the product, and give it silence.
+- Music is a choice. When the product's own sound is the idea, ask for no music.
 - Close, dry and small beats loud and bright.
 - Drop almost everything for 0.3 to 0.5 s before the hero shot.
 - Several clips joined: ask each for effects and room tone only, then add one music track.

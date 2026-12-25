@@ -84,6 +84,7 @@ For films with three or more shots, fill this in before writing prompts. It take
 - **Never change direction, brightness and size in the same cut** unless the shock is the idea.
 - If a glint leaves on the right, start the next shot with the eye on the right.
 - The background must not be larger, brighter and faster than the product at the same moment.
+- To keep the product and set themselves the same, fill in the lock sheet in `material-events.md`, section 2.
 - Write each prompt's first and last picture from this sheet. The last picture of one clip should agree with the first of the next.
 
 ## 6. Which join to use

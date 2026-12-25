@@ -344,6 +344,8 @@ many panels with no hero, recipes where the brand appears only at the end.
 | Films with a creator or presenter | 1,204 brand videos (creator, presenter, brand film or real use) and 133 clips | Stills. Lighter study, because product-only films come first |
 | Written study of 37 Instagram reels, supplied by the user | 37 read, 0 viewed | Text only. The author sampled muted video every 2 to 4 seconds. More than half come from one AI creator, mostly unpaid concept films |
 | Second written study: 167 portfolio films, supplied by the user | 167 read, 0 viewed | Text only. Its author sampled moving video for 26, one or a few stills for 130, and only a listing for 11. All muted |
+| Third written study: 278 portfolio references, supplied by the user | 278 read, 0 viewed | Text only. Its author saw a still or part of a clip for 67 and only a title for 143 |
+| Fourth written study: 103 product films and references, supplied by the user | 103 read, 0 viewed | Text only. Its author sampled 2 in playback, had a maker's description for most, and marked 18 as weak leads. No sound heard |
 | TikTok and Instagram posts viewed | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
 
 **How far to trust it**

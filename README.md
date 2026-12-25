@@ -12,7 +12,7 @@ A Claude skill that directs product films made with AI, mainly in **Google Flow*
 |---|---|
 | Use the skill in Claude | [Download the zip](download/ai-product-marketing.zip) and upload it as a skill |
 | See what the study taught | [What we learned](docs/what-we-learned.md) |
-| Pick an idea | [Strategy index, 254 ideas](docs/strategy-index.md) |
+| Pick an idea | [Strategy index, 263 ideas](docs/strategy-index.md) |
 | Make a film of 25 to 60 seconds | [Long films](ai-product-marketing/references/long-films.md) |
 | Read or paste everything at once | [Playbook](docs/playbook.md) |
 | Check the evidence | [Research](research/README.md) |
@@ -28,10 +28,11 @@ Then ask Claude something like:
 | [SKILL.md](ai-product-marketing/SKILL.md) | Principles, workflow, timing, sound, Google Flow steps, ready prompts |
 | [Senior direction](ai-product-marketing/references/senior-direction.md) | Lens, angle, light, colour, effects, how AI moves products |
 | [Concept and continuity](ai-product-marketing/references/concept-and-continuity.md) | Testing ideas, connecting shots, planning every length |
+| [Material events](ai-product-marketing/references/material-events.md) | One-action films, keeping product and set the same, music or no music |
 | [Long films](ai-product-marketing/references/long-films.md) | 25 to 60 seconds from short clips, two complete films |
 | [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
 | [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
-| [Modes](ai-product-marketing/references/modes.md), [14 to 136](ai-product-marketing/references/strategy-library.md), [137 to 228](ai-product-marketing/references/strategies-137-on.md) | The ideas in full. 229 to 254 are in the two guides above |
+| [Modes](ai-product-marketing/references/modes.md), [14 to 136](ai-product-marketing/references/strategy-library.md), [137 to 228](ai-product-marketing/references/strategies-137-on.md) | The ideas in full. 229 to 263 are in the audience, concept and material guides above |
 | [Prompt formulas](ai-product-marketing/references/prompt-formulas.md), [camera and motion](ai-product-marketing/references/camera-and-motion.md), [restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md), [campaigns](ai-product-marketing/references/spec-ad-workflow.md) | The working tools for writing and fixing prompts |
 
 ## What stands behind it
@@ -42,7 +43,7 @@ Then ask Claude something like:
 | Product-only brand films tagged for angle, place, light and device | 1,560 |
 | Clips checked from first to last frame for camera movement | 365 |
 | Graded lessons, one per video | 1,083 |
-| References read in three written studies, not viewed | 482 |
+| References read in four written studies, not viewed | 585 |
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
 

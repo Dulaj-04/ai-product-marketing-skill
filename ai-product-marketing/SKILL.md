@@ -85,6 +85,7 @@ to the product category and goal. Common defaults:
 - Longer than one clip (about 15 s) → plan with `references/long-films.md` before writing any prompt
 - For TikTok, Reels or Shorts → also read `references/social-versions.md`
 - Choosing between ideas, or three or more shots to connect → also read `references/concept-and-continuity.md`
+- One break, pour, click or texture could carry the film, or product and set keep changing between clips → also read `references/material-events.md`
 
 ### 3. Plan reference assets
 Decide what images/videos/audio the user needs to supply, and what job each one does
@@ -191,6 +192,8 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 | Epic launch | quiet low drone, rising strings to 70% of the clip, stop, one hit, tail |
 | Playful | plucked strings, wood blocks, finger snaps, short stops |
 | Pure texture (ASMR) | no music, close sounds only, soft room tone |
+
+**Music is a choice.** When the product's own sound is the idea, write "No music" and give that sound the space. Four named sound plans and a sound for each material are in `references/material-events.md`.
 
 **Prompt wording:** put audio last, as its own lines. `Music: …` `Sound effects: at 0s … at 3s …` `Ending: …` then `No dialogue. No crowd noise. No loud whooshes.`
 **One clip:** ask for music and effects together. **Several clips joined:** ask every clip for "sound effects and room tone only, no music", then lay one track over the whole edit, so music does not restart at each join.
@@ -308,6 +311,7 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
 | `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
 | `references/concept-and-continuity.md` | One-sentence idea, tests and scorecard for three ideas, visual worlds, shot handover sheet, choosing joins, planning several lengths, strategies 241 to 254 | Comparing ideas; shots do not connect; planning a set of versions |
+| `references/material-events.md` | One-event films, lock sheet for product and set, checks for effects, sound plans, sound by material, openings, smallest fix for each fault, strategies 255 to 263 | A touch, break or click could be the idea; clips do not match; choosing music or no music |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
 | `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
 | `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |
