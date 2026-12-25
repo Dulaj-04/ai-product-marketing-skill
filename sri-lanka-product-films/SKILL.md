@@ -9,7 +9,7 @@ Takes a product and returns a film that feels Sri Lankan and premium: concept, l
 
 It writes prompts and plans. The user makes the pictures in Nano Banana and the clips in Google Flow.
 
-**How sure we are.** Built on 26 December 2026 from 1,434 Sri Lankan and 155 other Asian films seen as three stills each, without sound, and from reports, law pages and newspapers. A report on 25 paid social adverts was read, not seen. No prompt has been test-run. No Sri Lankan reader has checked the Sinhala, the Tamil or the cultural notes yet. Say so when it matters.
+**How sure we are.** Built on 26 December 2026 from 1,434 Sri Lankan and 155 other Asian films seen as three stills each, without sound, and from reports, law pages and newspapers. A report on 25 social adverts, nearly all paid, was read, not seen. No prompt has been test-run. No Sri Lankan reader has checked the Sinhala, the Tamil or the cultural notes yet. Say so when it matters.
 
 ## What this skill believes
 
