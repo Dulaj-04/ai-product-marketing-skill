@@ -9,12 +9,12 @@ A skill that directs product commercials made with AI, mainly in Google Flow, wi
 | `ai-product-marketing/SKILL.md` | The skill: principles, workflow, timing, sound, Google Flow steps, one-go prompts |
 | `ai-product-marketing/references/senior-direction.md` | Camera, lens, light, colour, effects, how products behave on camera, and how many videos stand behind each area |
 | `ai-product-marketing/references/long-films.md` | Films of 25 to 60 seconds joined from short clips, with two complete examples |
-| `ai-product-marketing/references/strategy-library.md` and `strategies-137-on.md` | Strategies 14 to 207. Modes 1 to 13 are in `modes.md` |
+| `ai-product-marketing/references/strategy-library.md` and `strategies-137-on.md` | Strategies 14 to 228. Modes 1 to 13 are in `modes.md` |
 | `ai-product-marketing/references/social-versions.md` | TikTok, Instagram and Shorts versions, captions, tests, creator style |
 | `study/playbook.md` | The main guides in one file, for reading or pasting |
 | `study/lessons/graded-lessons.md` | One lesson per graded video, sorted by product and grade |
 | `study/youtube/` | The brand video study: list with links, tags, notes and findings |
-| `study/reels/` | Lessons from a written study of 37 Instagram reels |
+| `study/reels/` | Lessons from two written studies: 37 Instagram reels, and 167 portfolio films with the original file |
 | `study/video-study-log.md` | What was studied in each round |
 
 ## What it rests on
@@ -23,6 +23,7 @@ A skill that directs product commercials made with AI, mainly in Google Flow, wi
 - 1,560 product-only brand films tagged for camera angle, place, light and main device.
 - 322 clips checked from first to last frame for camera movement.
 - A written study of 37 Instagram reels, read and not viewed.
+- A second written study of 167 portfolio films, read and not viewed. Its author saw moving video for 26 of them.
 - No TikTok or Instagram posts were viewed. Both sites bar this kind of automated viewing.
 
 Videos were not played with sound, and grades are one reviewer's judgement. The prompts have not been test-run in Google Flow yet.

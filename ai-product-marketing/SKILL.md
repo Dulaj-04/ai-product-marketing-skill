@@ -68,7 +68,7 @@ prompt.
 ### 2. Pick a mode
 Choose (or ask the user to choose between) a creative mode — see `references/modes.md` for
 the full catalog and selection guidance of modes 1 to 13, `references/strategy-library.md` for
-strategies 14 to 136 and `references/strategies-137-on.md` for 137 to 207. Offer the best two or three by name with one line each when the user wants options;
+strategies 14 to 136 and `references/strategies-137-on.md` for 137 to 228. Offer the best two or three by name with one line each when the user wants options;
 otherwise pick one and write the prompt. Don't default to the same mode every time; match it
 to the product category and goal. Common defaults:
 - Physical product, want polish fast → **Studio Reveal + Macro + Context Shot**
@@ -301,7 +301,7 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | `references/senior-direction.md` | Lens, angle, light by material, colour and gradients, flow, how products behave on camera, what suits each product, judging a draft, how many videos stand behind each area | Any premium film; "make it look better"; reviewing a draft |
 | `references/long-films.md` | 25 to 60 s films from short clips: beat plans, joins, colour and sound match, credits, quality gate, two complete films | Anything longer than one clip |
 | `references/strategy-library.md` | Strategies 14 to 136 by category | Choosing an idea |
-| `references/strategies-137-on.md` | Strategies 137 to 207 and quick picks | Choosing an idea, especially with no person |
+| `references/strategies-137-on.md` | Strategies 137 to 228 and quick picks | Choosing an idea, especially with no person |
 | `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
 | `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
