@@ -6,7 +6,8 @@ The evidence behind the skill. For the short version, read [what we learned](../
 |---|---|---|
 | [ad-videos](ad-videos/graded-lessons.md) | One graded lesson per AI ad, brand ad or product clip, sorted by product. The raw notes are in `raw/` | 1,083 graded lessons |
 | [brand-videos](brand-videos/findings.md) | YouTube films from brand channels: findings, full list with links, tags and notes | 4,297 videos, 1,560 tagged for craft |
-| [written-studies](written-studies/README.md) | Five written studies, what we took from each and the original files | 735 references, read and not viewed |
+| [written-studies](written-studies/README.md) | Six written studies, what we took from each and the original files | 735 references, read and not viewed |
+| [production-methods](production-methods/findings.md) | Where each production method comes from, how far to trust it, and research on length | About 40 sources read |
 | [viewer-comments](viewer-comments/findings.md) | What people say about AI product films | About 1,770 comments read |
 | [social-platforms](social-platforms/findings.md) | TikTok and Instagram rules, formats and habits, from published sources | 10 sources |
 | [study-log.md](study-log.md) | Every round, plus the first 291 videos one by one | About 5,900 videos viewed |

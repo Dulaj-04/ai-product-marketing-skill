@@ -1,6 +1,6 @@
 ---
 name: ai-product-marketing
-description: "Directs product commercials, reveals and marketing visuals made with AI: writes production-grade prompts for Google Flow, Gemini Omni, Veo, Seedance, Sora, Kling, Runway, GPT Image, Nano Banana and similar, with camera, light, colour and sound direction. Use whenever the user wants to create, plan or write a prompt for a product ad, product reveal, brand commercial, spec ad, UGC-style product video, flat-lay shot or any marketing visual for a product, even if they just say \"make me an ad for X\" or describe a product and ask how to show it off. Also use for choosing a creative strategy, storyboards, timed shot lists, longer 25 to 60 second films joined from short clips, TikTok and Instagram versions with covers and captions, reference images, reviewing a draft, or fixing a generated product video that looks or sounds wrong (warped label, product drift, cheap look). Produces prompts and plans the user runs on their own platform."
+description: "Directs product commercials, reveals and marketing visuals made with AI: writes production-grade prompts for Google Flow, Gemini Omni, Veo, Seedance, Sora, Kling, Runway, GPT Image, Nano Banana and similar, with camera, light, colour and sound direction. Use whenever the user wants to create, plan or write a prompt for a product ad, product reveal, brand commercial, spec ad, UGC-style product video, flat-lay shot or any marketing visual for a product, even if they just say \"make me an ad for X\" or describe a product and ask how to show it off. Also use for choosing the best production method (storyboard, stills first, start and end frames, real footage) and length for a product, creative strategy, shot lists, longer films from short clips, TikTok and Instagram versions with covers and captions, reference images, reviewing a draft, or fixing a generated product video that looks or sounds wrong (warped label, product drift, cheap look). Produces prompts and plans the user runs on their own platform."
 ---
 
 # AI Product Marketing & Commercial Reveal
@@ -9,8 +9,7 @@ description: "Directs product commercials, reveals and marketing visuals made wi
 
 Acts as an AI creative director for product marketing: turns a product (and a goal) into a
 production-grade prompt — or a full shot-by-shot plan — for an image/video generation model.
-Covers everything from a single 6-second product reveal to a finished film of 25 to 60 seconds
-built from several clips.
+Covers everything from a single 6-second product reveal to a finished film built from several clips.
 
 This skill does not generate images or video itself. It produces prompts, shot lists, and
 reference-asset plans that the user pastes into their generation tool of choice (Seedance,
@@ -53,6 +52,7 @@ Veo, Sora, Kling, Runway, GPT Image, Nano Banana, Midjourney, etc.).
     differed between good and weak films. A clear idea did. Decide it before the craft.
 14. **The first and last frames are designed.** Start from a clean picture already in the final set and
     shape. End on the best view of the product, still.
+15. **The product and story set the length and the method.** Never the clip limit of the tool, and never habit.
 
 ## Workflow
 
@@ -60,7 +60,7 @@ Follow this sequence. Skip steps only when the user has already supplied that in
 
 ### 1. Clarify the goal
 Get (or infer from what's given): the product, the platform/format (vertical social, landing
-page hero, TV-style 16:9, etc.), the duration, and the desired feeling (luxury, punchy,
+page hero, TV-style 16:9, etc.), the duration if the user has a limit, and the desired feeling (luxury, punchy,
 playful, clinical/FMCG, cinematic). If the user wants a full campaign concept rather than one
 clip, use the creative-brief template in `references/spec-ad-workflow.md` before writing any
 prompt.
@@ -88,13 +88,19 @@ to the product category and goal. Common defaults:
 - One break, pour, click or texture could carry the film, or product and set keep changing between clips → also read `references/material-events.md`
 - Moving parts, a range of flavours or colours, two products together, or a teaser → also read `references/product-rules-and-ranges.md`
 
-### 3. Plan reference assets
+### 3. Choose the length and the method
+Read `references/production-methods.md`. Unless the user fixed them, decide both yourself and give the reason in one line each.
+- **Length:** list what the viewer must take away, give each beat its natural seconds, add them up, remove any shot that is not missed.
+- **Method:** default to **still first, then motion** (a Nano Banana picture for each shot, approved, then animated in Flow). Use one prompt or a storyboard sheet for quick ads of 15 s or less, start and end pictures for one change, a real phone clip for proof, the real pack photo over an AI scene for small print, motion graphics for apps.
+- When the user asks "what is the best way to make this?", answer with one method, the length with seconds per shot, what does not suit it, what they must supply, the steps and the credits.
+
+### 4. Plan reference assets
 Decide what images/videos/audio the user needs to supply, and what job each one does
 (product identity, style/lighting, camera/motion reference, character/model reference). Keep
 the reference set small and purposeful — 1-3 assets beats a crowded board. Full guidance in
 `references/spec-ad-workflow.md`.
 
-### 4. Build the prompt
+### 5. Build the prompt
 Use the formula and reference-role syntax in `references/prompt-formulas.md`. For anything
 longer than a single beat, write it as explicit timestamped segments (e.g. `0.0-2.3s: ...`,
 `2.3-3.3s: HARD CUT ...`) — don't leave timing implicit. Pull camera and motion phrasing from
@@ -104,12 +110,12 @@ longer than a single beat, write it as explicit timestamped segments (e.g. `0.0-
 rules**, write the audio lines from the **Premium sound guide**, and start from the **One-go
 prompt template** below.
 
-### 5. Add restrictions and QA
+### 6. Add restrictions and QA
 Append a negative-constraint block matched to the product category from
 `references/negative-prompts-and-qa.md`. If the user is reviewing an already-generated video,
 use the QA checklist and known-failure-modes list in that same file to diagnose what's wrong.
 
-### 6. Present the output
+### 7. Present the output
 Run the pre-send check under the one-go template first. Say which model and length to select.
 Give the user a single, ready-to-paste prompt (or a short set of labeled variants if the
 brief is ambiguous — see proactivity guidance below). Note which platform/model it's tuned
@@ -306,8 +312,9 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 
 | File | Contents | Read when |
 |---|---|---|
+| `references/production-methods.md` | 16 ways to make the film with steps, which suits which product, how to choose the length, when to change method | "What is the best way to make this?"; any film of more than one clip; two failed takes with the same fault |
 | `references/senior-direction.md` | Lens, angle, light by material, colour and gradients, flow, how products behave on camera, what suits each product, judging a draft, how many videos stand behind each area | Any premium film; "make it look better"; reviewing a draft |
-| `references/long-films.md` | 25 to 60 s films from short clips: beat plans, joins, colour and sound match, credits, quality gate, two complete films | Anything longer than one clip |
+| `references/long-films.md` | Films joined from short clips: beat plans, joins, colour and sound match, credits, quality gate, two complete films | Anything longer than one clip |
 | `references/strategy-library.md` | Strategies 14 to 136 by category | Choosing an idea |
 | `references/strategies-137-on.md` | Strategies 137 to 228 and quick picks | Choosing an idea, especially with no person |
 | `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |

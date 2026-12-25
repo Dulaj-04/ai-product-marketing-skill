@@ -88,7 +88,7 @@ full-resolution generations while still testing the core idea.
 
 ## 30-second ad structures
 
-For making a film of 25 to 60 seconds from short clips, with joins and credits, use `long-films.md`.
+For the method and length use `production-methods.md`. For joining short clips, with credits, use `long-films.md`.
 
 Pick one narrative arc and map it onto the timed-beat prompt above:
 

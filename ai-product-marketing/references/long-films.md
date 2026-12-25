@@ -1,6 +1,7 @@
-# Long films: 25 to 60 seconds from short clips
+# Long films: joining short clips into one film
 
-Read this when the film is longer than one generation (about 15 s). It covers planning, joining,
+Read this when the film is longer than one generation (about 15 s). Choose the length and method first with `production-methods.md`: the 30, 45 and 60 s plans here are examples, not targets.
+It covers planning, joining,
 colour, sound, credits, checks, and two complete films ready to paste.
 
 **The one idea to hold on to:** a long ad is not a long clip. It is many short, good shots that
@@ -171,6 +172,8 @@ last frame and the errors add up.
 - Check states: how full the bowl is, whether the cap is on, how many pieces lie on the table.
 - Trim the first few frames of each clip. Models often start frozen or flash the reference photo.
 - Use at most two kinds of join in one film, plus one special one.
+- **One long take with close shots cut in:** make one calm main shot, cut to a macro or two, then return to a *later* moment of the main shot. It feels like one unbroken action, and the cuts hide any join.
+- Decide how each clip ends: **stop** for the pack, **carry on** when the next clip continues the movement, **impact** when the next shot shows the result. Slow starts and slow ends on every clip make the film stutter.
 
 ## 7. Colour and light match
 

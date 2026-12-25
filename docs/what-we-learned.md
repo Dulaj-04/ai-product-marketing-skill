@@ -2,7 +2,7 @@
 
 Everything the study taught, in one read. Each part links to the full guide.
 
-**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [Ranges](#ranges-and-rejecting-drafts) · [By product](#by-product) · [Not known yet](#not-known-yet)
+**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [How to make it](#how-to-make-it) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [Ranges](#ranges-and-rejecting-drafts) · [By product](#by-product) · [Not known yet](#not-known-yet)
 
 ## The big ones
 
@@ -117,9 +117,30 @@ Sound was measured by script in 258 AI ads. Nobody listened, so tone advice come
 - Several clips joined: ask each for effects and room tone only, then add one music track.
 - Generated voices and songs are among the first things viewers complain about.
 
+## How to make it
+
+Read from Google's pages and makers' accounts. No method has been tested by us in Google Flow.
+
+| The film | Method |
+|---|---|
+| Most products | Still first, then motion: approve a picture for each shot, then animate it |
+| Quick ad of 15 s or less, large letters | One prompt with timed shots, or a storyboard sheet |
+| One change, such as closed to open | Start and end picture |
+| It must prove that it works | Film the real product, then let AI change only the background |
+| Small print, dials, fine logos | The real pack photo over an AI scene |
+| Exact camera path | Grey 3D guide, outside Flow |
+| App or service | Motion graphics with real screens |
+
+- Two failed takes with the same fault mean the method is wrong, not the wording.
+- A frame saved from a clip is never the new product reference.
+- Play the stills on a timeline before spending video credits.
+- **Length comes from the story.** Give each beat its natural seconds, add them up, remove what is not missed. Slow oil needs 3 to 5 s, a snap about 2.
+
+Full guide: [production-methods](../ai-product-marketing/references/production-methods.md)
+
 ## Long films
 
-- Build 25 to 60 s from short clips. Make each from the clean product photo or an approved still.
+- Build a longer film from short clips. Make each from the clean product photo or an approved still.
 - Do not chain last frames, because faults add up.
 - Fix the set, light, palette and one repeating thread before making the first clip.
 - Test the hardest shot first, at 360p.

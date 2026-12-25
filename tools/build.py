@@ -17,7 +17,7 @@ STRATEGY_FILES = [
     "product-rules-and-ranges",
 ]
 PLAYBOOK_FILES = [
-    "senior-direction", "concept-and-continuity", "material-events", "product-rules-and-ranges",
+    "production-methods", "senior-direction", "concept-and-continuity", "material-events", "product-rules-and-ranges",
     "long-films", "strategy-library",
     "strategies-137-on", "audience-feedback", "social-versions",
 ]
