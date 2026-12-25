@@ -443,3 +443,7 @@ Short notes, by video ID.
 - 10621 pizza top down assembly. 10658 colour set red black props jump. 10785 5 food macros .7s w one word 'Hungry?' then friends then logo over dish
 - 10949 lavender one-hue world. 10958 pet perfume comic straight-face. 11077 5s pizza fire/woman/pull w title: simple. 11083 bullet time matcha splash frozen; product hidden. 11499 cyan colour block + b&w track where only shoe has colour, tear paper to cream end line; EXCELLENT. 11976 sunscreen: eye in light slit->fabric tent->cream->fabric wipe->red sun disc: EXCELLENT, fabric as transition. 11983 lip tint squeeze, end copy right with window shadow 5.5s hold: EXCELLENT. 11996 30s perfume: dusk sky, dress, ink macro, night fade to silhouette bottle.
 - 10872 quiet earphone night 6 shots, ends light off: EXCELLENT quiet. 10886 coffee galaxy captions chaptered, brand colour card. 10891 can in ice: clean 9 beats. 10973 neon wet. 11283 ingredients chain gold colour. 11293 watch. 11585 pocari sweat->splash->electric->city river->sports 0.4s burst->ring->white hero EXCELLENT energy arc
+
+## Comment study, 25 December 2026
+
+No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 170 Hacker News comments read as excerpts. Method and limits: `study/comments/comment-findings.md`.

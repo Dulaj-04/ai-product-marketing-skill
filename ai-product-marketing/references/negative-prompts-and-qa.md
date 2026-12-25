@@ -102,6 +102,8 @@ Before considering a generation finished, check:
 - [ ] Audio sync, if audio is present
 - [ ] Correct aspect ratio and platform-safe cropping
 - [ ] Final frame holds cleanly (would work as a packshot/CTA frame)
+- [ ] Every change has a visible cause, and steps happen in the real order
+- [ ] Passes the comment test in `audience-feedback.md`, section 9
 - [ ] No trademark/copyright risk beyond what the user intends (see spec-ad ethics notes if
       this is speculative/portfolio work, not an authorized brand asset)
 

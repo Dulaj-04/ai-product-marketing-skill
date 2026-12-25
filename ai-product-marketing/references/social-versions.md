@@ -52,6 +52,8 @@ Caption shape:
 **Carousel** (*Proposal*), when details matter more than mood: 1 hero with a question, 2 close texture, 3 inside or ingredients, 4 how to use, 5 size in a hand,
 6 pack and action. Same light and background on all slides. The film earns attention and the carousel answers the questions.
 
+**Pinned comment:** answer where to buy, price, size and what it works with. These are the questions buyers write most. Details in `audience-feedback.md`, section 5.
+
 ## 3. Test plan
 
 Test different **ideas**, not small edits. TikTok suggests 3 to 5 clearly different creatives in one ad group.

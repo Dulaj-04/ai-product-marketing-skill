@@ -206,7 +206,7 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 1. Make clean stills in Flow with Nano Banana: front, back, 45 degrees, label macro, all on plain grey with no text. If a side is unknown, do not show it.
 2. Optional: make a storyboard sheet with no numbers, captions or borders (those leak into the video).
 3. Add the product image as an ingredient, call it by its @name, give it one job.
-4. Draft at 360p, check label, order and ending, then repeat at 720p and upscale the winner.
+4. Draft at 360p and check label, order and ending. On paid plans, upscale the winner to 1080p: free for clips of 10 s or less. Remake at 720p if the label is still wrong, or if you are on the free plan.
 5. Fix with an edit: one change, then "Keep everything else the same."
 6. Add logo, price and small text afterwards in an editor. Models only hold large text of about 1 to 4 words.
 7. Longer film: make each clip from the clean product photo or an approved still, cut between different shot sizes, join in Scenebuilder. Do not chain last frames: faults add up. Full method in `references/long-films.md`.
@@ -292,6 +292,8 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | Section titles or shot numbers appear on screen | Remove titles from the board and write "no on-screen text" |
 | End shot too short | Give it its own time range of 2 s or more |
 | Giant beams and flares after "light glides" | "Soft narrow highlight on the surface only, no visible beams" |
+| Something appears before its cause (latte art before the pour, beans turning to powder in air) | Write the real steps in order and give each change a visible cause |
+| Viewers ask if the product is real | Add one uncut real shot of it working. See `references/audience-feedback.md` |
 | Beautiful but forgettable | The product is missing at the end, or there are too many ideas. Keep one |
 
 ## Reference files
@@ -303,6 +305,7 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | `references/strategy-library.md` | Strategies 14 to 136 by category | Choosing an idea |
 | `references/strategies-137-on.md` | Strategies 137 to 207 and quick picks | Choosing an idea, especially with no person |
 | `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
+| `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
 | `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
 | `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |
