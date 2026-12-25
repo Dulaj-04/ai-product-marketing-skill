@@ -306,6 +306,15 @@ These are habits of 131 brand channels, seen in three stills per film. They show
 - Move the world and keep the product still: snow past a car, ripples behind a necklace.
 - Miniature worlds suit AI because the odd scale is the joke. Keep the product full size and still.
 
+**From a written study of 37 reels** (read, not viewed by us; the author watched muted)
+- When an effect does the moving, lock the camera in front. Pour, opening, growth or melting is enough movement.
+- A late reveal needs a promise: the outline, container, machine or colour must be there from the first second.
+- Give each material its own light: caramel see-through, chocolate glossy, nuts and crumbs dull and rough, cream broad and soft.
+- Repeat one physical detail across a cut, such as the same drop on fruit and on glass.
+- Let the bare, unlabelled product rotate. For the labelled pack, cut between front and three-quarter pictures.
+- Pour behind or beside the pack. If it must touch, only the cap or the base.
+- An ingredient on screen can read as a promise. Confirm it is in the formula first.
+
 **What looked weak:** the same view three times, badges crowding the pack, the product arriving late, teasers too dark for a phone,
 many panels with no hero, recipes where the brand appears only at the end.
 
@@ -321,7 +330,8 @@ many panels with no hero, recipes where the brand appears only at the end.
 | Cut speed and shot length | 282 AI ads | Every frame read by a script |
 | Sound | 258 AI ads | Loudness and timing measured by a script. Nobody listened. Tone advice comes from published sound research |
 | Films with a creator or presenter | 1,204 brand videos (creator, presenter, brand film or real use) and 133 clips | Stills. Lighter study, because product-only films come first |
-| TikTok and Instagram posts | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
+| Written study of 37 Instagram reels, supplied by the user | 37 read, 0 viewed | Text only. The author sampled muted video every 2 to 4 seconds. More than half come from one AI creator, mostly unpaid concept films |
+| TikTok and Instagram posts viewed | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
 
 **How far to trust it**
 - 48 films were tagged twice without seeing the first tag. Place and light matched 38 times, device 30, camera angle 29. Trust the big patterns, not small gaps.

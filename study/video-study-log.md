@@ -7,6 +7,7 @@
 | 3 | 4,297 brand videos on YouTube | `youtube/video-log.csv` | Three stills each. 1,560 product-only films tagged for angle, place, light and device |
 | 4 | 353 AI clips and commercials, 339 of them new | `lessons/raw-notes-movement.txt` | Mostly seven frames from first to last, for camera movement and endings. 322 graded |
 | 5 | 43 clips from a public model test | `youtube/craft-findings.md` | Ten frames each, camera moves only |
+| Reading | 37 Instagram reels, from a written study supplied by the user | `reels/reel-study-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
 
 Rounds 3 to 5 add 4,679 newly viewed videos. Rounds 1 to 5 together come to about 5,900 viewed. The YouTube list was not compared
 with the others video by video, so a few may appear twice. No TikTok or Instagram posts were studied.

@@ -1,4 +1,4 @@
-# Strategies 137 to 194
+# Strategies 137 to 207
 
 More ideas, continuing `strategy-library.md` (14 to 136). They come from the best graded videos of the later study.
 Same format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts.
@@ -82,16 +82,40 @@ Most need no person. Combine at most one opening, one middle and one ending. Non
 
 **One set, many films.** Light one set, keep the camera locked, then change only the flavour, colour or benefit. Combine 155 with 194 and one approved still gives a month of posts.
 
+### One event, one payoff
+
+From a written study of 37 Instagram reels, supplied by the user. Learn the structure, never copy the film.
+
+195. **Drawn outline fills** `1` A pencil or sand outline of the bottle fills with its own liquid and turns into real glass. The shape is known early, so the late reveal works. *Juice, perfume, serum.* S: pencil scratch, thick pour, one glass note.
+196. **Nature hides the change** `1` A wave, cloth, fog or falling petals cross the frame; the real product is there when they leave. *Sun care, spa, fragrance.* S: one long wash, then calm.
+197. **Matching case, one opening** `1` A shell, fruit or flower that shares the pack's colour opens once and frames the product. Gloved hands or none. *Beauty, jewellery, cream.* S: small seam crack, quiet hinge, soft tone.
+198. **The machine makes it** `+` Fruit or a chosen flavour goes in, one button, lever or light ring works, the product comes out. The brand sits on the machine from the start. *Ranges, lip colour, snacks.* S: button, hum, drawer, small landing.
+199. **Torn strip range** `+` Pack stays centred, a torn paper band across the scene shows its flavour texture. Only the band and the shade change. Keep the band off the label. *Lip tint, tea, sweets.* S: one paper rip per shade.
+200. **Four textures behind** `+` One still bottle in front, four quiet moving textures behind, then all clear to one hero. Lay the panels in an editor. *Subtle scent, linen, skincare.* S: cloth, water, spray, one soft note.
+201. **Dessert pedestal** `1` Pancakes or cream stack up, the product lands on top, one thick pour runs beside it. *Sweet scents, gloss, syrup.* S: soft landings, low pour, stop.
+202. **Tailor's order** `+` Whole garment on an invisible form, logo stitch, button, seam, collar, cuff, back, whole again. Needs a back photo. *Shirts, jackets, bags.* S: cloth brush, dry tick on each cut.
+203. **Flavour chapters** `+` Bare product, topping, bite, pack. Repeat shorter for each flavour, then all packs together on the same brand colour. *Ice cream, bars, drinks.* S: same rhythm, new texture each time.
+204. **Melt and take** `1` Product stands inside clear ice, water runs down, the ice thins, a hand lifts it out to the lens. *Lip care, drinks, summer launches.* S: small ice cracks, water, wet lift.
+205. **Same drop, new skin** `+` A drop runs down a fruit or leaf; on the cut the same drop runs down the bottle. Match place, size and light. *Fragrance, juice, serum.* S: one drop sound carried over the cut.
+206. **Dispense, texture, use, pack** `+` A bead at the nozzle, a spatula swipe, one touch on skin, then the pack in the same colour world. *Cream, balm, gloss.* S: tiny press, thick glide, soft set-down.
+207. **Planted, grown, opened** `+` Seed, water, stem, bud, bloom, and the product inside. Plant pot already in the pack colour. *Botanical scent, tea, skincare.* S: soil, water, slow swell, one clear note.
+
+**Make the change with two stills.** For 195, 196, 197, 204 and 207, make the start and end pictures first with the same camera, set and light.
+Use them as first and last frame, one change per clip, and keep 2 s of the end picture still. Google announced start and end frames for Omni in
+August 2026, but its feature table names them only for Veo 3.1 Lite, so check the prompt box. If your model has no end frame, cut to the
+finished still while the wave, pour or petals cover the frame. Leave the label out of the change and show it only on the real product picture.
+
 ## Quick picks
 
 | Need | Try |
 |---|---|
 | Safest with one front photo | 142, 147, 148, 149, 185 |
 | 9:16 with room for words | 161, 166, 168 |
-| A range of flavours or colours | 154, 155, 169 |
-| Glass, oil or perfume | 162, 167, 174 |
+| A range of flavours or colours | 154, 155, 169, 199, 203 |
+| One magical reveal | 188, 195, 196, 197, 204 |
+| Glass, oil or perfume | 162, 167, 174, 195, 205 |
 | Something funny without a person | 144, 164, 184, 186, 188 |
-| Base for a 30 to 60 s film | 145, 159, 160, 183, 193 |
+| Base for a 30 to 60 s film | 145, 159, 160, 183, 193, 198, 203 |
 | A dull product | 144, 178, 180, 184 |
 
 **Swaps and builds need stills first.** For 154, 155, 176, 178, 179 and 191, make both end pictures as stills in the same frame, then use them as first and last frame.
