@@ -25,7 +25,8 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 15. Home, tiles, ceramics and furniture
 16. Phones, appliances and services
 17. Shops, cafés and small hotels
-18. When the product is not on the list
+18. Gift sets, bundles and company gifts
+19. When the product is not on the list
 
 ## 1. Tea
 
@@ -99,8 +100,10 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 - **Local truth:** brass, river stone, wet leaf, one flower used as a flower. Not an altar tray.
 - **Sound:** a drop, a palm against a palm, a brass bowl with a long tail.
 - **Method:** still first. Real pack over scene for small print.
+- **Make-up, scrub and cream:** the texture is the proof. A pressed pattern under low light, one spoon lifting the paste, one swatch on an adult forearm. Use the real item, because AI invents smoother powder.
+- **Plants beside the pack read as ingredients.** Show gotukola, aloe or sandalwood only if it is in the approved formula.
 - **Hair oil:** two pairs of hands, one combing the other's hair, faces out of frame. Slow care is the idea.
-- **Stop:** whitening or fairness in any words or picture, before and after, spots or wrinkles fading, "Ayurvedic" on a product registered as a cosmetic, "relieves stress". Ask about approval (`rules-and-marks.md`).
+- **Stop:** whitening or fairness in any words or picture, before and after, spots or wrinkles fading, "Ayurvedic" on a product registered as a cosmetic, "relieves stress". Ask about approval (`rules-and-marks.md`). Local adverts do use words like brightening. That does not make them allowed, so never copy a rival's claim.
 
 ## 9. Ayurvedic and balms
 
@@ -178,7 +181,18 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 - **Method:** real clips of the real place, with AI only for a title mood or a season version. An AI picture of rooms or food that guests will not find is misleading.
 - **Season version:** keep the same five shots and change one object for each season.
 
-## 18. When the product is not on the list
+## 18. Gift sets, bundles and company gifts
+
+- **Idea:** *Everything has its place.* The set is a drawer of small rooms, and each item goes home into its own space.
+- **Shots:** closed box, 2 s · lid lifts, 2 s · one item per shot, 2 s each, three at most · all items from above, nothing hidden, 3 s · box closed with a blank card, 3 s. About 16 s.
+- **Give the set a reason.** Day, night and weekend. Step one, two, three. Mother, father, neighbour. Without an order it is only a pile.
+- **More than three items:** do not show them one by one. Go straight to the view from above and count them. The number in the film must equal the number in the box.
+- **Sound:** lid, tissue paper, one click per item, lid.
+- **Method:** still first from a real photo of the open box. AI adds, drops or doubles items, so count them in every still. If the box opens in a special way, use a **real clip**.
+- **Company gifts:** the buyer asks how many, by when and can our name go on it. Show rows of boxes, then put those facts on the order card.
+- **Stop:** four product names and a price inside a five-second film, a bigger ribbon or fuller box than the real one, rupee notes.
+
+## 19. When the product is not on the list
 
 1. What is it made of? Pick the nearest material in `premium-look.md`, section 6.
 2. What happens to it in heat, rain or lamplight? That is the event.

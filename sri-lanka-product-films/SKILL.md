@@ -9,7 +9,7 @@ Takes a product and returns a film that feels Sri Lankan and premium: concept, l
 
 It writes prompts and plans. The user makes the pictures in Nano Banana and the clips in Google Flow.
 
-**How sure we are.** Built on 26 December 2026 from 1,434 Sri Lankan and 155 other Asian films seen as three stills each, without sound, and from reports, law pages and newspapers. No prompt has been test-run. No Sri Lankan reader has checked the Sinhala, the Tamil or the cultural notes yet. Say so when it matters.
+**How sure we are.** Built on 26 December 2026 from 1,434 Sri Lankan and 155 other Asian films seen as three stills each, without sound, and from reports, law pages and newspapers. A report on 25 paid social adverts was read, not seen. No prompt has been test-run. No Sri Lankan reader has checked the Sinhala, the Tamil or the cultural notes yet. Say so when it matters.
 
 ## What this skill believes
 
@@ -52,7 +52,7 @@ Details and sources: `references/rules-and-marks.md`, `references/respect-and-of
 - **Travel test:** hide the setting. If the product is dull, it is a tourism film.
 - **Everyone-does-it test:** family table, tea pluckers, turntable, splash with price burst, snow, celebrity. If it is one of these, turn it round.
 
-**5. Direct it.** Choose the three truths, the place, the light and the colour world in `references/premium-look.md`. For a festival, open `references/seasons-and-rituals.md`. For every local object, take the "ask for" words from `references/objects-food-crafts.md`.
+**5. Direct it.** Choose the three truths, the place, the light and the colour world in `references/premium-look.md`, starting from the colours and pattern of the real pack. For a festival, open `references/seasons-and-rituals.md`. For every local object, take the "ask for" words from `references/objects-food-crafts.md`.
 
 **6. Choose length and method.** No fixed length. Write what the viewer must take away, give each beat its natural seconds, add them up, and cut any shot nobody would miss.
 
@@ -114,10 +114,10 @@ Open only what the job needs.
 
 | File | Contents | Read when |
 |---|---|---|
-| `references/product-plans.md` | A ready plan for 17 kinds of product: idea, shots, sound, method, proof, what to stop | Almost every request |
+| `references/product-plans.md` | A ready plan for 18 kinds of product, gift sets included: idea, shots, sound, method, proof, what to stop | Almost every request |
 | `references/premium-look.md` | Three truths, clichés and swaps, places, weather, materials, colour worlds, sound, prompt words | Directing any film |
 | `references/prompts-and-examples.md` | Blocks to copy, seven complete films, the proof clip, fixes | Writing prompts |
-| `references/ideas.md` | 72 ideas, SL1 to SL72, by group | The user wants choices or something new |
+| `references/ideas.md` | 77 ideas, SL1 to SL77, by group | The user wants choices or something new |
 | `references/brands-and-buyers.md` | What local brands repeat, the gaps, films to learn from, buyers, trust, order card, films for abroad | Positioning, "what works here?", last frame |
 | `references/seasons-and-rituals.md` | 2027 dates, New Year times and colours, each festival by community, weddings | Any festival, holiday or wedding |
 | `references/objects-food-crafts.md` | "Ask for" and "reject if" for lamps, pots, sweets, food, tea, cinnamon, crafts, dress | Any local object in a picture |

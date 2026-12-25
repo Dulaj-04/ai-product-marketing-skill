@@ -13,7 +13,7 @@ Every guide in the Sri Lankan skill on one page, for reading or pasting into ano
 - [Product plans: what to make for each kind of product](#product-plans-what-to-make-for-each-kind-of-product)
 - [The Sri Lankan premium look: place, light, material, colour and sound](#the-sri-lankan-premium-look-place-light-material-colour-and-sound)
 - [Prompts and seven worked films](#prompts-and-seven-worked-films)
-- [72 Sri Lankan film ideas](#72-sri-lankan-film-ideas)
+- [77 Sri Lankan film ideas](#77-sri-lankan-film-ideas)
 - [What brands do, where the gap is, and what buyers need](#what-brands-do-where-the-gap-is-and-what-buyers-need)
 - [Seasons and rituals](#seasons-and-rituals)
 - [Objects, food and crafts, written for picture prompts](#objects-food-and-crafts-written-for-picture-prompts)
@@ -62,7 +62,7 @@ Details and sources: `references/rules-and-marks.md`, `references/respect-and-of
 - **Travel test:** hide the setting. If the product is dull, it is a tourism film.
 - **Everyone-does-it test:** family table, tea pluckers, turntable, splash with price burst, snow, celebrity. If it is one of these, turn it round.
 
-**5. Direct it.** Choose the three truths, the place, the light and the colour world in `references/premium-look.md`. For a festival, open `references/seasons-and-rituals.md`. For every local object, take the "ask for" words from `references/objects-food-crafts.md`.
+**5. Direct it.** Choose the three truths, the place, the light and the colour world in `references/premium-look.md`, starting from the colours and pattern of the real pack. For a festival, open `references/seasons-and-rituals.md`. For every local object, take the "ask for" words from `references/objects-food-crafts.md`.
 
 **6. Choose length and method.** No fixed length. Write what the viewer must take away, give each beat its natural seconds, add them up, and cut any shot nobody would miss.
 
@@ -148,7 +148,8 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 15. Home, tiles, ceramics and furniture
 16. Phones, appliances and services
 17. Shops, cafés and small hotels
-18. When the product is not on the list
+18. Gift sets, bundles and company gifts
+19. When the product is not on the list
 
 ### 1. Tea
 
@@ -222,8 +223,10 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 - **Local truth:** brass, river stone, wet leaf, one flower used as a flower. Not an altar tray.
 - **Sound:** a drop, a palm against a palm, a brass bowl with a long tail.
 - **Method:** still first. Real pack over scene for small print.
+- **Make-up, scrub and cream:** the texture is the proof. A pressed pattern under low light, one spoon lifting the paste, one swatch on an adult forearm. Use the real item, because AI invents smoother powder.
+- **Plants beside the pack read as ingredients.** Show gotukola, aloe or sandalwood only if it is in the approved formula.
 - **Hair oil:** two pairs of hands, one combing the other's hair, faces out of frame. Slow care is the idea.
-- **Stop:** whitening or fairness in any words or picture, before and after, spots or wrinkles fading, "Ayurvedic" on a product registered as a cosmetic, "relieves stress". Ask about approval (`rules-and-marks.md`).
+- **Stop:** whitening or fairness in any words or picture, before and after, spots or wrinkles fading, "Ayurvedic" on a product registered as a cosmetic, "relieves stress". Ask about approval (`rules-and-marks.md`). Local adverts do use words like brightening. That does not make them allowed, so never copy a rival's claim.
 
 ### 9. Ayurvedic and balms
 
@@ -301,7 +304,18 @@ Find the product, take the plan, then change one thing so it is not a copy. Each
 - **Method:** real clips of the real place, with AI only for a title mood or a season version. An AI picture of rooms or food that guests will not find is misleading.
 - **Season version:** keep the same five shots and change one object for each season.
 
-### 18. When the product is not on the list
+### 18. Gift sets, bundles and company gifts
+
+- **Idea:** *Everything has its place.* The set is a drawer of small rooms, and each item goes home into its own space.
+- **Shots:** closed box, 2 s · lid lifts, 2 s · one item per shot, 2 s each, three at most · all items from above, nothing hidden, 3 s · box closed with a blank card, 3 s. About 16 s.
+- **Give the set a reason.** Day, night and weekend. Step one, two, three. Mother, father, neighbour. Without an order it is only a pile.
+- **More than three items:** do not show them one by one. Go straight to the view from above and count them. The number in the film must equal the number in the box.
+- **Sound:** lid, tissue paper, one click per item, lid.
+- **Method:** still first from a real photo of the open box. AI adds, drops or doubles items, so count them in every still. If the box opens in a special way, use a **real clip**.
+- **Company gifts:** the buyer asks how many, by when and can our name go on it. Show rows of boxes, then put those facts on the order card.
+- **Stop:** four product names and a price inside a five-second film, a bigger ribbon or fuller box than the real one, rupee notes.
+
+### 19. When the product is not on the list
 
 1. What is it made of? Pick the nearest material in `premium-look.md`, section 6.
 2. What happens to it in heat, rain or lamplight? That is the event.
@@ -440,6 +454,8 @@ Pick one. Three colours, then the product. Values are starting points.
 | **Lagoon** | Pale jade `#9DB8AC`, net brown `#6B4E3A`, dawn pink `#E7C1B0` | Soft, early, light | Bath, linen, seafood |
 | **Night street** | Tar `#14161A`, tungsten `#FFB45C`, wet teal `#1F6F73` | Fast, hungry, young | Snacks, drinks, tech |
 | **Palmyrah** | Straw `#D8C08A`, dry white `#F2ECDD`, sea grey `#8FA3A6` | Northern, spare, bright | Palmyrah craft, jaggery, cotton |
+
+**Start from the pack.** Before picking a world, look at the client's real pack. Take one colour, one finish and one pattern from it. Let the wall, cloth or light repeat **one** of them, and keep the rest quiet. In the social adverts reported to us, a pink set held a pink serum, and a patterned gift box matched the shop around it. If the pack is loud, use a plain set. If a pattern from the pack appears on a wall or cloth, use the client's own artwork and never let AI invent a new one.
 
 **Already taken:** magenta and gold (Spa Ceylon festive), turquoise surf (its sea range), black with gold capitals (Munchee Black Edition), gold tin in the dark (Dilmah t-series), all pink (Prima KottuMee). Move away unless the client is that brand.
 **Colour with meaning:** black and white wrapping suggests mourning, white flags mean a funeral, party colours carry politics. New Year colours change every year (`seasons-and-rituals.md`).
@@ -790,11 +806,11 @@ Send this list with every film for something on sale.
 
 ---
 
-## 72 Sri Lankan film ideas
+## 77 Sri Lankan film ideas
 
 Numbers start with SL so they never mix with the general skill's numbers.
 
-**Where they come from.** We built these from the gaps found in 1,434 local films, from what Asian brands do well, and from the culture findings. They are ideas, not tested results. None has been made in Google Flow yet.
+**Where they come from.** SL73 to SL77 grew from a report on 25 social adverts that we read but did not see. We built the rest from the gaps found in 1,434 local films, from what Asian brands do well, and from the culture findings. They are ideas, not tested results. None has been made in Google Flow yet.
 **How to read a line.** **1** works as one clip. **+** needs two or more shots. The last words name the products it suits.
 **How to choose.** Offer three from three different groups. Drop any that fails the swap test in `premium-look.md`.
 
@@ -897,6 +913,14 @@ Numbers start with SL so they never mix with the general skill's numbers.
 - **SL71. One art, one maker, one pack** `+` A living artist is commissioned for each region. The pack turns once and the name of the art and artist appears. *Tea, biscuits, chocolate.*
 - **SL72. Joke in two days** `1` A harmless national moment becomes a product joke within 48 hours, with no politics, religion or people hurt. *Shops, snacks, telecoms.*
 
+### Packs, sets and gifts
+
+- **SL73. The box art wakes** `+` The picture printed on the gift box moves for two seconds, then settles back into print and an adult hand lifts the real box. Animate only the client's own artwork. *Tea tins, sweets, festive packs.*
+- **SL74. One small door** `1` A box with many doors or drawers. One opens with a soft card click and holds a single item in warm light. The other doors stay closed. Film the opening for real. *Tea calendars, chocolate, jewellery drawers.*
+- **SL75. First touch** `1` Low light crosses the pattern pressed into a new powder or soap. An adult fingertip breaks it for the first and only time. *Make-up, soap, balm.*
+- **SL76. Three jobs, three hours** `+` Three packs on one shelf. Morning sun finds the first, late sun the second, a lamp the third. Each is lit only at its own hour. *Skincare sets, tea ranges, spice sets.*
+- **SL77. Thirty desks** `+` An empty office before work. The same small box waits on every desk and the light comes on row by row. *Company gifts, sweets, tea.*
+
 ### Lines to avoid in every idea
 
 "Royal", "exotic", "5,000 years", "authentic Sri Lankan" and "luxury redefined". If a line is needed, use one plain fact: where, how long, how many, or who made it.
@@ -907,7 +931,7 @@ Numbers start with SL so they never mix with the general skill's numbers.
 
 Read this to position a film, to choose the last frame, or when the user asks what works in Sri Lanka.
 
-**How sure we are.** 1,434 Sri Lankan films were seen as three stills each, without sound. 155 films from six Indian and Pakistani brands were seen the same way for comparison. Buyer facts were read in reports and newspapers. Nobody has tested which style sells more here, so never promise a result.
+**How sure we are.** 1,434 Sri Lankan films were seen as three stills each, without sound. 155 films from six Indian and Pakistani brands were seen the same way for comparison. 25 social adverts, nearly all paid, were read about in another researcher's report, not seen by us. Buyer facts were read in reports and newspapers. Nobody has tested which style sells more here, so never promise a result.
 
 ### Contents
 
@@ -1018,6 +1042,7 @@ Put the proof second in the post, or straight after the film. Write the caption 
 | Words | Name, or nothing | Price in rupees, delivery cost, WhatsApp or shop, "cash on delivery" if true |
 | Made in | Real pack photo or approved still | An editor, never the AI tool |
 
+- In the paid adverts reported to us, price, delivery, instalments and message orders sat mostly in the caption. That leaves the film clean. Use the card when the film will be shared without its caption.
 - One way to order. Not a hotline, website, WhatsApp, three logos and a branch list.
 - For a premium brand, put the price in the caption instead.
 - Instead of a discount, give something: a second small pack, wrapping, a donation, a refill.
@@ -1026,6 +1051,9 @@ Put the proof second in the post, or straight after the film. Write the caption 
 
 - **Vertical first** for TikTok, Facebook and Shorts. Frame so that a wide version can be cut.
 - **Length comes from the story.** Half of the local films we measured run under 30 s and a third are 16 s or less, but that shows habit, not success. Add the beats together, then decide.
+- **Paid adverts run shorter.** Of 24 local ones with a known length, the middle was 12 s and 14 were 15 s or less. For a paid slot make a cut of about 10 s as well: pack 2 s, one proof 5 s, pack and order 3 s. This is habit, not proof that short sells more.
+- **One master without words** saves money when the product and serving suit everyone, such as tea being poured. Change only the voice, card and caption. Dilmah runs one tea advert idea in Sinhala, Tamil and English this way.
+- **Test one thing.** Pack first against texture first, with the same length, offer and audience.
 - **Sinhala and Tamil are separate cuts.** Same pictures only if the objects and the ritual suit both. Otherwise change the pictures too.
 - **Regions.** Hill country, south, north and east can each have a first shot of their own with the same product shots after it. That gives four films for little more than one.
 

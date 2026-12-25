@@ -2,7 +2,7 @@
 
 Read this to position a film, to choose the last frame, or when the user asks what works in Sri Lanka.
 
-**How sure we are.** 1,434 Sri Lankan films were seen as three stills each, without sound. 155 films from six Indian and Pakistani brands were seen the same way for comparison. Buyer facts were read in reports and newspapers. Nobody has tested which style sells more here, so never promise a result.
+**How sure we are.** 1,434 Sri Lankan films were seen as three stills each, without sound. 155 films from six Indian and Pakistani brands were seen the same way for comparison. 25 social adverts, nearly all paid, were read about in another researcher's report, not seen by us. Buyer facts were read in reports and newspapers. Nobody has tested which style sells more here, so never promise a result.
 
 ## Contents
 
@@ -113,6 +113,7 @@ Put the proof second in the post, or straight after the film. Write the caption 
 | Words | Name, or nothing | Price in rupees, delivery cost, WhatsApp or shop, "cash on delivery" if true |
 | Made in | Real pack photo or approved still | An editor, never the AI tool |
 
+- In the paid adverts reported to us, price, delivery, instalments and message orders sat mostly in the caption. That leaves the film clean. Use the card when the film will be shared without its caption.
 - One way to order. Not a hotline, website, WhatsApp, three logos and a branch list.
 - For a premium brand, put the price in the caption instead.
 - Instead of a discount, give something: a second small pack, wrapping, a donation, a refill.
@@ -121,6 +122,9 @@ Put the proof second in the post, or straight after the film. Write the caption 
 
 - **Vertical first** for TikTok, Facebook and Shorts. Frame so that a wide version can be cut.
 - **Length comes from the story.** Half of the local films we measured run under 30 s and a third are 16 s or less, but that shows habit, not success. Add the beats together, then decide.
+- **Paid adverts run shorter.** Of 24 local ones with a known length, the middle was 12 s and 14 were 15 s or less. For a paid slot make a cut of about 10 s as well: pack 2 s, one proof 5 s, pack and order 3 s. This is habit, not proof that short sells more.
+- **One master without words** saves money when the product and serving suit everyone, such as tea being poured. Change only the voice, card and caption. Dilmah runs one tea advert idea in Sinhala, Tamil and English this way.
+- **Test one thing.** Pack first against texture first, with the same length, offer and audience.
 - **Sinhala and Tamil are separate cuts.** Same pictures only if the objects and the ritual suit both. Otherwise change the pictures too.
 - **Regions.** Hill country, south, north and east can each have a first shot of their own with the same product shots after it. That gives four films for little more than one.
 

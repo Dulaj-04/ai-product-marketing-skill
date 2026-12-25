@@ -72,8 +72,8 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 
 | Step | Guide | What it does |
 |---|---|---|
-| **Decide** | [Product plans](sri-lanka-product-films/references/product-plans.md) | A ready film for 17 kinds of product, from tea and cinnamon to batik, gems and phones |
-| | [Ideas](sri-lanka-product-films/references/ideas.md) | 72 Sri Lankan film ideas, SL1 to SL72 |
+| **Decide** | [Product plans](sri-lanka-product-films/references/product-plans.md) | A ready film for 18 kinds of product, from tea and cinnamon to batik, gems and gift sets |
+| | [Ideas](sri-lanka-product-films/references/ideas.md) | 77 Sri Lankan film ideas, SL1 to SL77 |
 | | [Brands and buyers](sri-lanka-product-films/references/brands-and-buyers.md) | What local brands repeat, the gaps, who buys and why they hesitate |
 | **Direct** | [Premium look](sri-lanka-product-films/references/premium-look.md) | Places, weather, materials, colour and sound, and what to use instead of clichés |
 | | [Seasons and rituals](sri-lanka-product-films/references/seasons-and-rituals.md) | 2027 dates and each festival, one community at a time |
@@ -87,7 +87,7 @@ Ask it something like:
 
 > Make a 9:16 film for my cinnamon jar. It must feel Sri Lankan, not like a tourist video.
 
-**Honest limits:** built from 1,434 Sri Lankan films seen as stills, without sound, and from published sources. TikTok, Instagram and Facebook reports are still to be added. No prompt has been tested, and no native reader has checked the Sinhala, Tamil or cultural notes. The rules are research, not legal advice.
+**Honest limits:** built from 1,434 Sri Lankan films seen as stills, without sound, and from published sources. One report on 25 social adverts, nearly all paid, was read and not seen. More social reports, TikTok included, are still to come. No prompt has been tested, and no native reader has checked the Sinhala, Tamil or cultural notes. The rules are research, not legal advice.
 
 ## What stands behind it
 
@@ -102,6 +102,7 @@ Ask it something like:
 | References read in seven written studies, not viewed | 735 |
 | Sources behind the 16 production methods, read and not tested | about 40 |
 | Viewer comments read | about 1,770 |
+| Social adverts from Sri Lankan brands read about in one report, not viewed | 25 |
 | TikTok and Instagram posts viewed | 0 |
 
 **Honest limits:** the prompts have not been test-run in Google Flow yet, videos were not played with sound, and no sales results were studied.

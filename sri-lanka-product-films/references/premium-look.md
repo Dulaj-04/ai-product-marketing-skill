@@ -128,6 +128,8 @@ Pick one. Three colours, then the product. Values are starting points.
 | **Night street** | Tar `#14161A`, tungsten `#FFB45C`, wet teal `#1F6F73` | Fast, hungry, young | Snacks, drinks, tech |
 | **Palmyrah** | Straw `#D8C08A`, dry white `#F2ECDD`, sea grey `#8FA3A6` | Northern, spare, bright | Palmyrah craft, jaggery, cotton |
 
+**Start from the pack.** Before picking a world, look at the client's real pack. Take one colour, one finish and one pattern from it. Let the wall, cloth or light repeat **one** of them, and keep the rest quiet. In the social adverts reported to us, a pink set held a pink serum, and a patterned gift box matched the shop around it. If the pack is loud, use a plain set. If a pattern from the pack appears on a wall or cloth, use the client's own artwork and never let AI invent a new one.
+
 **Already taken:** magenta and gold (Spa Ceylon festive), turquoise surf (its sea range), black with gold capitals (Munchee Black Edition), gold tin in the dark (Dilmah t-series), all pink (Prima KottuMee). Move away unless the client is that brand.
 **Colour with meaning:** black and white wrapping suggests mourning, white flags mean a funeral, party colours carry politics. New Year colours change every year (`seasons-and-rituals.md`).
 

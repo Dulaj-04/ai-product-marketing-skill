@@ -1,8 +1,8 @@
-# 72 Sri Lankan film ideas
+# 77 Sri Lankan film ideas
 
 Numbers start with SL so they never mix with the general skill's numbers.
 
-**Where they come from.** We built these from the gaps found in 1,434 local films, from what Asian brands do well, and from the culture findings. They are ideas, not tested results. None has been made in Google Flow yet.
+**Where they come from.** SL73 to SL77 grew from a report on 25 social adverts that we read but did not see. We built the rest from the gaps found in 1,434 local films, from what Asian brands do well, and from the culture findings. They are ideas, not tested results. None has been made in Google Flow yet.
 **How to read a line.** **1** works as one clip. **+** needs two or more shots. The last words name the products it suits.
 **How to choose.** Offer three from three different groups. Drop any that fails the swap test in `premium-look.md`.
 
@@ -104,6 +104,14 @@ Numbers start with SL so they never mix with the general skill's numbers.
 - **SL70. Black glove series** `1` The same hands, table and light in every film and one new product each week. *Drinks, sauces, cosmetics.*
 - **SL71. One art, one maker, one pack** `+` A living artist is commissioned for each region. The pack turns once and the name of the art and artist appears. *Tea, biscuits, chocolate.*
 - **SL72. Joke in two days** `1` A harmless national moment becomes a product joke within 48 hours, with no politics, religion or people hurt. *Shops, snacks, telecoms.*
+
+## Packs, sets and gifts
+
+- **SL73. The box art wakes** `+` The picture printed on the gift box moves for two seconds, then settles back into print and an adult hand lifts the real box. Animate only the client's own artwork. *Tea tins, sweets, festive packs.*
+- **SL74. One small door** `1` A box with many doors or drawers. One opens with a soft card click and holds a single item in warm light. The other doors stay closed. Film the opening for real. *Tea calendars, chocolate, jewellery drawers.*
+- **SL75. First touch** `1` Low light crosses the pattern pressed into a new powder or soap. An adult fingertip breaks it for the first and only time. *Make-up, soap, balm.*
+- **SL76. Three jobs, three hours** `+` Three packs on one shelf. Morning sun finds the first, late sun the second, a lamp the third. Each is lit only at its own hour. *Skincare sets, tea ranges, spice sets.*
+- **SL77. Thirty desks** `+` An empty office before work. The same small box waits on every desk and the light comes on row by row. *Company gifts, sweets, tea.*
 
 ## Lines to avoid in every idea
 
