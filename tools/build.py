@@ -12,9 +12,13 @@ SKILL = ROOT / "ai-product-marketing"
 REFS = SKILL / "references"
 VIDEOS = ROOT / "research" / "ad-videos"
 
-STRATEGY_FILES = ["strategy-library", "strategies-137-on", "audience-feedback", "concept-and-continuity", "material-events"]
+STRATEGY_FILES = [
+    "strategy-library", "strategies-137-on", "audience-feedback", "concept-and-continuity", "material-events",
+    "product-rules-and-ranges",
+]
 PLAYBOOK_FILES = [
-    "senior-direction", "concept-and-continuity", "material-events", "long-films", "strategy-library",
+    "senior-direction", "concept-and-continuity", "material-events", "product-rules-and-ranges",
+    "long-films", "strategy-library",
     "strategies-137-on", "audience-feedback", "social-versions",
 ]
 CATEGORIES = {

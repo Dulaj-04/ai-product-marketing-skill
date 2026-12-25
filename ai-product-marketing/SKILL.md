@@ -86,6 +86,7 @@ to the product category and goal. Common defaults:
 - For TikTok, Reels or Shorts → also read `references/social-versions.md`
 - Choosing between ideas, or three or more shots to connect → also read `references/concept-and-continuity.md`
 - One break, pour, click or texture could carry the film, or product and set keep changing between clips → also read `references/material-events.md`
+- Moving parts, a range of flavours or colours, two products together, or a teaser → also read `references/product-rules-and-ranges.md`
 
 ### 3. Plan reference assets
 Decide what images/videos/audio the user needs to supply, and what job each one does
@@ -291,6 +292,7 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | "Slow 30 degree orbit" spins far round, label lost or doubled | Push-in, slide or moving light. Orbit only with back/side images or a label-forward last frame |
 | Label warps in the final hold | Keep product still, move light only, end 0.5 s earlier, or place a real still over the hold in the edit |
 | Fruit, hands or splash cover the logo | "Nothing crosses the label" and place effects behind or beside |
+| Invented letters on a can or pack, even after "no text" | Reject the shot. Use the real pack photo, frame the rim or edge, or put the real photo in the last shot |
 | Brand name prints itself on bowls, walls, clothes | "Props are plain and unbranded" |
 | Food changes type or colour between shots | Repeat the exact colour in the look line and exclude the wrong one |
 | Section titles or shot numbers appear on screen | Remove titles from the board and write "no on-screen text" |
@@ -312,6 +314,7 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
 | `references/concept-and-continuity.md` | One-sentence idea, tests and scorecard for three ideas, visual worlds, shot handover sheet, choosing joins, planning several lengths, strategies 241 to 254 | Comparing ideas; shots do not connect; planning a set of versions |
 | `references/material-events.md` | One-event films, lock sheet for product and set, checks for effects, sound plans, sound by material, openings, smallest fix for each fault, strategies 255 to 263 | A touch, break or click could be the idea; clips do not match; choosing music or no music |
+| `references/product-rules-and-ranges.md` | Allowed moves for each product, feature to picture and sound, reject list and score, ranges, pairs, teasers, help for hard shapes, fitting sound to a clip, strategies 264 to 276 | The product has parts or states; a set of films; a teaser; judging a draft |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
 | `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
 | `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |

@@ -1,4 +1,4 @@
-# Strategy index: all 263 ideas
+# Strategy index: all 276 ideas
 
 Find an idea here, then open its file for how it is shot and how it sounds. Built by `tools/build.py`.
 
@@ -269,3 +269,16 @@ Find an idea here, then open its file for how it is shot and how it sounds. Buil
 | 261 | Three panels, one room | Cuts | Cushions, tiles, fabric, paint, ranges | [material-events](../ai-product-marketing/references/material-events.md) |
 | 262 | The glint that loops | One shot | Perfume, spirits, serum | [material-events](../ai-product-marketing/references/material-events.md) |
 | 263 | Clear the table as you come closer | Cuts | Balm, cream, make-up, stationery | [material-events](../ai-product-marketing/references/material-events.md) |
+| 264 | One drop, many drops | One shot | Bath oil, serum, two-part skincare | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 265 | Hard light, soft landing | Cuts | Sun care, sensitive skin, baby care | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 266 | Fuzz beside gloss | One shot | Sport or season editions, hair gloss, polish | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 267 | The next cap | Cuts | Refills, sets, recycled packs | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 268 | The peel is the wrapper | One shot | Citrus washes, juice, sweets | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 269 | The living photograph | One shot | Body care, candles, sleep, winter posts | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 270 | Paper world, real product | Cuts | Gifts, festivals, whisky, tea, coffee | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 271 | Feel the difference | Cuts | Keyboards, pens, brushes, mattresses | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 272 | One press wakes it | Cuts | Speakers, lamps, kitchen machines | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 273 | The packshot that misbehaves | Cuts | Watches, tools, plain products | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 274 | Only the material | Cuts | New colours, limited editions | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 275 | The place rebuilds itself | One shot | Storage, bags, furniture, folding goods | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 276 | Two liquids, one world | Cuts | Scent with body wash, tea with honey, sets of two | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |

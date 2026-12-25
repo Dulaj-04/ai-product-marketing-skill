@@ -2,7 +2,7 @@
 
 Everything the study taught, in one read. Each part links to the full guide.
 
-**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [By product](#by-product) · [Not known yet](#not-known-yet)
+**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [Ranges](#ranges-and-rejecting-drafts) · [By product](#by-product) · [Not known yet](#not-known-yet)
 
 ## The big ones
 
@@ -154,6 +154,17 @@ From 70 AI clips with hands or people.
 - Hands doing something: 42 clips, 22 good. Bend, press, open, zip and step worked best.
 - Talking to camera: 11 clips, none good. The product became too small.
 - Crop to hands or waist, with plain clothes.
+
+## Ranges and rejecting drafts
+
+- Decide what the product may do before writing shots. Hard parts turn only at their joints.
+- A wrong logo, shape or count means remake, however good the clip looks.
+- Writing "no text" does not stop a model inventing letters. Check every one.
+- For a range, finish one film first. Then keep the opening, light, size and ending, and change one true thing.
+- Never ask one bottle to turn into another in a single shot.
+- A teaser hides one thing only.
+
+Full guide: [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md)
 
 ## By product
 
