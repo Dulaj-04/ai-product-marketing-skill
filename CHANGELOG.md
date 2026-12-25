@@ -4,6 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 26 December 2026
 
+- **Sri Lankan skill moved out.** It now has [its own repository](https://github.com/Dulaj-04/sri-lanka-product-films), with its research, playbook and zip. This one keeps a pointer.
 - **Sri Lankan skill, social report B1.** Premium brands, 25 social adverts, read and not viewed. Adds ideas SL73 to SL77, a plan for gift sets and company gifts, sets built from the real pack, and advice on short paid cuts.
 - **Sri Lankan product films, a second skill.** Its own folder and zip. 10 guides, 72 Sri Lankan ideas, plans for 17 kinds of product and seven complete films. Built from 1,434 Sri Lankan and 155 other Asian films seen as stills, buyer reports, advertising rules and culture sources.
 - **General skill.** Points to the Sri Lankan skill, and no longer suggests a temple-like bell for heritage films.
@@ -25,6 +26,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Sri Lankan skill: add social reports B2 to B6 (food, crafts, festivals, buyers and shops, tool tests), test the seven films, and have a Sinhala and a Tamil reader check it.
 - Test prompts and methods in Google Flow, then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.
