@@ -1,6 +1,6 @@
 # Strategy library (14 to 136)
 
-Modes 1 to 13 are in `modes.md`. Strategies 137 to 228 are in `strategies-137-on.md`.
+Modes 1 to 13 are in `modes.md`. Strategies 137 to 228 are in `strategies-137-to-228.md`.
 
 Drawn from what worked on screen in the study of 282 AI ads; the sound lines are directions based on sound-design research. Format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts. Combine at most one opening, one middle idea and one ending.
 

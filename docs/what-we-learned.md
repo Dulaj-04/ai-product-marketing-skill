@@ -67,7 +67,6 @@ Full guide: [senior-direction](../ai-product-marketing/references/senior-directi
 - Pour behind or beside the pack, never over the label.
 - For a magic change, make two stills with the same camera and light, then let a wave, cloth or pour hide the change.
 - Give each material its own behaviour. Honey must not move like water.
-
 - Check four things: what starts it, its path, its weight, and when it leaves the label in peace.
 
 Full guide: [material-events](../ai-product-marketing/references/material-events.md)
@@ -104,7 +103,7 @@ Two more clips used several moves. Groups this small are hints.
 - If the cuts work but the look does not, keep the cuts and remake the light and set.
 - Test an idea by swapping in a rival's pack. If the film still works, the idea is too general.
 
-Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) · All ideas: [strategy index](strategy-index.md)
+Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) · All 276 ideas: [strategy index](strategy-index.md)
 
 ## Sound
 

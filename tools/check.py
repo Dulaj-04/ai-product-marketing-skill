@@ -1,4 +1,4 @@
-"""Check the repository: links, file names, strategy numbers, skill description and zip.
+"""Check the repository: links, file names, strategy numbers, counts, guide list, skill description and zip.
 
 Run from anywhere: python3 tools/check.py
 """
@@ -7,7 +7,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-from build import ROOT, SKILL, read_strategies
+from build import PLAYBOOK_FILES, ROOT, SKILL, read_strategies
 
 problems = []
 pages = [p for p in ROOT.rglob("*.md") if ".git" not in p.parts and "sources" not in p.parts]
@@ -29,7 +29,29 @@ numbers = [row[0] for row in read_strategies()]
 if numbers != list(range(1, len(numbers) + 1)):
     problems.append("strategy numbers have a gap or a repeat")
 
+for page in ("README.md", "docs/README.md", "docs/what-we-learned.md"):
+    for count in re.findall(r"(\d+) ideas", (ROOT / page).read_text()):
+        if int(count) != len(numbers):
+            problems.append(f"{page}: says {count} ideas, there are {len(numbers)}")
+
 skill = (SKILL / "SKILL.md").read_text()
+front = (ROOT / "README.md").read_text()
+guides = sorted(p.stem for p in (SKILL / "references").glob("*.md"))
+for guide in guides:
+    if f"`references/{guide}.md` |" not in skill:
+        problems.append(f"SKILL.md: the guide list leaves out {guide}.md")
+    if f"references/{guide}.md)" not in front:
+        problems.append(f"README.md: does not link {guide}.md")
+if guides != sorted(PLAYBOOK_FILES):
+    problems.append("tools/build.py: PLAYBOOK_FILES does not match the guides folder")
+if f"{len(guides)} guides" not in front:
+    problems.append(f"README.md: the folder list should say {len(guides)} guides")
+
+studies = (ROOT / "research" / "written-studies" / "README.md").read_text()
+read = sum(int(n) for n in re.findall(r"(?m)^\| \d+ \| (\d+) \|", studies))
+for page in ("README.md", "research/README.md"):
+    if str(read) not in (ROOT / page).read_text():
+        problems.append(f"{page}: the written studies add up to {read} references")
 description = re.search(r'(?m)^description: "(.*)"$', skill)
 if not description or len(description[1]) > 1024:
     problems.append("SKILL.md description is missing or longer than 1,024 characters")

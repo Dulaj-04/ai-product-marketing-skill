@@ -13,13 +13,15 @@ REFS = SKILL / "references"
 VIDEOS = ROOT / "research" / "ad-videos"
 
 STRATEGY_FILES = [
-    "strategy-library", "strategies-137-on", "audience-feedback", "concept-and-continuity", "material-events",
+    "strategies-14-to-136", "strategies-137-to-228", "audience-feedback", "concept-and-continuity", "material-events",
     "product-rules-and-ranges",
 ]
 PLAYBOOK_FILES = [
-    "production-methods", "senior-direction", "concept-and-continuity", "material-events", "product-rules-and-ranges",
-    "long-films", "strategy-library",
-    "strategies-137-on", "audience-feedback", "social-versions",
+    "production-methods", "concept-and-continuity", "modes", "spec-ad-workflow",
+    "senior-direction", "material-events", "product-rules-and-ranges", "camera-and-motion",
+    "prompt-formulas", "long-films",
+    "negative-prompts-and-qa", "audience-feedback", "social-versions",
+    "strategies-14-to-136", "strategies-137-to-228",
 ]
 CATEGORIES = {
     "FOOD": "Food", "BEV": "Drinks", "BEAU": "Beauty and spa", "FRAG": "Fragrance",
@@ -100,13 +102,20 @@ def demote_headings(text):
     return "".join(p if p.startswith("```") else re.sub(r"(?m)^(#{1,5}) ", r"#\1 ", p) for p in parts)
 
 
+def slug(title):
+    """Return the anchor GitHub gives a heading."""
+    return re.sub(r"[^\w\- ]", "", title.lower()).replace(" ", "-")
+
+
 def build_playbook():
     skill = (SKILL / "SKILL.md").read_text()
     core = skill[skill.index("## Core principles"):skill.index("## Workflow")]
     craft = skill[skill.index("## Prompt stylings"):skill.index("## Reference files")]
-    out = PLAYBOOK_INTRO + core + craft
-    for name in PLAYBOOK_FILES:
-        out += "\n---\n\n" + demote_headings((REFS / f"{name}.md").read_text()).strip() + "\n"
+    guides = [demote_headings((REFS / f"{name}.md").read_text()).strip() for name in PLAYBOOK_FILES]
+    titles = re.findall(r"(?m)^## (.+)$", core + craft) + [guide.split("\n")[0].lstrip("# ") for guide in guides]
+    contents = "".join(f"- [{title}](#{slug(title)})\n" for title in titles)
+    out = PLAYBOOK_INTRO + "## Contents of this playbook\n\n" + contents + "\n" + core + craft
+    out += "".join(f"\n---\n\n{guide}\n" for guide in guides)
     (ROOT / "docs" / "playbook.md").write_text(out)
 
 

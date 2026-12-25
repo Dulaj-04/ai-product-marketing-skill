@@ -1,6 +1,6 @@
 # Strategies 137 to 228
 
-More ideas, continuing `strategy-library.md` (14 to 136). They come from the best graded videos of the later study.
+More ideas, continuing `strategies-14-to-136.md` (14 to 136). They come from the best graded videos of the later study.
 Same format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts.
 Most need no person. Combine at most one opening, one middle and one ending. None has been test-run in Google Flow yet.
 

@@ -3,6 +3,32 @@
 A reading and pasting copy, built from the files in `ai-product-marketing/` by `tools/build.py`. Edit those files, not this one.
 File names mentioned below are parts of this playbook or files in that folder. Prompts have not been test-run in Google Flow.
 
+## Contents of this playbook
+
+- [Core principles (apply these to every output)](#core-principles-apply-these-to-every-output)
+- [Prompt stylings: what each way of writing gives you](#prompt-stylings-what-each-way-of-writing-gives-you)
+- [Timing and storyboard rules](#timing-and-storyboard-rules)
+- [Transitions that hold up](#transitions-that-hold-up)
+- [Premium sound guide](#premium-sound-guide)
+- [Google Flow workflow (checked Dec 2026, re-check limits in the prompt box)](#google-flow-workflow-checked-dec-2026-re-check-limits-in-the-prompt-box)
+- [One-go prompt template](#one-go-prompt-template)
+- [Failures seen most, and the fix](#failures-seen-most-and-the-fix)
+- [Production methods: how to make the film, and how long it should be](#production-methods-how-to-make-the-film-and-how-long-it-should-be)
+- [Concept and continuity: choosing the idea, then holding it together](#concept-and-continuity-choosing-the-idea-then-holding-it-together)
+- [Creative Modes for AI Product Commercials](#creative-modes-for-ai-product-commercials)
+- [Spec Ad / Full Campaign Workflow](#spec-ad--full-campaign-workflow)
+- [Senior direction: what an experienced eye decides before the prompt](#senior-direction-what-an-experienced-eye-decides-before-the-prompt)
+- [Material events: one action, a locked product, one true sound](#material-events-one-action-a-locked-product-one-true-sound)
+- [Product rules and ranges: what the product may do, and films for a whole family](#product-rules-and-ranges-what-the-product-may-do-and-films-for-a-whole-family)
+- [Camera & Motion Library](#camera--motion-library)
+- [Prompt Formulas & Structure](#prompt-formulas--structure)
+- [Long films: joining short clips into one film](#long-films-joining-short-clips-into-one-film)
+- [Restrictions, Known Failure Modes & QA](#restrictions-known-failure-modes--qa)
+- [What viewers say, and what to change](#what-viewers-say-and-what-to-change)
+- [Social versions: TikTok, Instagram, Shorts and creator-style ads](#social-versions-tiktok-instagram-shorts-and-creator-style-ads)
+- [Strategy library (14 to 136)](#strategy-library-14-to-136)
+- [Strategies 137 to 228](#strategies-137-to-228)
+
 ## Core principles (apply these to every output)
 
 1. **The product is the hero.** Everything else — VFX, environment, camera, model, effects —
@@ -607,6 +633,548 @@ Then give the four picture prompts and four motion prompts.
 
 ---
 
+## Concept and continuity: choosing the idea, then holding it together
+
+Read this to choose between ideas, to plan how one shot hands over to the next, to plan several lengths at once, or for strategies 241 to 254.
+
+Built from a written study of 278 portfolio references, supplied by the user. We read it; we did not watch the films. Its author saw a still
+or part of a clip for 67, read the maker's own description for 77 (9 had both), and had only a title for 143. Nothing here has been test-run in
+Google Flow. Where it disagreed with our own viewed evidence, ours was kept.
+
+### Contents
+
+1. Say the idea in one sentence
+2. Four tests that kill weak ideas
+3. Score three ideas
+4. Pick one world, add at most one more
+5. The handover sheet: how shots connect
+6. Which join to use
+7. Plan all the lengths together
+8. Sound that matches the distance
+9. Strategies 241 to 254
+10. Ready example: strategy 250, fruit drink
+
+### 1. Say the idea in one sentence
+
+"[Buyer] wants [feeling or result]. [One true thing about the product] gives it. We show this by [one physical event], and end on [the pack or proof]."
+
+Example: "Someone tired wants a calm evening. The oil is slow and thick. We show it by one drop that takes the whole film to land, and end on the bottle in still water."
+
+If the sentence needs "cinematic", "luxury" or "particles" to sound good, there is no idea yet.
+
+### 2. Four tests that kill weak ideas
+
+1. **Rival test.** Put a competitor's pack in the film. If it still works, the idea is not about this product.
+2. **Tool test.** Would it still be a good idea drawn in pencil? If not, it is only an effect.
+3. **After the bang.** What does the viewer understand after the splash or explosion? If nothing, use a smaller, exact action.
+4. **Promise test.** The opening asks a question. Does the last picture answer it?
+
+### 3. Score three ideas
+
+Offer three ideas that differ in the product truth they use, not only in colour. Score each line 0 to 5, multiply by the weight, divide the total by 5.
+
+| Question | Weight |
+|---|---|
+| Is the product exact and easy to recognise? | 20 |
+| Is there one clear benefit? | 15 |
+| Could only this product use the idea? | 15 |
+| Does something carry the eye from shot to shot? | 10 |
+| Are light, colour and material under control? | 10 |
+| Does it open, prove and pay off? | 10 |
+| Can the movement be made believably in short AI clips? | 10 |
+| Does it work muted, with one clear hero sound? | 5 |
+| Does it end on a still, readable product in the right frame shape? | 5 |
+
+Say one line of evidence for each score. The weights are a working guide, not measured facts.
+**Drop it at any score** if the product is wrong, a claim is untrue, the label cannot be read, or the inside of the product would have to be invented.
+
+### 4. Pick one world, add at most one more
+
+| World | Picture | Movement | Hero sound | Goes wrong when |
+|---|---|---|---|---|
+| **Quiet luxury** | Few things, dark space, controlled reflections | Slow push, long hold | One close touch | Nothing happens |
+| **Clean precision** | Centred, pale, even light | One part moves on one line | Exact click | Cold, or sounds like a medical claim |
+| **Energy** | Low angle, diagonal, rough ground | Wait, burst, contact, settle | Footfall, air | Product becomes a blur |
+| **Appetite and touch** | Macro, side light, true texture | Slow liquid, one break | Crack, pour, fizz | Every liquid moves like water |
+| **Built and technical** | Edge light, layers, one axis | Parts align and stop | Soft lock | Invented inner parts |
+| **One odd thing** | Ordinary place, one impossible change | Cause, surprise, calm | Real street or room | Two impossible things at once |
+| **Craft** | Warm side light, worn tools | Hands, process, finished piece | Real tool | Fake factory story |
+| **Daily ritual** | Real window light, real surfaces | One habit, start to finish | Room and cup | Too polished to believe |
+
+Mixing three or more is the usual reason a film looks expensive but says nothing. A planned clash of two can be strong: smooth earbuds on wet moss, or one red point in a black room.
+**Let the look come from the product.** A writing tablet can have paper grain. A soft shoe can look like warm film. Do not add grain only as a filter.
+
+### 5. The handover sheet: how shots connect
+
+For films with three or more shots, fill this in before writing prompts. It takes a minute and prevents most jumps.
+
+| Shot | Eye lands at | Stays the same | Changes | Feeling |
+|---|---|---|---|---|
+| 1 | left third, glint on cap edge | blue glass, light from left | dark to first light | what is it? |
+| 2 | left third, shoulder curve | same curve and light | edge becomes glass | touch |
+| 3 | centre, drop falling | blue, light from left | still to moving | calm grows |
+| 4 | centre, full bottle | all of it | movement stops | rest |
+
+- **Always keep at least two of these across a cut:** place in frame, colour, shape, light side, direction of movement.
+- **Never change direction, brightness and size in the same cut** unless the shock is the idea.
+- If a glint leaves on the right, start the next shot with the eye on the right.
+- The background must not be larger, brighter and faster than the product at the same moment.
+- To keep the product and set themselves the same, fill in the lock sheet in `material-events.md`, section 2.
+- Write each prompt's first and last picture from this sheet. The last picture of one clip should agree with the first of the next.
+
+### 6. Which join to use
+
+| Situation | Use | Fails when |
+|---|---|---|
+| Same place, same action | Cut in the middle of the action | Hand or direction flips |
+| Different size, similar shape | Shape match in the same spot | The two shapes have no link in the story |
+| Time passes | Plain cut, or a slow dissolve in a calm film | A half-seen double label |
+| New mood in a luxury film | A highlight passes, then the new light | It looks like a laser |
+| Moving past something | A post, door edge or hand fills the frame | The next colour does not fit |
+| Quiet film, new place | Let the next sound start 0.3 to 0.5 s before the picture | The sound has no source |
+| The final pack | No effect. Stop and hold | Text and glints keep bouncing |
+
+A join that bends the label has failed, however good it looks. Add sound that leads or trails a cut in the editor, not in the prompt.
+
+### 7. Plan all the lengths together
+
+Decide the 6, 10, 15 and 30 s versions while planning, not by trimming at the end. Each needs its own opening, proof and still ending.
+
+- **6 s:** clue, one action, pack. The pack holds 2 s or more. Omni can make it in one clip; with Veo 3.1 Lite, choose 6 s.
+- **10 to 15 s:** add one proof. Use the shot budget in `SKILL.md`, which comes from ads we measured.
+- **30 s:** add a second proof and a change of place or light. See `long-films.md`.
+- **Several features?** Make one tiny film for each, with the same camera side, light and ending, instead of one crowded film.
+- **Range of colours or flavours?** Make one exact master, then change one thing.
+- **Tall and wide:** compose each one. Do not crop a wide film into a tall one.
+
+### 8. Sound that matches the distance
+
+- Macro picture: close, dry, detailed sound. Wide picture: softer, with the room around it.
+- Match the size. A small cap gets a small click, not a boom.
+- Thick liquid is low, soft and slow. Thin liquid is bright and quick.
+- Let silence come just before the one action that matters.
+- The product's own sounds can become the rhythm. See 245.
+- Flow makes sound with the picture, so keep sound lines in the prompt. For joined films ask for effects and room tone only, then add music once.
+
+### 9. Strategies 241 to 254
+
+Same format as the other lists. `1` = works as one shot, `+` = needs cuts. The last mark says what the study's author had: `s` a still or part of a clip, `t` only the maker's own description.
+Learn the idea, never copy the film.
+
+241. **On the test rig** `+` The product sits in a dark machine that presses, bends or shakes it once, then stands on the real ground it was made for. *Shoes, tools, luggage.* `s` S: clamp, one press, silence, footstep. Suggest care, not a test result.
+242. **The product draws the cut** `+` The line it makes becomes the next picture: a pen stroke becomes a road, a stitch becomes a seam, icing becomes a hill. *Pens, sewing, icing, printers.* `t` S: the real stroke runs over the cut.
+243. **One cloth, many moods** `1` Fabric falls over the product, wraps it tight, then slides off. Repeat the same move with a new cloth for each version. *Gifts, luggage, perfume, festival ranges.* `t` S: heavy cloth, pull, soft fall.
+244. **Nature already does it** `+` A living thing shows the quality first: a stem bends and returns, a leaf sheds water. Cut to the product doing the same in the same frame. *Flexible shoes, raincoats, soft fabric.* `t` S: leaf, then cloth, same rhythm. Only if the product truly does it.
+245. **Its own sounds make the song** `+` Cap, step, pour and click repeat until they are the beat. Pictures cut only on those sounds. *Shoes, drinks, keyboards, cosmetics.* `t` S: nothing but the product. Build the rhythm in an editor.
+246. **One feature, one tiny film** `+` Three or four films of 6 s with the same light, angle and ending. Each shows one feature by one action. *Speakers, shoes, bottles, bags.* `t` S: a new action sound, the same last note.
+247. **Edge over the wave** `1` A thin product seen exactly side-on, held level above slow dark ripples that echo its line. One highlight runs along the edge. *Phones, knives, bars of chocolate, slim packs.* `s` S: low water, one long clean tone.
+248. **The ball finds its way** `1` A ball rolls along a clean wooden track, one simple turn, and stops against the product or drops into its place. *Services, apps, toys, easy-to-use goods.* `s` S: wood roll, small knock, stop.
+249. **The mechanism shows the colour** `1` Everything is black. A switch slides or a lid turns and the one bright colour appears underneath. *Devices, lipstick, tools, lids.* `s` S: slide, one firm click.
+250. **Harvest line** `+` Oversized fruit rolls on a clean steel belt through a glasshouse, wet and glowing. The pack comes along the same belt in the same place. *Juice, scent, shampoo, jam.* `s` S: rollers, drops, soft stop. Show only true ingredients.
+251. **Colour lives in the thickness** `1` Light passes slowly through a coloured, see-through part, so the deep edge is richer than the thin middle. Whole product after. *Soap, glass, resin, jelly, sunglasses.* `t` S: near silence, one glass tone.
+252. **Two textures meet** `+` Oil and cream, or crisp and soft, move from opposite sides with the same light, touch once, then the pack stands between them. *Two-step skincare, filled sweets.* `t` S: one thick, one thin, a small meeting sound.
+253. **What it was, what it is** `+` The true source material, the true process, the finished thing in the same place and size. *Reused glass, handmade paper, leather offcuts.* `t` S: rough, working, smooth. Only with facts from the maker.
+254. **Rings from the part** `1` Dial, speaker or button stays centred and soft rings spread from it, colouring the set in the product's own colour. *Speakers, watches, game pads, lids.* `s` S: one low pulse for each ring, then still.
+
+| Need | Try |
+|---|---|
+| Safest with one front photo | 251, 254; 247 needs a side photo |
+| A set of posts from one idea | 243, 246, 249 |
+| Food and drinks | 242, 250, 252 |
+| A service or app | 246, 248 |
+| First and last frame needed | 243, 248, 249 |
+
+### 10. Ready example: strategy 250, fruit drink (Omni, 10 s, 9:16)
+
+Not test-run yet. Change the fruit to the one that is really in the product.
+
+```
+10-second fresh drink film, 9:16, 5 shots with clean cuts.
+@Bottle is the exact product: same shape, cap, colour and label whenever it appears, label upright and sharp. Use @Bottle only as reference; never show the reference photo itself.
+Look: a clean steel roller belt inside a bright glasshouse, soft morning light from the left, pale green leaves far behind in soft focus. Palette: mango yellow, silver, soft green. Real fruit skin with small marks and water drops.
+[0-1.5s] Low at belt height: one huge ripe mango rolls slowly towards the lens and stops, wet and glowing. The yellow bottle cap is visible, soft, further back on the belt. Locked camera.
+[1.5-3.5s] Macro: one drop of water runs down the mango skin in the centre of the frame. Locked camera.
+[3.5-5.5s] Top view: a clean half mango rests on the steel, thick golden juice spreads slowly beside it. Locked camera.
+[5.5-7.5s] Same belt, same low angle as the first shot: @Bottle glides in upright from behind and stops where the mango stood. Locked camera.
+[7.5-10s] Front view: @Bottle centred, one mango soft behind it, small drops on the glass away from the label, very slow push-in, almost still to the last frame.
+Music: 80 BPM, light plucked bass and soft wood percussion, stops at 7 seconds, one warm note on the final shot.
+Sound effects: slow metal rollers from 0s, one round drop at 2.5s, thick juice at 4s, a soft solid stop at 7s. Close and natural.
+Ending: the last note fades into quiet glasshouse air.
+No dialogue, no on-screen text, no people, no extra bottles, no other logos, nothing crosses the label, highlights never clip.
+```
+
+---
+
+## Creative Modes for AI Product Commercials
+
+Each mode below is a distinct creative/structural direction. Pick one (or combine two) based
+on product category and goal — don't default to the same mode for every request. Modes
+describe *look and structure*; pair them with a narrative arc from `spec-ad-workflow.md` when
+building anything longer than ~10 seconds.
+
+---
+
+### 1. Studio Reveal + Macro + Context Shot
+
+**What it is:** Product emerges from near-darkness in a seamless studio (specular light
+travels across an edge, backdrop lifts from black to lit), then cuts to extreme macro detail
+shots of 2-4 distinct features, then cuts to a real-world context shot (worn, used, placed).
+
+**Best for:** Footwear, tech accessories, watches, tools — anything with distinct tactile
+details worth isolating.
+
+**Structure:** Typically 3 phases — reveal (2-2.5s) → macro detail sequence (3-4 hard-cut
+segments, ~1s each) → context/use shot (1.5-2s). State exact cut timestamps; specify camera
+motion per phase (orbit+push-in for reveal, locked macro with slow product rotation for
+details, tracking shot for context).
+
+**Key discipline:** Name every macro subject precisely (e.g. "lacing area: cream flat laces
+crossing metal eyelets, gold dubrae, toe-box perforations" not "close-up of the shoe"). Vague
+macro direction is where logo/text hallucination happens most.
+
+---
+
+### 2. Liquid Formation / Signature Opener
+
+**What it is:** The product materializes from flowing liquid, smoke, or particles as a
+recurring branded device — same mechanic every time, product swaps. Liquid physically
+resolves into the exact uploaded product on the final frame of the opener.
+
+**Best for:** Fragrance, skincare, beverages, luxury goods — anything liquid-adjacent or
+wanting a premium "unveiling" feel. Works well as a signature device across a product line.
+
+**Structure:** Opener is short (2-3s) and constant across a whole series; everything after it
+should be product-specific and never reuse the same environment/choreography twice.
+
+**Key discipline:** Match the liquid's viscosity/color/behavior to the product itself (thin
+and clear for a fragrance mist, thick and glossy for a cream). Never let the liquid effect
+obscure or graze the logo. State explicitly: "the transformation ends here — no repeated
+transformation effects later in the video."
+
+---
+
+### 3. Multi-Angle Product Sheet → Video Pipeline
+
+**What it is:** A two-stage process. Stage 1: generate a still reference sheet — 4-5 angles
+of the exact same product (3/4, front hero, side, back, macro) on a clean backdrop, used as
+the single source of truth. Stage 2: animate from that sheet.
+
+**Best for:** Apparel, watches, anything where the model needs multiple consistent angles
+across a longer or multi-shot video (footwear, jewelry, packaged goods with detailed
+branding).
+
+**Structure:** Stage 1 prompt must be exhaustive — exact material/color/proportion/logo
+description, explicit view labels, format/layout instructions, "no invented details" lock.
+Stage 2 prompt references the sheet as `@sheet` or `@image1`/`@image2` and never re-describes
+the product — only motion, camera, and environment.
+
+**Key discipline:** The character-sheet stage is worth over-investing in; every downstream
+shot inherits its accuracy or its errors.
+
+---
+
+### 4. Storyboard Compression (Panel Grid → Single Prompt)
+
+**What it is:** Plan the commercial as a written storyboard (e.g. 9 panels in a 3x3 grid,
+each with its own framing/action/lighting), then compress that storyboard into one dense,
+continuous generation prompt with implied timing per beat.
+
+**Best for:** FMCG/CPG products (food, drink, supplements) needing a full "morning routine" or
+"before/during/after" arc within a short clip.
+
+**Structure:** Write the full panel-by-panel storyboard first (title each panel, describe
+composition/lighting/action), establish a consistent color palette and "motion arc" line
+across all panels, then convert to a flowing prompt that references each beat's timing
+(e.g. "0-1s...", "1-2s...").
+
+**Key discipline:** Keep one consistent color palette and mood word set named explicitly in
+every panel description, or the compressed prompt drifts stylistically between beats.
+
+---
+
+### 5. Problem → Solution → Reveal (Functional Demo)
+
+**What it is:** A narrative demo: visible problem (stain, mess, friction) → product acts on
+it → clean/resolved result → product hero shot.
+
+**Best for:** Cleaning products, functional/utility products, anything selling efficacy over
+aesthetics.
+
+**Structure (30s version):** 0-6s friction/problem, 6-20s product in action, 20-26s payoff,
+26-30s packshot. Shorter versions compress proportionally but keep all four beats.
+
+**Key discipline:** The transformation must be *physical and literal* — show the mechanism
+(water breaking apart dirt, detergent particles catching light) not just a magic disappearance.
+Explicitly forbid unrelated ingredients/objects appearing (a strict negative-constraint list
+matters more here than in most other modes, since demo scenes tend to accumulate clutter).
+
+---
+
+### 6. Overhead Flat-Lay Macro
+
+**What it is:** 90-degree top-down shot, product nested into a themed bed of organic/thematic
+objects (fruit, ingredients, fabric, petals) with studio macro lighting. Written more like a
+still-photography brief than a cinematography one.
+
+**Best for:** Beauty, skincare, food/beverage — anything where an aesthetic, editorial,
+Pinterest/Instagram-native single-frame or slow-pan look fits better than active camera work.
+
+**Structure:** Usually near-static — a slow pan or micro-dolly rather than complex camera
+movement. Specify still-photography parameters explicitly: lens (e.g. 85mm macro), shutter
+speed, ISO, aperture, resolution, aspect ratio — this register benefits from photographic
+precision language more than cinematic verbs.
+
+**Key discipline:** Name the surrounding objects specifically and thematically tied to the
+product's flavor/scent/ingredient story, not generic "flowers and leaves."
+
+---
+
+### 7. Source-Material Transformation
+
+**What it is:** An existing piece of content — a menu, poster, package, page — physically
+transforms/emerges into 3D, with the source material staying intact and legible underneath or
+around the transformation.
+
+**Best for:** Restaurants (menu → dish), any business with existing print/graphic assets they
+want brought to life rather than replaced.
+
+**Structure:** Establish the full source material first, then each element (dish, product,
+etc.) emerges from its exact position on the source, tied to a camera move traveling across
+the source material.
+
+**Key discipline:** Only transform elements clearly identifiable in the source — never invent
+items not present. Give each transformed element behavior appropriate to what it actually is
+(steam only on hot items, never on cold; condensation only on chilled items; no exaggerated
+magical effects — the transformation should read as physical and elegant, not cartoonish).
+
+---
+
+### 8. Multi-Shot VFX Formula (Macro → Reveal → Impact → Orbit → Slow-Mo → Hero)
+
+**What it is:** A reusable six-beat rhythm retargeted per product: macro detail → product
+reveal → dynamic VFX impact (water/ice/chocolate/milk/coffee — matched to the product) →
+camera orbit → slow-motion → final hero frame.
+
+**Best for:** Beverages, snacks, any packaged product with an evocative surrounding
+substance (a drink's condensation and ice, a chocolate spread's flowing ganache, a cereal's
+milk splash).
+
+**Structure (6-8s):** 0-1s macro detail, 1-2s product reveal (fast pull-back), 2-4s VFX
+impact (the substance explodes/sweeps around the product), 4-5.5s camera orbit with
+parallax, 5.5-7s extreme slow-motion on the VFX peak, 7-8s hero finish with a light sweep
+across the logo.
+
+**Key discipline:** Match the VFX substance to the actual product category (water/ice for a
+cold beverage, chocolate/hazelnuts for a spread, milk/cookies for cereal) — never generic
+"sparkles" or unrelated particles. The product stays rigid and centered throughout; only the
+substance, camera, and light move.
+
+---
+
+### 9. Model + Product Pairing (Editorial)
+
+**What it is:** A generated human model wears/uses/interacts with the product in an
+editorial, fashion-commercial register — slow wrist/hand reveals, intense or serene gaze,
+tailored camera language.
+
+**Best for:** Watches, jewelry, fragrance, fashion accessories — luxury goods that benefit
+from human context and scale.
+
+**Structure:** Typically needs two reference sheets (product + model/character turnaround),
+generated separately, then combined in the video-generation stage. Use a slow, deliberate
+pace — cinematic stillness reads as luxury more than fast cuts do.
+
+**Key discipline:** Keep the model's expression/wardrobe consistent across the whole piece by
+locking it in the reference sheet, same as the product. The product should get at least one
+true macro hero moment independent of the model (not always in-hand).
+
+---
+
+### 10. Gimmick / Franchise Device
+
+**What it is:** A memorable non-product mechanic (a visual gag, superhero-style effect, or
+other signature device) that wraps around any product and can be reused across a whole
+product line by only swapping the product description.
+
+**Best for:** Playful/youth-oriented brands, building a recognizable recurring social series.
+
+**Structure:** Keep the mechanic, backdrop, and "performer" element fixed and identical every
+time; only the product being acted upon changes. Write the prompt so the swappable part is
+clearly isolated (a single sentence describing the product) from the fixed mechanic.
+
+**Key discipline:** Keep any text/branding on the product short and high-contrast — anything
+long or low-contrast is the first thing to blur or drift during a fast mechanic.
+
+---
+
+### 11. Illustration / Style Transfer
+
+**What it is:** Turning a real product photo into a stylized illustration treatment
+(papercut, claymation, anime, watercolor, etc.) rather than photoreal cinematography.
+
+**Best for:** Children's brands, storybook/craft aesthetics, seasonal or campaign-specific
+stylization.
+
+**Structure:** Usually a single still image, not a video. Describe the target medium's
+physical characteristics precisely (paper layer depth and cut edges for papercut; brush
+texture and pigment pooling for watercolor) rather than just naming the style.
+
+---
+
+### 12. UGC-Style Creator Video
+
+**What it is:** A generated "creator" holds/shows the product on camera in an authentic,
+handheld-but-smooth, casual register — mimicking organic social content rather than a polished
+commercial.
+
+**Best for:** Beauty, skincare, consumer apps, anything performing well as native social
+content (TikTok, Reels).
+
+**Structure:** Single creator, single product, single setting, single simple gesture (lift,
+turn toward camera, one natural expression). Natural daylight, handheld-but-stable camera.
+
+**Key discipline:** No fake/implied claims, no readable fake label or nutrition text, no
+distorted hands — hands and faces are the highest-risk element in this mode. Keep the spoken
+hook (if any) short and natural, not scripted-sounding.
+
+---
+
+### 13. Spec Ad (Full Campaign Concept)
+
+**What it is:** A complete, portfolio-grade concept commercial (typically up to 30 seconds)
+built from a proper creative brief, not just a prompt — used to pitch an idea or demonstrate
+directorial judgment rather than to promote a specific real launch.
+
+**When to use:** The user wants a full campaign piece, a portfolio/pitch piece, or explicitly
+asks for something longer/more complete than a single reveal clip.
+
+**See `spec-ad-workflow.md` for the full process** — brief template, reference planning,
+30-second structures, and labeling/ethics requirements specific to spec work.
+
+---
+
+## Spec Ad / Full Campaign Workflow
+
+Use this when the user wants a complete concept commercial (typically up to ~30 seconds)
+rather than a single reveal clip — a portfolio piece, a campaign pitch, or anything with a
+real narrative arc across multiple beats.
+
+### Step 1: Creative brief (before writing any prompt)
+
+Fill this out first — every line should visibly affect what ends up on screen. A vague tone
+word like "quiet confidence" needs to be translated into concrete camera/performance/sound
+choices, not left as an adjective.
+
+```
+Brand: [name + category]
+Product: [specific product or feature]
+Target audience: [one-sentence description]
+Tone: [cinematic / punchy / emotional / playful / clinical / luxury / etc.]
+Campaign hook: [single message the viewer should remember]
+CTA: [what the viewer should do next]
+Deliverable: [duration]-second [aspect ratio] concept [with/without audio]
+```
+
+Show the campaign hook through action in the visuals — don't rely on unsupported on-screen
+text claims to carry it.
+
+### Step 2: Plan reference assets
+
+Give every reference one named job (see the reference-role system in
+`prompt-formulas.md`):
+
+- **Product reference** — protects shape, material, label placement, color
+- **Style reference** — defines lighting, palette, set design, or lens character
+- **Motion reference** — demonstrates a camera route, gesture, reveal, or transition
+
+Contradictory references (e.g. two style images pulling in different lighting directions)
+create conflicts the model can't resolve — pick one per role.
+
+**Keep the reference set small.** Even if a platform allows many references, treat that as a
+ceiling, not a target. A few purposeful assets (a couple of product angles, one lighting
+reference, one motion reference) beat a crowded, redundant board. Drop any asset whose role
+can't be named in one phrase.
+
+**When to add a "white-model"/blocking reference:** for scenes with several people, a precise
+camera orbit, foreground crossings, or an exact final composition — use a simple spatial
+blocking diagram (subject positions, depth layers, eyelines, camera path) so the generation
+model has unambiguous staging to follow, separate from the product/style references that
+control appearance.
+
+### Step 3: Write the timed prompt
+
+Structure: **subject + scene + camera movement + style/tone + audio direction + output
+intent**, then layer in explicit timing and preservation rules. Break anything over ~10
+seconds into timestamped beats — never leave timing implicit in a multi-beat piece.
+
+**Example shape (adapt duration/beats to the brief):**
+```
+[Unofficial spec concept / campaign concept] for [the product, referencing the uploaded
+image]. [One-line scene setup].
+0-[X]s: [beat 1 — hook/detail], [audio cue].
+[X]-[Y]s: [beat 2 — main action/product in use], [audio cue].
+[Y]-[Z]s: [beat 3 — payoff/reveal], [audio cue].
+[Z]-[end]s: [closing beat — packshot/hero hold], [final audio note]; hold [X]s.
+[Tone/production register]; [restrictions — no invented logo changes, no text, etc.]
+```
+
+Common errors to avoid: leaving tone as an abstract word without naming the shot/speed/
+lighting/sound that expresses it; omitting time ranges (this hides what actually matters
+most in the beat); trying to change the product, actor, environment, camera, and style all
+within a single beat — assign one visible job to each beat instead.
+
+### Step 4: Generate, review, iterate
+
+**First-pass review — check for:**
+- Does the idea/hook land in the opening?
+- Does each beat visibly serve the brief?
+- Does the product stay recognizable throughout?
+- Do audio accents match visible action (if audio is used)?
+- Can the final frame hold a CTA?
+
+When something's wrong, identify the *first* failed beat specifically — don't just note "make
+it better." Trace the failure to the reference or prompt segment responsible (product image
+for geometry drift, motion reference for a weak camera path, timing for a rushed close) and
+revise only that one variable before regenerating.
+
+**Cost/iteration discipline:** prove the hook at the lowest practical duration/resolution
+first, then expand the approved structure to full length/quality. Don't run full-length,
+full-resolution generations while still testing the core idea.
+
+### 30-second ad structures
+
+For the method and length use `production-methods.md`. For joining short clips, with credits, use `long-films.md`.
+
+Pick one narrative arc and map it onto the timed-beat prompt above:
+
+**Problem → Solution → Product Reveal**
+`0-6s` visible friction/problem → `6-20s` product in action → `20-26s` payoff →
+`26-30s` packshot. Best for DTC/functional products — demonstrate value before the closing
+claim.
+
+**Cinematic Open → Brand Moment → Emotional Close**
+Atmospheric opening → product/service revealed by ~8s → one memorable movement developed
+through ~24s → resolves on an emotional final image. Best for automotive, travel, fashion,
+lifestyle.
+
+**Hook Statement → Proof → CTA**
+Open with one audience problem/hook → show 2-3 concrete outcomes/proof points → finish with a
+direct call to action. Best for SaaS, apps, service products.
+
+### Spec-ad ethics & labeling
+
+Spec work (a self-initiated concept for a brand that hasn't commissioned it) is common in
+portfolios but must not imply endorsement or official status:
+
+- Label it clearly: "Unofficial spec concept" or "Concept — not an official ad."
+- Never present it as commissioned or distribute it as if it were an official brand asset.
+- Don't copy protected campaign copy or exact existing ad creative.
+- Respect trademarks and the rights of any source assets used.
+- When sharing/publishing, briefly explain the brief, the creator's role, and that AI
+  supported production — this reads as demonstrating judgment, not just generation access.
+
+---
+
 ## Senior direction: what an experienced eye decides before the prompt
 
 Read this when choosing camera, lens, light, colour, rhythm or sound, when judging a draft, or when
@@ -956,6 +1524,8 @@ many panels with no hero, recipes where the brand appears only at the end.
 | Third written study: 278 portfolio references, supplied by the user | 278 read, 0 viewed | Text only. Its author saw a still or part of a clip for 67 and only a title for 143 |
 | Fourth written study: 103 product films and references, supplied by the user | 103 read, 0 viewed | Text only. Its author sampled 2 in playback, had a maker's description for most, and marked 18 as weak leads. No sound heard |
 | Fifth written study: 150 product films and references, supplied by the user | 150 read, 0 viewed | Text only. Its author sampled 4 in a player and had written descriptions for most. 24 are AI or part AI; most of the rest are 3D work. No sound heard |
+| Sixth written study: building films from short clips, supplied by the user | 0 new, 0 viewed | Text only. 12 production cases, several from the earlier studies. No Flow test |
+| Production methods | About 40 sources read | Google's pages, makers' accounts and two research papers. No method was tested by us |
 | TikTok and Instagram posts viewed | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
 
 **How far to trust it**
@@ -963,178 +1533,6 @@ many panels with no hero, recipes where the brand appears only at the end.
 - Brand films lean to large companies and holiday campaigns. The numbers show common choices, not sales results.
 - Grades are one reviewer's judgement. Groups under about 20 clips are hints.
 - Nothing here has been test-run in Google Flow yet. When a Flow result disagrees with this file, believe the Flow result and note it.
-
----
-
-## Concept and continuity: choosing the idea, then holding it together
-
-Read this to choose between ideas, to plan how one shot hands over to the next, to plan several lengths at once, or for strategies 241 to 254.
-
-Built from a written study of 278 portfolio references, supplied by the user. We read it; we did not watch the films. Its author saw a still
-or part of a clip for 67, read the maker's own description for 77 (9 had both), and had only a title for 143. Nothing here has been test-run in
-Google Flow. Where it disagreed with our own viewed evidence, ours was kept.
-
-### Contents
-
-1. Say the idea in one sentence
-2. Four tests that kill weak ideas
-3. Score three ideas
-4. Pick one world, add at most one more
-5. The handover sheet: how shots connect
-6. Which join to use
-7. Plan all the lengths together
-8. Sound that matches the distance
-9. Strategies 241 to 254
-10. Ready example: strategy 250, fruit drink
-
-### 1. Say the idea in one sentence
-
-"[Buyer] wants [feeling or result]. [One true thing about the product] gives it. We show this by [one physical event], and end on [the pack or proof]."
-
-Example: "Someone tired wants a calm evening. The oil is slow and thick. We show it by one drop that takes the whole film to land, and end on the bottle in still water."
-
-If the sentence needs "cinematic", "luxury" or "particles" to sound good, there is no idea yet.
-
-### 2. Four tests that kill weak ideas
-
-1. **Rival test.** Put a competitor's pack in the film. If it still works, the idea is not about this product.
-2. **Tool test.** Would it still be a good idea drawn in pencil? If not, it is only an effect.
-3. **After the bang.** What does the viewer understand after the splash or explosion? If nothing, use a smaller, exact action.
-4. **Promise test.** The opening asks a question. Does the last picture answer it?
-
-### 3. Score three ideas
-
-Offer three ideas that differ in the product truth they use, not only in colour. Score each line 0 to 5, multiply by the weight, divide the total by 5.
-
-| Question | Weight |
-|---|---|
-| Is the product exact and easy to recognise? | 20 |
-| Is there one clear benefit? | 15 |
-| Could only this product use the idea? | 15 |
-| Does something carry the eye from shot to shot? | 10 |
-| Are light, colour and material under control? | 10 |
-| Does it open, prove and pay off? | 10 |
-| Can the movement be made believably in short AI clips? | 10 |
-| Does it work muted, with one clear hero sound? | 5 |
-| Does it end on a still, readable product in the right frame shape? | 5 |
-
-Say one line of evidence for each score. The weights are a working guide, not measured facts.
-**Drop it at any score** if the product is wrong, a claim is untrue, the label cannot be read, or the inside of the product would have to be invented.
-
-### 4. Pick one world, add at most one more
-
-| World | Picture | Movement | Hero sound | Goes wrong when |
-|---|---|---|---|---|
-| **Quiet luxury** | Few things, dark space, controlled reflections | Slow push, long hold | One close touch | Nothing happens |
-| **Clean precision** | Centred, pale, even light | One part moves on one line | Exact click | Cold, or sounds like a medical claim |
-| **Energy** | Low angle, diagonal, rough ground | Wait, burst, contact, settle | Footfall, air | Product becomes a blur |
-| **Appetite and touch** | Macro, side light, true texture | Slow liquid, one break | Crack, pour, fizz | Every liquid moves like water |
-| **Built and technical** | Edge light, layers, one axis | Parts align and stop | Soft lock | Invented inner parts |
-| **One odd thing** | Ordinary place, one impossible change | Cause, surprise, calm | Real street or room | Two impossible things at once |
-| **Craft** | Warm side light, worn tools | Hands, process, finished piece | Real tool | Fake factory story |
-| **Daily ritual** | Real window light, real surfaces | One habit, start to finish | Room and cup | Too polished to believe |
-
-Mixing three or more is the usual reason a film looks expensive but says nothing. A planned clash of two can be strong: smooth earbuds on wet moss, or one red point in a black room.
-**Let the look come from the product.** A writing tablet can have paper grain. A soft shoe can look like warm film. Do not add grain only as a filter.
-
-### 5. The handover sheet: how shots connect
-
-For films with three or more shots, fill this in before writing prompts. It takes a minute and prevents most jumps.
-
-| Shot | Eye lands at | Stays the same | Changes | Feeling |
-|---|---|---|---|---|
-| 1 | left third, glint on cap edge | blue glass, light from left | dark to first light | what is it? |
-| 2 | left third, shoulder curve | same curve and light | edge becomes glass | touch |
-| 3 | centre, drop falling | blue, light from left | still to moving | calm grows |
-| 4 | centre, full bottle | all of it | movement stops | rest |
-
-- **Always keep at least two of these across a cut:** place in frame, colour, shape, light side, direction of movement.
-- **Never change direction, brightness and size in the same cut** unless the shock is the idea.
-- If a glint leaves on the right, start the next shot with the eye on the right.
-- The background must not be larger, brighter and faster than the product at the same moment.
-- To keep the product and set themselves the same, fill in the lock sheet in `material-events.md`, section 2.
-- Write each prompt's first and last picture from this sheet. The last picture of one clip should agree with the first of the next.
-
-### 6. Which join to use
-
-| Situation | Use | Fails when |
-|---|---|---|
-| Same place, same action | Cut in the middle of the action | Hand or direction flips |
-| Different size, similar shape | Shape match in the same spot | The two shapes have no link in the story |
-| Time passes | Plain cut, or a slow dissolve in a calm film | A half-seen double label |
-| New mood in a luxury film | A highlight passes, then the new light | It looks like a laser |
-| Moving past something | A post, door edge or hand fills the frame | The next colour does not fit |
-| Quiet film, new place | Let the next sound start 0.3 to 0.5 s before the picture | The sound has no source |
-| The final pack | No effect. Stop and hold | Text and glints keep bouncing |
-
-A join that bends the label has failed, however good it looks. Add sound that leads or trails a cut in the editor, not in the prompt.
-
-### 7. Plan all the lengths together
-
-Decide the 6, 10, 15 and 30 s versions while planning, not by trimming at the end. Each needs its own opening, proof and still ending.
-
-- **6 s:** clue, one action, pack. The pack holds 2 s or more. Omni can make it in one clip; with Veo 3.1 Lite, choose 6 s.
-- **10 to 15 s:** add one proof. Use the shot budget in `SKILL.md`, which comes from ads we measured.
-- **30 s:** add a second proof and a change of place or light. See `long-films.md`.
-- **Several features?** Make one tiny film for each, with the same camera side, light and ending, instead of one crowded film.
-- **Range of colours or flavours?** Make one exact master, then change one thing.
-- **Tall and wide:** compose each one. Do not crop a wide film into a tall one.
-
-### 8. Sound that matches the distance
-
-- Macro picture: close, dry, detailed sound. Wide picture: softer, with the room around it.
-- Match the size. A small cap gets a small click, not a boom.
-- Thick liquid is low, soft and slow. Thin liquid is bright and quick.
-- Let silence come just before the one action that matters.
-- The product's own sounds can become the rhythm. See 245.
-- Flow makes sound with the picture, so keep sound lines in the prompt. For joined films ask for effects and room tone only, then add music once.
-
-### 9. Strategies 241 to 254
-
-Same format as the other lists. `1` = works as one shot, `+` = needs cuts. The last mark says what the study's author had: `s` a still or part of a clip, `t` only the maker's own description.
-Learn the idea, never copy the film.
-
-241. **On the test rig** `+` The product sits in a dark machine that presses, bends or shakes it once, then stands on the real ground it was made for. *Shoes, tools, luggage.* `s` S: clamp, one press, silence, footstep. Suggest care, not a test result.
-242. **The product draws the cut** `+` The line it makes becomes the next picture: a pen stroke becomes a road, a stitch becomes a seam, icing becomes a hill. *Pens, sewing, icing, printers.* `t` S: the real stroke runs over the cut.
-243. **One cloth, many moods** `1` Fabric falls over the product, wraps it tight, then slides off. Repeat the same move with a new cloth for each version. *Gifts, luggage, perfume, festival ranges.* `t` S: heavy cloth, pull, soft fall.
-244. **Nature already does it** `+` A living thing shows the quality first: a stem bends and returns, a leaf sheds water. Cut to the product doing the same in the same frame. *Flexible shoes, raincoats, soft fabric.* `t` S: leaf, then cloth, same rhythm. Only if the product truly does it.
-245. **Its own sounds make the song** `+` Cap, step, pour and click repeat until they are the beat. Pictures cut only on those sounds. *Shoes, drinks, keyboards, cosmetics.* `t` S: nothing but the product. Build the rhythm in an editor.
-246. **One feature, one tiny film** `+` Three or four films of 6 s with the same light, angle and ending. Each shows one feature by one action. *Speakers, shoes, bottles, bags.* `t` S: a new action sound, the same last note.
-247. **Edge over the wave** `1` A thin product seen exactly side-on, held level above slow dark ripples that echo its line. One highlight runs along the edge. *Phones, knives, bars of chocolate, slim packs.* `s` S: low water, one long clean tone.
-248. **The ball finds its way** `1` A ball rolls along a clean wooden track, one simple turn, and stops against the product or drops into its place. *Services, apps, toys, easy-to-use goods.* `s` S: wood roll, small knock, stop.
-249. **The mechanism shows the colour** `1` Everything is black. A switch slides or a lid turns and the one bright colour appears underneath. *Devices, lipstick, tools, lids.* `s` S: slide, one firm click.
-250. **Harvest line** `+` Oversized fruit rolls on a clean steel belt through a glasshouse, wet and glowing. The pack comes along the same belt in the same place. *Juice, scent, shampoo, jam.* `s` S: rollers, drops, soft stop. Show only true ingredients.
-251. **Colour lives in the thickness** `1` Light passes slowly through a coloured, see-through part, so the deep edge is richer than the thin middle. Whole product after. *Soap, glass, resin, jelly, sunglasses.* `t` S: near silence, one glass tone.
-252. **Two textures meet** `+` Oil and cream, or crisp and soft, move from opposite sides with the same light, touch once, then the pack stands between them. *Two-step skincare, filled sweets.* `t` S: one thick, one thin, a small meeting sound.
-253. **What it was, what it is** `+` The true source material, the true process, the finished thing in the same place and size. *Reused glass, handmade paper, leather offcuts.* `t` S: rough, working, smooth. Only with facts from the maker.
-254. **Rings from the part** `1` Dial, speaker or button stays centred and soft rings spread from it, colouring the set in the product's own colour. *Speakers, watches, game pads, lids.* `s` S: one low pulse for each ring, then still.
-
-| Need | Try |
-|---|---|
-| Safest with one front photo | 251, 254; 247 needs a side photo |
-| A set of posts from one idea | 243, 246, 249 |
-| Food and drinks | 242, 250, 252 |
-| A service or app | 246, 248 |
-| First and last frame needed | 243, 248, 249 |
-
-### 10. Ready example: strategy 250, fruit drink (Omni, 10 s, 9:16)
-
-Not test-run yet. Change the fruit to the one that is really in the product.
-
-```
-10-second fresh drink film, 9:16, 5 shots with clean cuts.
-@Bottle is the exact product: same shape, cap, colour and label whenever it appears, label upright and sharp. Use @Bottle only as reference; never show the reference photo itself.
-Look: a clean steel roller belt inside a bright glasshouse, soft morning light from the left, pale green leaves far behind in soft focus. Palette: mango yellow, silver, soft green. Real fruit skin with small marks and water drops.
-[0-1.5s] Low at belt height: one huge ripe mango rolls slowly towards the lens and stops, wet and glowing. The yellow bottle cap is visible, soft, further back on the belt. Locked camera.
-[1.5-3.5s] Macro: one drop of water runs down the mango skin in the centre of the frame. Locked camera.
-[3.5-5.5s] Top view: a clean half mango rests on the steel, thick golden juice spreads slowly beside it. Locked camera.
-[5.5-7.5s] Same belt, same low angle as the first shot: @Bottle glides in upright from behind and stops where the mango stood. Locked camera.
-[7.5-10s] Front view: @Bottle centred, one mango soft behind it, small drops on the glass away from the label, very slow push-in, almost still to the last frame.
-Music: 80 BPM, light plucked bass and soft wood percussion, stops at 7 seconds, one warm note on the final shot.
-Sound effects: slow metal rollers from 0s, one round drop at 2.5s, thick juice at 4s, a soft solid stop at 7s. Close and natural.
-Ending: the last note fades into quiet glasshouse air.
-No dialogue, no on-screen text, no people, no extra bottles, no other logos, nothing crosses the label, highlights never clip.
-```
 
 ---
 
@@ -1494,6 +1892,240 @@ No music. Sound effects: one soft low water shake at 1s, tiny round drops until 
 Ending: quiet air holds to the last frame.
 No dialogue, no on-screen text, no people, no hands, no extra bottles, no other logos, nothing crosses the label.
 ```
+
+---
+
+## Camera & Motion Library
+
+General rule: **one primary camera move per short beat.** Stacking orbit + zoom + shake in a
+single 2-3 second segment is the most common cause of a chaotic, unconvincing generation.
+Save multiple distinct moves for separate hard-cut beats.
+
+### Camera movement library
+
+| Move | Phrasing | Best for |
+|---|---|---|
+| Locked-off | "Camera: locked-off tripod shot. The camera remains still while the subject moves." | Product stability tests, food, UGC hooks, simple validation |
+| Slow push-in | "Camera: slow push-in from a medium shot to a close-up." | Product reveals, emotional beats, cinematic detail |
+| Dolly left/right | "Camera: slow left-to-right dolly with subtle background parallax." | Product ads, interiors, fashion, real estate, travel |
+| Orbit | "Camera: smooth [X]-degree orbit around the subject, ending in a hero angle." | Only with side and back photos or a fixed last frame. AI clips often turn too far and lose the label |
+| Handheld-but-smooth | "Camera: handheld but smooth, natural creator-style movement." | UGC ads, TikTok/Reels, direct-to-camera |
+| Crane upward | "Camera: slow crane upward, revealing the larger environment." | Cinematic scenes, travel, real estate, music video |
+| Macro close-up | "Camera: macro close-up with shallow depth of field, focused on [specific texture/detail]." | Beauty, food, luxury product detail |
+| Combined orbit+push | "Camera orbits [X]° around the subject from [angle A] toward [angle B] while pushing in from [distance] to [distance], both moves completing together at [timestamp]." | Studio reveal openers needing a single, precise, describable compound move |
+
+**Label-safe order of choice:** slow push-in, small slide, or a locked camera with moving light. State where the move
+stops. Evidence by move is in `senior-direction.md`, section 13.
+
+### Motion library (phrase the *rule*, not just the effect)
+
+**Product motion (default):**
+"The product remains rigid and physically accurate. Only the camera, highlight reflections,
+and background parallax move."
+
+**Steam/atmosphere:**
+"Soft steam rises slowly. Dust or mist particles drift through the light. Background stays
+stable."
+
+**Fabric:**
+"Fabric moves gently in the wind/motion while the body, face, and outfit details stay
+stable."
+
+**Character/model:**
+"The subject turns slowly toward the camera and gives one natural expression change — no
+more than one distinct gesture per beat."
+
+**Environmental:**
+"Leaves/light rays/fog shift gently. Camera glides smoothly. No chaotic environmental
+motion."
+
+**UI (app/tech products):**
+"Abstract UI elements slide smoothly into place without readable text. The device itself
+remains stable and realistic."
+
+**Food:**
+"Steam rises naturally, sauce/glaze glistens subtly, the food's structure remains realistic
+and stable — no unnatural melting or morphing."
+
+**Liquid/VFX impact (beverage, FMCG):**
+"[Substance] sweeps/erupts around the product with realistic viscosity and inertia — curls
+around the product without ever covering the logo — then settles naturally with physically
+accurate droplets and reflections."
+
+**Audio-driven:**
+"Visual motion follows the rhythm of the audio reference. Camera movement stays smooth and
+does not pulse aggressively on every beat."
+
+### Lighting & physics vocabulary
+
+Specific, technical lighting language reads as more "directed" and produces more controlled
+results than adjectives like "beautiful" or "amazing." Useful building blocks:
+
+- **Specular behavior:** "a hard cool-white specular line travels along [edge], the [object]'s
+  only bright element, spilling faint warm bounce onto [surface]"
+- **Rim/backlight:** "soft rim light separating the [subject] silhouette from the backdrop"
+- **Key ramp:** "a large diffused key ramps from 0% to 100% over [X]s; the backdrop lifts from
+  black through mid-grey to a lit gradient"
+- **Color temperature:** state it in Kelvin when precision matters (e.g. "6500K cool blue-white"
+  vs. "3200K warm tungsten")
+- **Raking light (macro/texture):** "soft raking key from camera-left across the macro
+  surface, bringing [material] up as visible texture, with gentle fill holding shadow detail"
+- **Contact shadow / weight:** "the [object] holds real mass: the contact shadow stays tight
+  and directly underneath; [material] flexes naturally at points of contact/pressure"
+- **Reflection control:** "clean specular behavior: a tight bright line along [edge], broad
+  soft sheen across [surface], no glare on [element that must stay legible, e.g. a label]"
+
+### Prompt length guidance
+
+**Short prompts work best when:** a strong source image already exists, the task is simple,
+motion is the main instruction, testing at low cost.
+
+**Longer, fully-specified prompts work best when:** generating from text only (no source
+image), style/setting matter a lot, multiple beats or hard cuts are involved, audio is part
+of the output, mood/pacing need precise control.
+
+---
+
+## Prompt Formulas & Structure
+
+### Motion-first principle (read this first)
+
+For **text-to-video** (no source image), describe the full scene — subject, action,
+environment, style.
+
+For **image-to-video** (a source image/reference exists), describe *motion only*. The image
+already carries composition, color, subject, and style. Re-describing the whole image wastes
+prompt space and can conflict with what's actually in the reference.
+
+Bad (image-to-video): *"A beautiful product on a table, cinematic, high quality, realistic,
+premium, amazing."*
+
+Better (image-to-video): *"Using the uploaded product image as the exact visual anchor,
+create a 7-second vertical video. Preserve the product shape, color, label placement and
+camera angle. Camera: slow dolly left with a gentle push-in at the end. Motion: soft
+highlight sweep across the product, subtle background parallax, no product deformation.
+Lighting remains consistent with the source image."*
+
+---
+
+### Universal quick formula (text-to-video)
+
+Use this as a baseline for any single-clip prompt, then layer in mode-specific detail from
+`modes.md` and camera/motion language from `camera-and-motion.md`:
+
+```
+Create a [duration]-second [aspect ratio] video of [subject] doing [specific action] in
+[environment].
+Camera: [shot type, movement, framing].
+Lighting: [direction and mood].
+Style: [visual style / production register].
+Motion: [what moves, what stays stable, speed].
+Audio: [ambient sound / foley / music mood — or "silent"].
+Final beat: [the exact closing frame/hold].
+Restrictions: [see negative-prompts-and-qa.md].
+```
+
+### Image-to-video formula
+
+```
+Using the uploaded [product/character/artwork] image as the exact visual reference, create a
+[duration]-second [aspect ratio] video.
+Preserve [shape, color, label placement, proportions, logo, composition — be specific].
+Camera: [one primary movement].
+Motion: [subject motion / scene motion / background motion — camera and light move, product
+stays rigid unless motion is the explicit point].
+Lighting: [preserve source lighting, or state the change].
+Audio: [sound direction, or "silent"].
+Final beat: [exact closing frame].
+Restrictions: [see negative-prompts-and-qa.md].
+```
+
+### Multi-shot / timed-beat formula
+
+For anything with hard cuts or multiple distinct phases, make timing explicit rather than
+implied. Never leave cut points ambiguous:
+
+```
+Total length [X] seconds. HARD CUT at [t1], [t2], [t3]... FOV/optics set per segment with no
+drift mid-segment.
+
+[t0]-[t1] — [beat name]: [camera move]. [lighting]. [action]. [what's in frame].
+[t1] HARD CUT
+[t1]-[t2] — [beat name]: ...
+...
+Final beat ([last segment]): [exact closing composition/hold].
+
+Physics: [contact shadows, weight, material behavior — state explicitly for anything with
+mass or liquid].
+Style: [production register].
+Restrictions: [see negative-prompts-and-qa.md].
+```
+
+---
+
+### Reference-role system
+
+When more than one reference asset (image, video, or audio) is involved, label each one's
+job explicitly. Unlabeled references get remixed unpredictably by the model — this is one of
+the most common causes of a generation going wrong when multiple inputs are used.
+
+```
+@image1 = product identity reference. Preserve exact shape, color, label placement, logo.
+@image2 = style/lighting reference. Use only its color grade and lighting mood, not its
+composition or subject.
+@image3 = character/model reference. Preserve face, hairstyle, outfit.
+@video1 = camera movement reference. Use only its pacing and camera path, not its subject.
+@audio1 = pacing/mood reference. Sync visual motion to its rhythm if audio sync is supported.
+```
+
+State roles even when there's only one reference, if the product image is the anchor:
+*"Use the uploaded image as the exact product reference and opening frame."*
+
+### The "final beat" rule
+
+Every prompt — single-shot or multi-beat — needs an explicit final beat: what the very last
+held frame looks like. Prompts that end on an implied or vague action tend to drift or lose
+composure in the last moment. State it as its own line, e.g.:
+
+*"Final beat: product centered in a clean hero frame, light sweep settles, backdrop holds
+steady."*
+
+---
+
+### Parameter checklist (use to self-check completeness)
+
+Before finalizing any prompt, confirm it specifies:
+
+- [ ] **Subject** — exact product/character, tied to a reference if one exists
+- [ ] **Action** — one clear action per beat
+- [ ] **Environment** — where, with a few concrete visual anchors (not just "studio")
+- [ ] **Camera** — shot type + one primary movement per beat
+- [ ] **Lighting** — direction, color temperature or mood, key/rim/fill as relevant
+- [ ] **Style** — production register (e.g. "luxury cinematic," "FMCG commercial," "UGC
+      creator-style," "premium food photography") — avoid vague words like "amazing" alone
+- [ ] **Motion rules** — what moves vs. what stays rigid
+- [ ] **Audio** — ambient/foley/music direction, or explicitly "silent"
+- [ ] **Duration** — in seconds
+- [ ] **Aspect ratio / resolution** — matched to the platform (9:16 vertical social, 16:9
+      landscape/TV, 4:5 for feed posts)
+- [ ] **Final beat** — explicit closing hold
+- [ ] **Restrictions** — negative-constraint block
+
+#### Style presets (useful vocabulary for the "style" line)
+Cinematic Realism · Documentary · Commercial · Social Media · Product Demo · Brand Story ·
+Educational · Artistic · Music Video
+
+#### Production levels (useful for calibrating polish)
+Amateur (natural imperfections) → Professional (polished) → Cinematic (high-end) →
+Broadcast (broadcast-ready) → Master (flawless/award-level)
+
+#### Audio types (when the platform supports native audio)
+- **Dialogue** — conversation, narration, spoken hooks
+- **SFX** — product interaction sounds, foley, environmental effects
+- **Ambient** — background atmosphere, room tone, music mood
+
+Only include audio direction if the target platform/model supports audio generation —
+otherwise mark the piece silent rather than describing sound that won't render.
 
 ---
 
@@ -1885,328 +2517,141 @@ No music, no dialogue, no on-screen text, no people, no extra bottles, no label 
 
 ---
 
-## Strategy library (14 to 136)
+## Restrictions, Known Failure Modes & QA
 
-Modes 1 to 13 are in `modes.md`. Strategies 137 to 228 are in `strategies-137-on.md`.
+### Always include a restrictions block
 
-Drawn from what worked on screen in the study of 282 AI ads; the sound lines are directions based on sound-design research. Format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts. Combine at most one opening, one middle idea and one ending.
+Never finalize a prompt without a negative-constraint line matched to the product category.
+Pick from (and add to) the categories below.
 
-#### Openings: win the first second
-14. **Light wakes the product** `1` Black frame, one narrow light finds an edge, then the whole form. Locked or slow push. *Anything premium.* S: low swell, one soft tick as the form reads.
-15. **Glint in the dark** `+` A tiny spark on metal or glass, cut to macro. *Watches, jewellery, bottles.* S: fine glass ping, then near silence.
-16. **Macro first, name later** `+` Two or three unreadable close textures before the full product. *Bags, shoes, tech.* S: material sounds only, music enters at the reveal.
-17. **Eye opens** `+` Eye macro in a slit of sun opens, cut to product. *Beauty, eyewear.* S: held breath, soft air, first note on opening.
-18. **One drop starts it** `1` Drop falls, lands, everything grows from the ring. *Skincare, oil, honey, drinks.* S: round close drip, long tail.
-19. **The opening action** `+` Cap pops, lid lifts, zip runs, in extreme close-up. *Drinks, jars, boxes.* S: that action is the hero sound, no music for the first second.
-20. **One word on the food** `+` Sizzling macro with one word such as "Hungry?". *Restaurants.* S: loud sizzle, cut dead on the next shot.
-21. **Flash-forward** `+` Half a second of the climax, black, then start the story. *Action, launches.* S: hit, silence, quiet restart.
-22. **Break it free** `+` Hammer cracks a crystal or ice block and the product is inside. Slow motion on impact. *Lip tint, cold drinks.* S: dry crack, falling shards, low note.
-23. **Tear or peel** `+` Wrapper tears toward the lens and reveals the next scene. *Snacks, sweets.* S: foil crinkle and one clean rip.
-24. **Silhouette to detail** `1` Backlit outline first, front light rises slowly. *Desserts, perfume, cars.* S: rising pad, soft low hit at full light.
-25. **Empty set, product arrives** `1` Beautiful empty place for one beat, product lands or slides in with weight. *Furniture, shoes, packs.* S: room tone, then one solid contact sound.
-26. **Curtain parts** `1` Sheer fabric opens to product or person. *Skincare, fashion.* S: soft cloth, air, first chord.
-27. **Calm inside chaos** `+` Everything rushes or breaks in blur, product is perfectly still. *Tech, tea, wellness.* S: muffled city noise closing to quiet around the product.
+**General (include in almost every prompt):**
+```
+no text, no logos, no flicker, no extra objects, no warped geometry, no unstable camera,
+no chaotic motion, no broken reflections
+```
 
-#### Studio hero
-28. **Moving light, still product** `1` Camera and product locked, one highlight travels across. The safest label shot. *Any pack.* S: soft pass of air with the light, one held note.
-29. **Push-in plus one atmosphere** `1` Slow dolly in with only steam, mist or dust moving. The most reliable one-take. *Coffee, candles, food.* S: room tone and the steam or pour.
-30. **Black-set macro tour** `+` Same black studio, every angle, 6 to 12 quick details. *Phones, tools, watches.* S: dry click per detail on a 120 BPM grid.
-31. **One light, one colour** `+` Everything black except one gold or red light and matching particles. *Chips, chocolate, spirits.* S: low pulse and one close texture.
-32. **Guided inspection** `+` Three or four slow macros, one or two words each, then wide. *Handmade bags, embroidery.* S: solo string or plucked instrument, soft leather touches.
-33. **Cap-to-base tilt** `1` Slow tilt down a sculptural bottle, focus following. *Perfume, spirits.* S: single descending phrase.
-34. **Mirror plinth** `1` Dead-centre symmetry on black gloss, reflection complete. *Cans, cosmetics.* S: deep room tone, one low note.
-35. **Window-shadow morning** `1` Dappled leaf or window shadow drifts over cream linen or plaster. *Sneakers, lip tint, soap.* S: quiet morning air, soft piano, touch sounds.
-36. **Water light** `1` Moving water reflections on wall and product. *Spa, blue glass, serum.* S: gentle water, warm pad.
-37. **Low smoke noir** `+` Thin low fog, slivers of light, slow tilt. *Cologne, whisky.* S: low cello, distant air, no drums.
-38. **One-colour world** `+` Set, props and clothes share the product colour; product label is the only contrast. *Beauty, drinks.* S: one instrument family, one motif.
-39. **Colour-block snap** `+` Background colour hard-cuts with each quarter turn of pose. *Youth tech, sweets.* S: snap or click on each colour.
-40. **Same place, worlds change** `+` Product frozen in the same frame position while backgrounds hard-cut every half second. *Phones, bags, speakers.* S: each world gives a half-second of its own sound, then silence.
-41. **Ingredient orbit** `1` Product floats still, ingredients circle behind and in front, never across the label. *Juice, snacks, supplements.* S: soft swirl, light bells kept very low.
-42. **Burst from the pack** `1` Contents leap from behind or inside, slow, then settle. *Snacks, chocolate, cereal.* S: soft low thump, many small taps as they land.
-43. **Frozen splash** `1` Splash freezes, camera slides sideways, then time releases. *Drinks, perfume.* S: splash cuts to near silence during the freeze, returns on release.
-44. **Glass edge portrait** `1` Low tilt up along glass edges, god-ray behind. *Perfume, serum.* S: rubbed-glass tone, airy pad.
-45. **Range line-up** `+` Single hero, then the family slides in behind. *Collections, flavours.* S: one note per product building a chord.
-46. **Empty space** `1` Small product, huge quiet frame, almost no motion. *Luxury, confident brands.* S: room tone only, one sound at the end.
-47. **Crate or cube unfolds** `1` Box walls fall open, ceiling light rises. *Launches, shoes, gadgets.* S: weighted panel thuds, soft, evenly spaced.
+**Product (physical goods, packaging):**
+```
+no logo distortion, no fake label text, no changed packaging, no warped product shape,
+no extra products, no duplicate products, no broken reflections
+```
 
-#### Food and drink
-48. **The long pour** `1` Side-lit thick or clear pour, slow, one direction. *Chocolate, coffee, oil.* S: pour pitch rises as the vessel fills.
-49. **Enrobing** `+` Coating slides over the bar and closes, nuts land, set, crack. *Chocolate, ice cream.* S: silky flow, tiny taps, one snap.
-50. **The snap** `1` Two hands break it at eye level, crumbs in slow motion. *Biscuits, chocolate.* S: dry close snap alone, no music for half a second.
-51. **The pull** `1` Slice or sandwich lifts, cheese or caramel stretches. *Pizza, desserts.* S: soft stretch, fire or room behind.
-52. **Build ladder** `+` Each layer drops into place, camera rises one step per layer. *Biryani, burgers, cakes.* S: each layer has its own tuned landing sound.
-53. **Black-glove kitchen** `+` 8 to 14 fast process shots, gloved hands, dark kitchen, finished dish. *Burgers, steak.* S: knife, sizzle, press, plate as the rhythm.
-54. **Origin to pack** `+` Field, pick, press or grind, drop, finished pack. *Oil, tea, honey, cocoa.* S: outdoors opens to studio quiet, one instrument throughout.
-55. **Explode and reassemble** `+` Finished food separates in the air, camera passes through, lands whole. *Burgers, sandwiches.* S: whoosh kept soft, silence in the float, one solid landing.
-56. **Inside the drink** `+` Camera under the surface among bubbles and ice. *Cola, juice.* S: muffled underwater fizz, clear again on exit.
-57. **Cold proof** `+` Frost, beads of water, hand lifts it from ice. *Cans, bottles.* S: ice clink, one bead running, cap or tab.
-58. **Recipe in four moves** `+` Scoop, ice, pour, stir, hero with pack. *Coffee, cocoa, milk.* S: four clean kitchen sounds in tempo.
-59. **Top-down stop motion** `1` Beans, sugar or fruit arrange themselves around the cup. *Coffee, snacks.* S: small wooden ticks, playful plucks.
-60. **Tiny workers** `1` Miniature chefs or cranes build the real dish, end on real scale. *Desserts, ice cream.* S: little tools, then full warm room sound at real scale.
-61. **Vortex** `1` Top view swirl of cream or milk pulls the camera in. *Latte, chocolate.* S: circular stir, falling tone.
-62. **Sound made visible** `+` Grain dances on a vibrating plate to a note, then pours into the pot. *Grains, spices, speakers.* S: one pure low tone and rice-like patter.
-63. **Hearth** `+` Fire behind, food in front, warm rim light. *Pizza, grill, bread.* S: fire crackle, deep room, one bite.
-64. **Bite turns the day** `+` Cold blue scene, first bite, light turns warm. *Chocolate, snacks, tea.* S: dull hum opens into full warm music on the bite.
-65. **Layer labels** `1` Dessert separates neatly, one short label per layer. *Sundaes, cakes.* S: soft pop per label.
-66. **Five plates, five cuts** `+` Five food macros at 0.7 s, then friends, then logo. *Restaurants.* S: five different food sounds in tempo.
-67. **Edible world** `1` Slow push through a village made of the ingredients to the pack. *Yogurt, sweets.* S: light music box kept dry, gentle air.
+**People / UGC / model pairing:**
+```
+no face distortion, no extra people, no distorted hands, no unnatural mouth movement,
+no identity change, no extra limbs, no fake claims, no readable fake label text
+```
 
-#### Beauty, spa and fragrance
-68. **Drop on skin** `1` Clear drop lands, holds its shape, sinks in. *Serum, oil.* S: tiny wet touch, soft breath.
-69. **Cream ribbon** `1` Thick ribbon folds, spatula draws one line. *Cream, mask.* S: smooth low glide, no squelch.
-70. **Dry earth blooms** `+` Drop hits cracked ground, water spreads, flowers open, product. *Moisturiser.* S: dry wind to water to birds, one chord.
-71. **Statue to skin** `1` Marble face warms into living skin. *Anti-ageing, luxury skincare.* S: faint stone crackle to a breath.
-72. **Petal or butterfly becomes makeup** `+` It lands on the lips and turns to colour. *Lipstick, blush.* S: soft wings, one chime.
-73. **Ripple reveal** `+` Ripple in gold or water opens to model, then bottle. *Perfume.* S: deep drop, ring tone.
-74. **Fabric wipe** `+` Billowing cloth crosses the lens and hides each cut. *Sunscreen, fashion.* S: cloth pass on every transition.
-75. **Single graphic shape** `+` A red sun disc or arch behind the subject in a pale set. *Minimal skincare.* S: one drum or gong, very soft.
-76. **Forest table** `1` Product on moss or stone among real leaves and light rays. *Herbal, tea, Ayurveda.* S: forest air, bamboo flute.
-77. **Dusk to bottle** `+` Sunset figure, fabric, skin, then bottle silhouette fades last. *Perfume.* S: long strings, sea air, fades to the bottle's glass tone.
-78. **Ink in water** `1` Coloured cloud unfolds in clear liquid. *Perfume, dye, tea.* S: underwater hush, slow pad.
-79. **Notes as places** `+` Each scent note is one location: citrus grove, wood room, sea rock. *Fragrance, candles.* S: one ambience per note, same melody over all.
-80. **Backlit mist** `1` One spray crosses a dark frame, droplets glow. *Perfume, face mist, hair.* S: close fine spray, long silence.
-81. **Application to hero** `+` Brush or finger macro, result, then face with product. *Nails, lips, mascara.* S: soft brush, small cap click at the end.
-82. **Dew becomes pearl** `1` Water bead turns to a pearl or capsule. *Jewellery, serum.* S: drip that rings like glass.
-83. **Toss to camera** `+` Playful throw, product fills the lens, cut on contact. *Hair, youth beauty.* S: soft catch on the beat.
-84. **Glass factory** `1` Fruit enters clear tubes, flows, fills the bottle. *Vitamin serum, juice.* S: glass taps, flowing liquid, gentle machine rhythm.
-85. **Three quiet shots** `+` Skin, person in air, product with one line. Nothing else. *Dermatology, premium basics.* S: air, one breath, one note.
+**Food:**
+```
+no fake ingredients, no distorted food, no extra fingers, no unnatural steam on cold items,
+no unnatural melting, no random background food items
+```
 
-#### Technology
-86. **Fly through the parts** `1` Product separates, camera passes between components, turns, it closes. *Phones, audio.* S: silence on the split, light mechanical ticks, solid lock at the end.
-87. **Shards assemble** `1` Glass or metal pieces lock into the device, screen lights. *Laptops, wearables.* S: precise clicks getting closer, one soft low lock.
-88. **Wireframe to real** `1` Light lines draw it, material fills in. *Cars, gadgets.* S: thin electronic trace, then weight.
-89. **Show the invisible** `+` Air, heat, sound or signal drawn as soft light through the real structure. *Cooling, hoods, filters.* S: airflow pitch follows the picture.
-90. **Dive into the mechanism** `1` Through the dial or lens into moving parts. *Watches, cameras.* S: ticking grows larger, then stops at the reveal.
-91. **Clear cutaway** `+` Solid shell turns transparent for one beat. *Earbuds, bottles, tools.* S: soft glass sweep and tiny motor tone.
-92. **Floating interface** `+` Glass cards tilt in space, one button press, one number counts up. *Apps, software.* S: rounded taps, rising three-note figure.
-93. **It leaves the screen** `1` Food, car or product comes out of a phone. *Delivery, shops.* S: thin phone sound becomes full and wide.
-94. **Speed metaphor** `+` Product line cut against jet, car or animal with the same angle. *Phones, shoes.* S: engine tone matched to the product's own hum.
-95. **Follow the light line** `1` One line of light runs through a dark place and draws the product or logo. *Cars, pens, drinks.* S: steady tone that resolves when the line closes.
-96. **Power-on** `1` Almost black, logo or indicator lights. *Laptops, appliances.* S: soft weighted click, warm hum.
-97. **Quiet device, quiet day** `+` Window, commute, work, night lamp. Product small and natural. *Earbuds, lamps.* S: city noise falls away when it is used, returns when removed.
-98. **One claim, one shot** `+` Each benefit is one action the eye can check, ending with one real number. *Appliances, power banks.* S: one clean cue per claim. Use only true, supplied claims.
+**Fashion / apparel:**
+```
+no face distortion, no warped hands, no broken fabric, no extra people,
+no changed outfit/garment details
+```
 
-#### Fashion, shoes, jewellery
-99. **Laces to landing** `+` Lace macro, step into water, run, floating hero. *Sneakers.* S: tight lace pull, splash, footfalls in tempo.
-100. **Born from its material** `+` Drop, ripple, leather, stitch, edge, finished shoe. One colour throughout. *Leather goods.* S: thread pull, needle, low resolve.
-101. **Creature to garment** `+` Feather, swan, wings, down jacket. *Outerwear, fabric.* S: feather-soft air, wing beat, zip.
-102. **Only the product has colour** `+` Black and white world, coloured shoe. *Sport, fashion.* S: thin dry sound, full bass when product is in frame.
-103. **Wet-street walk** `+` Night reflections, low tracking on steps. *Sneakers, coats.* S: steps, distant traffic, deep slow bass.
-104. **Linen unboxing** `+` Box on cream linen, lid lifts, tissue, macro, on foot, back on box. *Shoes, gifts.* S: cardboard slide, tissue, no voice, soft piano.
-105. **Place, body, fabric** `+` Location, water, step, sun, face, fabric macro with name on it. *Summer fashion.* S: pool water, warm guitar.
-106. **Sliver of light** `+` Half a face, half a product, rest black. *Bags, watches, cologne.* S: heartbeat-slow low pulse.
-107. **Sparkle in order** `1` A small light walks along each stone or facet. *Jewellery.* S: very quiet glass notes, never glittery noise.
-108. **Shape rhyme** `+` Round window, eye, cup, dial, logo: same shape, same place. *Watches, lenses, cosmetics.* S: same note on every match.
-109. **Into the bag** `1` Slow turn, flap opens, camera enters the lining. Supply interior photos. *Bags, cases.* S: clasp click, leather, hush inside.
+**Real estate / architecture (if used for lifestyle/context shots):**
+```
+no warped windows, no distorted walls, no impossible geometry, no changing room layout,
+no floating furniture
+```
 
-#### Story and concept
-110. **Temperature turn** `+` Cold blue problem, product, warm gold life. Exactly one turn. *Tea, food, wellness.* S: muffled and narrow becomes open and wide.
-111. **The clean wave** `1` One spray and a clean band travels across the dirt. *Cleaning, repair, paint.* S: spray, smooth sweep, bright quiet room.
-112. **One drop saves the world** `+` Dead stadium, garden or city revives from a drop, then product. *Skincare, drinks, seasonal events.* S: empty wind to life, stop, product note.
-113. **World folds into product** `1` City, fire or landscape collapses into the object. *Pens, perfume, cars.* S: everything sucks to silence, one tap.
-114. **Heritage relay** `+` Maker's bench, first user, great moment, today. *Watches, family brands.* S: tool sounds, one theme growing. True history only.
-115. **Duel or dance** `+` A matador, dancer or tide stands for the feeling, product closes it. *Spirits, fragrance.* S: steps and cloth as rhythm.
-116. **Giant product in the world** `1` Bottle as building, tub in a tiny town, can as a house. *Outdoor-style ads, launches.* S: huge low resonance, small human sounds.
-117. **Poster comes alive** `1` Flat poster begins to move, cream spills out of its frame. *Beauty, events.* S: paper stillness, then real liquid.
-118. **Pop-up book** `1` Paper city unfolds and builds the product. *Stationery, gifts, festivals.* S: paper folds in tempo.
-119. **Handwritten café** `1` Painted scene, notes write themselves around the drink. *Cafés, tea.* S: pencil, soft jazz trio.
-120. **One day, one product** `+` Dawn, work, dusk, night. Same product, same frame position. *Bottles, bags.* S: one melody, changing air.
-121. **Refrain shot** `+` Return to the same emblem image between scenes. *Brand films.* S: same two notes each return.
-122. **Bookend** `+` First and last frame match, but now lit, full or finished. *Anything.* S: opening sound returns softer.
-123. **Straight-face absurd** `+` Impossible claim played seriously in a beautiful room. *Pet, snacks, novelty.* S: dry room, long pause, no comedy sounds.
-124. **Shared table** `+` Macro, hands, generations together, pack in the middle. *Family food, tea, festivals.* S: cups, low laughter, acoustic warmth.
-125. **Four chapters** `+` Origin, craft, moment, brand card in one look. *15 s and longer.* S: one theme, four textures.
-126. **Product's own view** `1` Camera is the ice cube, the bottle or the shelf looking out. *Drinks, storage.* S: heard from inside, muffled then clear.
-127. **It spreads** `+` One person uses it, the street joins, freeze on product. *Audio, drinks.* S: headphone-thin music becomes full street sound.
+**Audio (if the platform supports native audio):**
+```
+no distorted voice, no mismatched lip sync, no random unrelated music, no noisy dialogue,
+no unrelated sound effects
+```
 
-#### Words, logo and endings
-128. **Word per beat** `+` One short word with one product pose, then the full line. *Watches, sport.* S: dry beat, stop on the last word.
-129. **Copy beside the product** `1` Product on one third, two short lines fade in on the empty side. *Every clean ending.* S: held note, no extra effect on the text.
-130. **Letters you can touch** `1` Giant 3D letters or the brand spelled in the product itself. 1 to 5 letters. *Snacks, launches.* S: pieces landing in tempo.
-131. **Particles to logo** `1` Dust, sparks or liquid gather into metal. Best from a logo image as last frame. *Stings.* S: gathering air, one lock tone.
-132. **Paper tear to line** `1` Bright scene tears away to a quiet cream card. *Sport, lifestyle.* S: real paper rip, then nothing.
-133. **Shape to logo** `+` Moon, wheel or cup matches the round mark. *Round logos.* S: one note held across the cut.
-134. **Pure texture** `+` No music. Close hands, wrap, pour, snap. *Chocolate, soap, stationery.* S: everything close, dry and unhurried.
-135. **Doodled sounds** `+` White hand-drawn words such as "pop" over real unboxing. *Playful snacks.* S: real sound exactly with each word.
-136. **Cut to a new material** `1` A blade passes and the same shape is now glass, wood or cake. *Teasers, loops.* S: each cut sounds like its material.
+**Illustration/style-transfer specific:**
+```
+no style drift mid-image, no added characters not in the source, no altered proportions
+```
 
 ---
 
-## Strategies 137 to 228
+### Known failure modes (observed in real generations — actively guard against these)
 
-More ideas, continuing `strategy-library.md` (14 to 136). They come from the best graded videos of the later study.
-Same format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts.
-Most need no person. Combine at most one opening, one middle and one ending. None has been test-run in Google Flow yet.
+These aren't theoretical — they show up consistently in actual output:
 
-#### Openings and reveals
+- **Logo/wordmark hallucination on macro shots.** Extreme close-ups on branded text/logos are
+  the single highest-risk shot type — the model often garbles letterforms into
+  near-but-wrong text (e.g. a brand name rendered as gibberish). Mitigate by: naming the exact
+  text verbatim in the prompt, keeping brand-text macro shots brief, and adding "reproduce
+  text exactly and legibly, do not invent or alter it" as an explicit instruction wherever
+  a product sheet or reference includes printed/embroidered text.
+- **Label/text warping on extreme angles.** Top-down, extreme-macro, or highly reflective
+  angles (bottle caps, curved glass) are prone to warping label text even when the rest of
+  the product holds up. Consider whether the shot really needs that exact angle, or whether a
+  slightly less extreme angle preserves legibility while keeping the same energy.
+- **Over-stacked camera motion.** Combining orbit + zoom + handheld shake in one segment reads
+  as chaotic rather than dynamic. Isolate to one primary move per beat.
+- **Vague style words producing generic output.** "Cinematic," "premium," "amazing" alone
+  don't give the model enough to work with — pair them with concrete camera/lighting/material
+  language from `camera-and-motion.md`.
+- **Reference remix when multiple assets are uploaded without roles.** If 2+ reference images
+  are given without stating what each one controls, expect identity/style/background bleed
+  between them. Always use the reference-role system in `prompt-formulas.md`.
+- **Drifting/unresolved endings.** Prompts without an explicit final beat tend to end on an
+  ambiguous or unsatisfying frame. Always state the closing hold.
+- **Invented product.** Anything the photo crops or hides gets made up: a second watch face, extra
+  leaves, a back logo. Show the whole product, stop turns at a quarter, never tilt past the photo.
+- **Colour drift under warm light.** Name the exact colour, add "neutral light on the product".
+- **Burned highlights.** Rising light turns metal and stones white. Write "highlights never clip".
+- **Reference flash.** The source photo or a white frame shows at the start. Trim up to 1.5 s.
+- **Shrinking hero.** The product gets smaller or leaves the frame. State its size in the last frame.
 
-137. **From behind something near** `1` Camera slides out from behind a curtain, chair or leaf and finds the product. *Furniture, spa, perfume.* S: room tone opens up as the view clears.
-138. **The door is the curtain** `+` Fridge, lift, cupboard or gift box opens and its own light shows the product. *Drinks, food, fashion.* S: real latch, seal or slide, then quiet.
-139. **Through the gap** `+` Product seen only through a narrow opening that is closing or opening. *Cars, watches, launches.* S: thin muffled sound that widens.
-140. **Line of light, then full light** `1` A thin seam of light draws a box or doorway, walls part, product stands lit. *Cars, devices, shoes.* S: one rising tone, soft low note at full light.
-141. **Long calm, short burst** `1` Nothing moves for half the clip, then the cap pops or fruit bursts, then calm. *Drinks, snacks.* S: near silence, one pop, fizz tail.
-142. **Dark, light, closer** `1` Black frame, one light wakes on the product, slow push to the end. *Shoes, tech, bottles.* S: soft swell, no hit.
-143. **Angle hides, angle reveals** `+` Shoot the product from an angle where it cannot be recognised, then stand it upright or turn to front. *Shoes, tools, packs.* S: small mystery note, solid placement sound.
-144. **It stands itself up** `1` Product lies flat, rises, opens or extends by itself, then holds. *Luggage, folding goods, laptops, lamps.* S: real hinge, click, stop.
+---
 
-#### Studio hero
+### Pre-publish QA checklist
 
-145. **Three truths** `+` Three locked shots: whole shape, thin profile, material macro. *Almost anything.* S: one tone per truth, forming a chord.
-146. **The pack is a window** `+` The outline of the bottle or box becomes a frame and each scene plays inside it. *Drinks, food, travel.* S: one bed, each world adds one sound.
-147. **Fill the space** `1` Start with a clearly empty place in a set, then the product slides into it. *Bowls, packs, cosmetics.* S: slide and stop.
-148. **Only the light acts** `1` Product and camera locked while the light moves through a day or changes colour once. *Glass, home, watches.* S: slow air change, one note per state.
-149. **Edge to full** `+` Black with one edge light, second edge, then full front light on the pack. *Dark bottles, tech, cologne.* S: low pulse, resolve on the label.
-150. **Edge, shape, name, detail** `+` Rim-lit contour, half shape, huge crop of the name, cap or stitch, then whole. *Beer, spirits, tools.* S: dry close touches, sparse bass.
-151. **Pictures thrown on it** `1` A place or pattern is projected onto the product in a dark studio, then goes off. *Cars, white packs, sneakers.* S: projector hum, sudden quiet.
-152. **World from its own shape** `+` The cap, handle or logo shape becomes the sea, hills or building around it. *Fragrance, design objects.* S: place sound that shrinks to the glass.
-153. **Pattern, one change** `1` A tidy repeated pattern from above, then one piece moves, opens or changes colour. *Sweets, eggs, cosmetics, tablets.* S: steady ticks, one different.
-154. **Grid, turn, ring** `1` The whole range in a grid, all turn together, then form a circle around the hero. *Flavours, shades.* S: soft unison clicks.
-155. **Swap in place** `+` Same frame, light and size; only the flavour, colour or dial changes on each cut. *Ranges, watches, phone cases.* S: same sound at a new pitch each time.
-156. **One finished, one being made** `1` A finished drink or dish stands beside the one being built, so the goal is always visible. *Recipes, drinks.* S: kitchen sounds only.
-157. **Over the top into colour** `1` Camera climbs over the can or lid until its colour fills the frame, which becomes the end card. *Cans, tins, boxes.* S: air pass, one clean note.
-158. **It rests on its own sole** `1` One part of the product supports the other and shows two sides at once: shoe on its upturned sole, lid against jar. *Shoes, jars.* S: one contact sound.
+Before considering a generation finished, check:
 
-#### Food and drink
+- [ ] Subject/product consistency across all shots
+- [ ] Product shape accuracy (no drift from the reference)
+- [ ] Logo and label legibility and accuracy
+- [ ] Faces, hands, fingers (if any people are present) — highest-risk elements
+- [ ] Motion smoothness and camera stability
+- [ ] No flicker
+- [ ] Lighting continuity across cuts
+- [ ] Geometry/background integrity (no warping)
+- [ ] Audio sync, if audio is present
+- [ ] Correct aspect ratio and platform-safe cropping
+- [ ] Final frame holds cleanly (would work as a packshot/CTA frame)
+- [ ] Every change has a visible cause, and steps happen in the real order
+- [ ] Passes the comment test in `audience-feedback.md`, section 9
+- [ ] No trademark/copyright risk beyond what the user intends (see spec-ad ethics notes if
+      this is speculative/portfolio work, not an authorized brand asset)
 
-159. **One bowl, new act** `+` Same vessel and nearly the same angle, one new ingredient or action per shot. Best base for 25 to 60 s. *Salads, desserts, noodles, drinks.* S: each act has its own sound.
-160. **Empty to feast** `1` Bare table from above, items slide in one by one until it is full. *Restaurants, ranges, festivals.* S: plates landing in tempo.
-161. **Falling thread** `1` Tall frame, two thirds empty, a thin line of honey, caramel or oil falls to the food at the bottom. *Honey, syrup, sauces, 9:16.* S: near silence, soft landing.
-162. **Ride the liquid** `1` Camera follows the oil down: spoon, thread, jar. *Oils, syrup, serum.* S: one falling tone.
-163. **Hold it to the light** `+` A thin slice of fruit, fish or meat lifted in front of a light so it glows. *Fresh food, jams, soap.* S: thin wet knife, quiet.
-164. **Not what it seems** `1` A knife cuts an ordinary object and the inside is the product. One surprise, plain set. *Cakes, sweets, novelty.* S: exact cut, small pause.
-165. **Tilted jar** `1` Jar lies at an angle so the lens sees in while the contents fall or fill. *Cereal, spice, nuts, tea.* S: dry pouring from close.
-166. **Hands leave** `1` A hand places the last leaf, crumb or spoon and goes out of frame. Stillness is the ending. *Fine food, bakery.* S: one tiny touch, room tone.
-167. **Milk clouds** `1` Milk or cream falls into a dark clear drink, slow clouds, light from behind, no camera move. *Coffee, tea.* S: soft pour, hush.
-168. **Tiny event** `1` A stack or bottle in stillness and one small act: candle lit, sugar falls, ribbon pulled. *Gifts, cakes, festivals.* S: that one act.
-169. **Take one away** `1` A full tray or grid, a hand takes a piece, the gap stays. *Snacks, bath, packs of many.* S: paper or glass lift.
-170. **Heat, cut, toss, glaze, plate, bite** `+` The full appetite chain in close shots of about half a second, same warm light in all. *Hot food.* S: each action on the beat.
-171. **Wipe to ready** `1` Water is poured, a card or cloth in the brand colour crosses the frame, the food is done. *Instant food, cleaning.* S: swish, steam.
+### Common mistakes to avoid when writing the prompt
 
-#### Beauty, home and proof
+1. **Redescribing the whole source image** instead of just describing motion (image-to-video).
+2. **Asking for too many actions** in one short beat — one clear action per beat.
+3. **Too much camera movement** — a slow push-in usually beats a spinning, zooming, shaking
+   camera.
+4. **Forgetting aspect ratio** — a horizontal-framed prompt won't reframe correctly for a
+   vertical platform without deliberate planning.
+5. **Asking the model to render exact small on-screen text/typography** repeatedly — if exact
+   text matters, plan to add it in post-production rather than fighting for it inside the
+   generation.
+6. **No QA pass before publishing** — never ship without checking the list above.
+7. **Uploading multiple references with no stated roles.**
+8. **No final beat specified.**
 
-172. **Soaks in** `1` One drop lands on towel, skin or wood and disappears. The benefit in one shot. *Towels, oils, balm.* S: soft drop, nothing after.
-173. **Filled in one take** `1` Empty jar turns, cream fills it in one swirl, lid settles. *Cream, balm, food tubs.* S: thick low swirl, gentle lid.
-174. **Sun through the bottle** `1` Clear oil or perfume in hard sun, its coloured shadow moves slowly on the wall. *Oil, perfume, juice.* S: warm air, one insect or leaf sound.
-175. **Same liquid, same curve** `+` Oil thread cuts to hair, silk or metal with the same colour and curve in the same place. *Hair, fabric, chocolate.* S: one sound continues over the cut.
-176. **Hand swap** `1` An orange, flower or leaf in a hand becomes the bottle in the same hand, at the closest point. *Juice, soap, scent.* S: small rub, soft tone.
-177. **Flower on water** `1` A flower lands in a bowl of still water, rings settle, product beside it. *Gentle skincare, tea.* S: tiny touch, long tail.
-178. **Same tripod, later** `+` Before and after from exactly the same place, light and size. *Cleaning, repair, plants, storage.* S: dull room, then open air. Real results only.
-179. **Still point of the change** `1` The box stays in the same place while the room or shop builds around it. The coloured item lands last. *Furniture, gifts, shops.* S: landings in order, last one softest.
-180. **Down where it works** `1` Camera at floor, sink or shelf level, at the height of the product's job. *Vacuums, rugs, tyres, cleaners.* S: the real motor or wheel, close.
+### Debugging an existing bad generation
 
-#### Fashion, story and long films
+When reviewing a generation that isn't working, isolate the failure to a specific cause
+before rewriting:
+- Product geometry/logo drifted → the **product reference image** needs to be cleaner/more
+  explicit, not the whole prompt rewritten.
+- Camera path felt wrong/weak → revise only the **camera phrasing** for that beat.
+- A beat felt rushed or the ending felt unresolved → revise only the **timing/final beat**.
 
-181. **One step, many places** `+` The same footstep or skirt turn continues while the place changes on each cut. *Shoes, dresses, bags.* S: steps never miss the beat.
-182. **People and product share one material** `+` Gold dust, ink or clay forms the person, then the product, then both. *Jewellery, watches, fragrance.* S: fine grain sound, one low chord.
-183. **One thing planted everywhere** `+` One colour, number or small shape hides in every scene and is explained by the pack at the end. *Delivery, offers, long films.* S: two notes each time it appears.
-184. **Serious tension, small answer** `+` Filmed like a thriller, the reveal at about 70% is a simple useful product. *Kitchen goods, home, snacks.* S: ticking, stop, one ordinary sound.
-
-#### Still product, clever world
-
-185. **Still product, moving world** `1` The product is locked in place while snow, water, cloth or shadows move past it. Safest lively shot. *Cars, jewellery, bottles, shoes.* S: the weather or water, close and soft.
-186. **Miniature crew** `1` Tiny workers polish, climb or build around the full-size product, which never moves. *Watches, cakes, shoes, tools.* S: tiny tools, one large soft thud.
-187. **Wrong place** `+` The product does its ordinary job somewhere it should not be: space, a museum, the sea bed. Hand only. *Tools, snacks, phones.* S: the place first, then the ordinary click.
-188. **Wrong container** `1` A familiar box, shell, egg or ring case opens and the product is inside. *Earbuds, sweets, perfume.* S: the container's real sound, short pause.
-189. **Written in its own material** `1` One shape or word of one to four letters forms in cocoa, crumbs, foam or thread. Add exact prices in the edit. *Food, beauty, craft.* S: grains landing, one brush.
-190. **The claim is an obstacle** `+` The problem stands in the way as a real thing, and the benefit removes it. Only claims that are true. *Storage, cleaning, delivery.* S: pressure, release, open air.
-191. **Material becomes product** `1` Same frame: sand, metal, leather or fruit first, the finished product last, in the same place and size. *Watches, shoes, juice.* S: raw texture, one clean set-down.
-192. **Follow the cause** `1` Camera travels with smoke, steam or air until it reaches the product that acts on it. *Hoods, fans, purifiers, ovens.* S: air pulled in, then quiet.
-193. **Hidden shape, whole last** `+` Macros of texture, pour and bite; the full shape is shown only in the final top view. *Cakes, pancakes, shoes, bags.* S: wet close sounds, one low note on the whole.
-194. **Signature ending** `+` Every film in a series closes on the same angle, light and sound, whatever came before. *Any brand making several films.* S: the same two notes every time.
-
-**One set, many films.** Light one set, keep the camera locked, then change only the flavour, colour or benefit. Combine 155 with 194 and one approved still gives a month of posts.
-
-#### One event, one payoff
-
-From a written study of 37 Instagram reels, supplied by the user. Learn the structure, never copy the film.
-
-195. **Drawn outline fills** `1` A pencil or sand outline of the bottle fills with its own liquid and turns into real glass. The shape is known early, so the late reveal works. *Juice, perfume, serum.* S: pencil scratch, thick pour, one glass note.
-196. **Nature hides the change** `1` A wave, cloth, fog or falling petals cross the frame; the real product is there when they leave. *Sun care, spa, fragrance.* S: one long wash, then calm.
-197. **Matching case, one opening** `1` A shell, fruit or flower that shares the pack's colour opens once and frames the product. Gloved hands or none. *Beauty, jewellery, cream.* S: small seam crack, quiet hinge, soft tone.
-198. **The machine makes it** `+` Fruit or a chosen flavour goes in, one button, lever or light ring works, the product comes out. The brand sits on the machine from the start. *Ranges, lip colour, snacks.* S: button, hum, drawer, small landing.
-199. **Torn strip range** `+` Pack stays centred, a torn paper band across the scene shows its flavour texture. Only the band and the shade change. Keep the band off the label. *Lip tint, tea, sweets.* S: one paper rip per shade.
-200. **Four textures behind** `+` One still bottle in front, four quiet moving textures behind, then all clear to one hero. Lay the panels in an editor. *Subtle scent, linen, skincare.* S: cloth, water, spray, one soft note.
-201. **Dessert pedestal** `1` Pancakes or cream stack up, the product lands on top, one thick pour runs beside it. *Sweet scents, gloss, syrup.* S: soft landings, low pour, stop.
-202. **Tailor's order** `+` Whole garment on an invisible form, logo stitch, button, seam, collar, cuff, back, whole again. Needs a back photo. *Shirts, jackets, bags.* S: cloth brush, dry tick on each cut.
-203. **Flavour chapters** `+` Bare product, topping, bite, pack. Repeat shorter for each flavour, then all packs together on the same brand colour. *Ice cream, bars, drinks.* S: same rhythm, new texture each time.
-204. **Melt and take** `1` Product stands inside clear ice, water runs down, the ice thins, a hand lifts it out to the lens. *Lip care, drinks, summer launches.* S: small ice cracks, water, wet lift.
-205. **Same drop, new skin** `+` A drop runs down a fruit or leaf; on the cut the same drop runs down the bottle. Match place, size and light. *Fragrance, juice, serum.* S: one drop sound carried over the cut.
-206. **Dispense, texture, use, pack** `+` A bead at the nozzle, a spatula swipe, one touch on skin, then the pack in the same colour world. *Cream, balm, gloss.* S: tiny press, thick glide, soft set-down.
-207. **Planted, grown, opened** `+` Seed, water, stem, bud, bloom, and the product inside. Plant pot already in the pack colour. *Botanical scent, tea, skincare.* S: soil, water, slow swell, one clear note.
-
-**Make the change with two stills.** For 195, 196, 197, 204 and 207, make the start and end pictures first with the same camera, set and light.
-Use them as first and last frame, one change per clip, and keep 2 s of the end picture still. Google announced start and end frames for Omni in
-August 2026, but its feature table names them only for Veo 3.1 Lite, so check the prompt box. If your model has no end frame, cut to the
-finished still while the wave, pour or petals cover the frame. Leave the label out of the change and show it only on the real product picture.
-
-#### Real world, ritual and hidden parts
-
-From a second written study of 167 portfolio films, supplied by the user. We read it; we did not watch the films. The mark says what its author saw:
-`m` a few moving moments, `s` one still picture, `i` a title or description only. Sound lines are directions; the author watched muted. Learn the idea, never copy the film.
-
-208. **Prize machine** `+` Pack sits behind glass as the prize: coin drops, claw or coil moves, pack lands in the tray, label up. *Gift boxes, sweets, launches.* `m` S: coin, small motor, one soft drop.
-209. **Museum piece** `1` An everyday pack in a glass case, quiet stone hall, daylight from above, slow push. *Everyday products that want respect.* `s` S: large quiet room, one far footstep, low note.
-210. **Laser vault** `1` Pack under a glass dome in a dark room, thin red lines cross it and switch off one by one. *Limited editions, jewellery.* `s` S: low hum, a click for each line, air as the dome lifts.
-211. **Impossible size, ordinary camera** `1` Giant pack in a real street or on a truck, filmed like a phone clip: level horizon, true shadow, something passing in front. *Launches, city shops.* `s` S: plain street sound only, no music until the end.
-212. **It pours out** `1` Lift, bus doors or a car boot opens and packs slide out by weight, then one stops upright facing the lens. *Offers, gift season.* `s` S: door, cardboard tumbling, one last tap.
-213. **Colour takes the street** `+` Grey street; bench, awning, flowers and door turn to the pack colour one at a time, pack last. *Strong brand colour.* `m` S: one soft note per object, chord on the pack.
-214. **Treated like a champion** `+` A quick expert crew serves the product as if it were a racing car or a star: gloved hands, tools, done. *Skincare kits, shoes, tools.* `m` S: exact clicks in tempo, sudden quiet.
-215. **No gravity** `1` The product and its small parts hang still in a pale cabin, turning a few degrees, one light. *Light, soft or airy products.* `m` S: hollow quiet, slow breath of air, tiny touches.
-216. **Benefit you can break** `+` The feeling becomes an object: a cooling pillow set in clear ice, one tap, it cracks, the pillow is out and dry. *Cooling, protection, freshness.* `s` S: ice tap, clean crack, soft fabric. The benefit must be true.
-217. **Inside is a landscape** `+` Camera runs low over coils, fibres or foam as if they were hills, then rises to the finished surface. *Mattresses, filters, fabric.* `m` S: elastic low tones, then soft cloth.
-218. **Layers lift, layers land** `1` Product opens into clean floating layers in the right order, short pause, closes from bottom to top. *Mattresses, cables, soles, panels.* `s` S: one soft landing per layer. Draw only parts the maker confirms.
-219. **Dull thing, sculpture first** `+` Tape, wire or hose fills the frame as a slow glossy spiral, then pull back to the normal roll. *Hardware, packaging, cables.* `s` S: stretch and slide, plain set-down.
-220. **The room is the proof** `1` Lamp, blind or paint is judged by what it does: dark room, switch, light follows the wall line, product seen last. *Lights, switches, curtains, paint.* `s` S: switch click, room tone warms.
-221. **One room, two jobs** `+` Same tripod: wall panel, then the table folds out, then dinner on it. *Folding and space-saving goods.* `s` S: hinge, latch, cup on wood.
-222. **Known object beside it** `1` Put something everyone knows next to the new device, then let them work together. *New gadgets, small tools.* `s` S: the known object's sound, then the device's click.
-223. **Path through the parts** `1` A ribbon or shelf line leads the eye past every attachment to the main tool. *Kits with accessories.* `s` S: one small snap per part.
-224. **Print meets the real thing** `+` The rose on the shirt cuts to a real rose in the same place and size, then the whole garment. *Printed clothes, patterned packs, ceramics.* `s` S: cloth, stem, one plucked note.
-225. **Nature as the stand** `1` Ring on a lily petal, bottle on a leaf, earrings on folded paper of one colour. One support, much empty space. *Jewellery, small luxury.* `m` S: near silence, one small bright touch.
-226. **Old hands, new bottle** `+` Ritual first: clay jug, warm oil or flower water, brass bowl, petals. The modern bottle then stands in the same place and light. *Perfume, spa oil, tea, incense.* `s` S: clay on wood, slow pour, one bell, quiet. Show only the maker's real ingredients.
-227. **Warm burst, cool pack** `+` Ingredient explodes in its own warm colour; the pack appears on the opposite cool colour, so it separates at once. *Cheese, spice, snacks, powder.* `m` S: dry puff and grains, silence, solid landing.
-228. **Pixel to picture** `1` Start on a few glowing dots, pull back until they become the whole screen in a real place. *Displays, signs, LED shops.* `i` S: faint electric tick growing into the place.
-
-**Try first with one front photo:** 209, 215, 225, 226. **Need real drawings or inside photos:** 217, 218. **Need two stills, same camera:** 213, 220, 221, 224.
-**Easy to get wrong:** smiling cartoon packs. They read as a children's show and bend the label. Use them only for a playful brand.
-
-##### One-go example for 226: spa or perfume bottle (Omni, 10 s, 9:16)
-
-Not test-run yet.
-
-```
-10-second quiet luxury film, 9:16, 5 shots with clean cuts.
-@Bottle is the exact product: same glass, cap, colour and label whenever it appears, label upright and sharp. Use @Bottle only as reference; never show the reference photo itself.
-Look: one dark wood table, late window light from the left, near-black room behind. Palette: bronze, deep red, the bottle's own colour. Macro lens, shallow focus.
-[0-1.5s] Macro: a clay jug tips and a thin golden stream of oil begins to fall. Locked camera.
-[1.5-3.5s] The stream lands in a hammered brass bowl, slow rings spread, one dark red petal floats. Top view, locked.
-[3.5-5.5s] Close side view: two hands set the jug down beside the bowl and leave the frame. A thread of steam rises.
-[5.5-7.5s] Same table, same light: @Bottle stands where the jug stood, one narrow highlight travels up its glass edge. Very slow push-in.
-[7.5-10s] Front view, @Bottle centred, bowl soft behind it, petals still, almost no movement to the last frame.
-Music: 60 BPM, one bamboo flute phrase over a low warm pad, no drums, stops at 7 seconds.
-Sound effects: clay touching wood, thick slow pour from 0.5s, one drop at 3s, one small brass bell at 7.5s with a long tail. Close and natural.
-Ending: the bell fades into quiet room tone.
-No dialogue, no on-screen text, no faces, no extra bottles, nothing crosses the label.
-```
-
-### Quick picks
-
-| Need | Try |
-|---|---|
-| Safest with one front photo | 142, 147, 148, 149, 185 |
-| 9:16 with room for words | 161, 166, 168 |
-| A range of flavours or colours | 154, 155, 169, 199, 203 |
-| One magical reveal | 188, 195, 196, 197, 204 |
-| Glass, oil or perfume | 162, 167, 174, 195, 205 |
-| Something funny without a person | 144, 164, 184, 186, 188 |
-| Base for a 30 to 60 s film | 145, 159, 160, 183, 193, 198, 203 |
-| A dull product | 144, 178, 180, 184, 209, 219 |
-| Something hidden inside | 217, 218 |
-| Lights, tools, mattresses, furniture | 216 to 223 |
-| Sri Lankan or Ayurvedic ritual | 226 |
-| Social surprise with no person | 208, 211, 212, 213 |
-
-**Swaps and builds need stills first.** For 154, 155, 176, 178, 179 and 191, make both end pictures as stills in the same frame, then use them as first and last frame.
-Do not ask for the change in words only.
+Change one variable at a time and re-test. This isolates the real fix instead of guessing at
+a full rewrite.
 
 ---
 
@@ -2528,3 +2973,328 @@ No dialogue, no on-screen text, no extra people, no extra fingers, no other prod
 - TikTok AI rule: https://blog.hootsuite.com/ai-disclosure-policy-for-tiktok/
 - Pulled AI ad: https://novoads.ai/en/blog/bad-ai-ads
 - Creator lessons: the project's own graded notes in `research/ad-videos/` in the repository
+
+---
+
+## Strategy library (14 to 136)
+
+Modes 1 to 13 are in `modes.md`. Strategies 137 to 228 are in `strategies-137-to-228.md`.
+
+Drawn from what worked on screen in the study of 282 AI ads; the sound lines are directions based on sound-design research. Format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts. Combine at most one opening, one middle idea and one ending.
+
+#### Openings: win the first second
+14. **Light wakes the product** `1` Black frame, one narrow light finds an edge, then the whole form. Locked or slow push. *Anything premium.* S: low swell, one soft tick as the form reads.
+15. **Glint in the dark** `+` A tiny spark on metal or glass, cut to macro. *Watches, jewellery, bottles.* S: fine glass ping, then near silence.
+16. **Macro first, name later** `+` Two or three unreadable close textures before the full product. *Bags, shoes, tech.* S: material sounds only, music enters at the reveal.
+17. **Eye opens** `+` Eye macro in a slit of sun opens, cut to product. *Beauty, eyewear.* S: held breath, soft air, first note on opening.
+18. **One drop starts it** `1` Drop falls, lands, everything grows from the ring. *Skincare, oil, honey, drinks.* S: round close drip, long tail.
+19. **The opening action** `+` Cap pops, lid lifts, zip runs, in extreme close-up. *Drinks, jars, boxes.* S: that action is the hero sound, no music for the first second.
+20. **One word on the food** `+` Sizzling macro with one word such as "Hungry?". *Restaurants.* S: loud sizzle, cut dead on the next shot.
+21. **Flash-forward** `+` Half a second of the climax, black, then start the story. *Action, launches.* S: hit, silence, quiet restart.
+22. **Break it free** `+` Hammer cracks a crystal or ice block and the product is inside. Slow motion on impact. *Lip tint, cold drinks.* S: dry crack, falling shards, low note.
+23. **Tear or peel** `+` Wrapper tears toward the lens and reveals the next scene. *Snacks, sweets.* S: foil crinkle and one clean rip.
+24. **Silhouette to detail** `1` Backlit outline first, front light rises slowly. *Desserts, perfume, cars.* S: rising pad, soft low hit at full light.
+25. **Empty set, product arrives** `1` Beautiful empty place for one beat, product lands or slides in with weight. *Furniture, shoes, packs.* S: room tone, then one solid contact sound.
+26. **Curtain parts** `1` Sheer fabric opens to product or person. *Skincare, fashion.* S: soft cloth, air, first chord.
+27. **Calm inside chaos** `+` Everything rushes or breaks in blur, product is perfectly still. *Tech, tea, wellness.* S: muffled city noise closing to quiet around the product.
+
+#### Studio hero
+28. **Moving light, still product** `1` Camera and product locked, one highlight travels across. The safest label shot. *Any pack.* S: soft pass of air with the light, one held note.
+29. **Push-in plus one atmosphere** `1` Slow dolly in with only steam, mist or dust moving. The most reliable one-take. *Coffee, candles, food.* S: room tone and the steam or pour.
+30. **Black-set macro tour** `+` Same black studio, every angle, 6 to 12 quick details. *Phones, tools, watches.* S: dry click per detail on a 120 BPM grid.
+31. **One light, one colour** `+` Everything black except one gold or red light and matching particles. *Chips, chocolate, spirits.* S: low pulse and one close texture.
+32. **Guided inspection** `+` Three or four slow macros, one or two words each, then wide. *Handmade bags, embroidery.* S: solo string or plucked instrument, soft leather touches.
+33. **Cap-to-base tilt** `1` Slow tilt down a sculptural bottle, focus following. *Perfume, spirits.* S: single descending phrase.
+34. **Mirror plinth** `1` Dead-centre symmetry on black gloss, reflection complete. *Cans, cosmetics.* S: deep room tone, one low note.
+35. **Window-shadow morning** `1` Dappled leaf or window shadow drifts over cream linen or plaster. *Sneakers, lip tint, soap.* S: quiet morning air, soft piano, touch sounds.
+36. **Water light** `1` Moving water reflections on wall and product. *Spa, blue glass, serum.* S: gentle water, warm pad.
+37. **Low smoke noir** `+` Thin low fog, slivers of light, slow tilt. *Cologne, whisky.* S: low cello, distant air, no drums.
+38. **One-colour world** `+` Set, props and clothes share the product colour; product label is the only contrast. *Beauty, drinks.* S: one instrument family, one motif.
+39. **Colour-block snap** `+` Background colour hard-cuts with each quarter turn of pose. *Youth tech, sweets.* S: snap or click on each colour.
+40. **Same place, worlds change** `+` Product frozen in the same frame position while backgrounds hard-cut every half second. *Phones, bags, speakers.* S: each world gives a half-second of its own sound, then silence.
+41. **Ingredient orbit** `1` Product floats still, ingredients circle behind and in front, never across the label. *Juice, snacks, supplements.* S: soft swirl, light bells kept very low.
+42. **Burst from the pack** `1` Contents leap from behind or inside, slow, then settle. *Snacks, chocolate, cereal.* S: soft low thump, many small taps as they land.
+43. **Frozen splash** `1` Splash freezes, camera slides sideways, then time releases. *Drinks, perfume.* S: splash cuts to near silence during the freeze, returns on release.
+44. **Glass edge portrait** `1` Low tilt up along glass edges, god-ray behind. *Perfume, serum.* S: rubbed-glass tone, airy pad.
+45. **Range line-up** `+` Single hero, then the family slides in behind. *Collections, flavours.* S: one note per product building a chord.
+46. **Empty space** `1` Small product, huge quiet frame, almost no motion. *Luxury, confident brands.* S: room tone only, one sound at the end.
+47. **Crate or cube unfolds** `1` Box walls fall open, ceiling light rises. *Launches, shoes, gadgets.* S: weighted panel thuds, soft, evenly spaced.
+
+#### Food and drink
+48. **The long pour** `1` Side-lit thick or clear pour, slow, one direction. *Chocolate, coffee, oil.* S: pour pitch rises as the vessel fills.
+49. **Enrobing** `+` Coating slides over the bar and closes, nuts land, set, crack. *Chocolate, ice cream.* S: silky flow, tiny taps, one snap.
+50. **The snap** `1` Two hands break it at eye level, crumbs in slow motion. *Biscuits, chocolate.* S: dry close snap alone, no music for half a second.
+51. **The pull** `1` Slice or sandwich lifts, cheese or caramel stretches. *Pizza, desserts.* S: soft stretch, fire or room behind.
+52. **Build ladder** `+` Each layer drops into place, camera rises one step per layer. *Biryani, burgers, cakes.* S: each layer has its own tuned landing sound.
+53. **Black-glove kitchen** `+` 8 to 14 fast process shots, gloved hands, dark kitchen, finished dish. *Burgers, steak.* S: knife, sizzle, press, plate as the rhythm.
+54. **Origin to pack** `+` Field, pick, press or grind, drop, finished pack. *Oil, tea, honey, cocoa.* S: outdoors opens to studio quiet, one instrument throughout.
+55. **Explode and reassemble** `+` Finished food separates in the air, camera passes through, lands whole. *Burgers, sandwiches.* S: whoosh kept soft, silence in the float, one solid landing.
+56. **Inside the drink** `+` Camera under the surface among bubbles and ice. *Cola, juice.* S: muffled underwater fizz, clear again on exit.
+57. **Cold proof** `+` Frost, beads of water, hand lifts it from ice. *Cans, bottles.* S: ice clink, one bead running, cap or tab.
+58. **Recipe in four moves** `+` Scoop, ice, pour, stir, hero with pack. *Coffee, cocoa, milk.* S: four clean kitchen sounds in tempo.
+59. **Top-down stop motion** `1` Beans, sugar or fruit arrange themselves around the cup. *Coffee, snacks.* S: small wooden ticks, playful plucks.
+60. **Tiny workers** `1` Miniature chefs or cranes build the real dish, end on real scale. *Desserts, ice cream.* S: little tools, then full warm room sound at real scale.
+61. **Vortex** `1` Top view swirl of cream or milk pulls the camera in. *Latte, chocolate.* S: circular stir, falling tone.
+62. **Sound made visible** `+` Grain dances on a vibrating plate to a note, then pours into the pot. *Grains, spices, speakers.* S: one pure low tone and rice-like patter.
+63. **Hearth** `+` Fire behind, food in front, warm rim light. *Pizza, grill, bread.* S: fire crackle, deep room, one bite.
+64. **Bite turns the day** `+` Cold blue scene, first bite, light turns warm. *Chocolate, snacks, tea.* S: dull hum opens into full warm music on the bite.
+65. **Layer labels** `1` Dessert separates neatly, one short label per layer. *Sundaes, cakes.* S: soft pop per label.
+66. **Five plates, five cuts** `+` Five food macros at 0.7 s, then friends, then logo. *Restaurants.* S: five different food sounds in tempo.
+67. **Edible world** `1` Slow push through a village made of the ingredients to the pack. *Yogurt, sweets.* S: light music box kept dry, gentle air.
+
+#### Beauty, spa and fragrance
+68. **Drop on skin** `1` Clear drop lands, holds its shape, sinks in. *Serum, oil.* S: tiny wet touch, soft breath.
+69. **Cream ribbon** `1` Thick ribbon folds, spatula draws one line. *Cream, mask.* S: smooth low glide, no squelch.
+70. **Dry earth blooms** `+` Drop hits cracked ground, water spreads, flowers open, product. *Moisturiser.* S: dry wind to water to birds, one chord.
+71. **Statue to skin** `1` Marble face warms into living skin. *Anti-ageing, luxury skincare.* S: faint stone crackle to a breath.
+72. **Petal or butterfly becomes makeup** `+` It lands on the lips and turns to colour. *Lipstick, blush.* S: soft wings, one chime.
+73. **Ripple reveal** `+` Ripple in gold or water opens to model, then bottle. *Perfume.* S: deep drop, ring tone.
+74. **Fabric wipe** `+` Billowing cloth crosses the lens and hides each cut. *Sunscreen, fashion.* S: cloth pass on every transition.
+75. **Single graphic shape** `+` A red sun disc or arch behind the subject in a pale set. *Minimal skincare.* S: one drum or gong, very soft.
+76. **Forest table** `1` Product on moss or stone among real leaves and light rays. *Herbal, tea, Ayurveda.* S: forest air, bamboo flute.
+77. **Dusk to bottle** `+` Sunset figure, fabric, skin, then bottle silhouette fades last. *Perfume.* S: long strings, sea air, fades to the bottle's glass tone.
+78. **Ink in water** `1` Coloured cloud unfolds in clear liquid. *Perfume, dye, tea.* S: underwater hush, slow pad.
+79. **Notes as places** `+` Each scent note is one location: citrus grove, wood room, sea rock. *Fragrance, candles.* S: one ambience per note, same melody over all.
+80. **Backlit mist** `1` One spray crosses a dark frame, droplets glow. *Perfume, face mist, hair.* S: close fine spray, long silence.
+81. **Application to hero** `+` Brush or finger macro, result, then face with product. *Nails, lips, mascara.* S: soft brush, small cap click at the end.
+82. **Dew becomes pearl** `1` Water bead turns to a pearl or capsule. *Jewellery, serum.* S: drip that rings like glass.
+83. **Toss to camera** `+` Playful throw, product fills the lens, cut on contact. *Hair, youth beauty.* S: soft catch on the beat.
+84. **Glass factory** `1` Fruit enters clear tubes, flows, fills the bottle. *Vitamin serum, juice.* S: glass taps, flowing liquid, gentle machine rhythm.
+85. **Three quiet shots** `+` Skin, person in air, product with one line. Nothing else. *Dermatology, premium basics.* S: air, one breath, one note.
+
+#### Technology
+86. **Fly through the parts** `1` Product separates, camera passes between components, turns, it closes. *Phones, audio.* S: silence on the split, light mechanical ticks, solid lock at the end.
+87. **Shards assemble** `1` Glass or metal pieces lock into the device, screen lights. *Laptops, wearables.* S: precise clicks getting closer, one soft low lock.
+88. **Wireframe to real** `1` Light lines draw it, material fills in. *Cars, gadgets.* S: thin electronic trace, then weight.
+89. **Show the invisible** `+` Air, heat, sound or signal drawn as soft light through the real structure. *Cooling, hoods, filters.* S: airflow pitch follows the picture.
+90. **Dive into the mechanism** `1` Through the dial or lens into moving parts. *Watches, cameras.* S: ticking grows larger, then stops at the reveal.
+91. **Clear cutaway** `+` Solid shell turns transparent for one beat. *Earbuds, bottles, tools.* S: soft glass sweep and tiny motor tone.
+92. **Floating interface** `+` Glass cards tilt in space, one button press, one number counts up. *Apps, software.* S: rounded taps, rising three-note figure.
+93. **It leaves the screen** `1` Food, car or product comes out of a phone. *Delivery, shops.* S: thin phone sound becomes full and wide.
+94. **Speed metaphor** `+` Product line cut against jet, car or animal with the same angle. *Phones, shoes.* S: engine tone matched to the product's own hum.
+95. **Follow the light line** `1` One line of light runs through a dark place and draws the product or logo. *Cars, pens, drinks.* S: steady tone that resolves when the line closes.
+96. **Power-on** `1` Almost black, logo or indicator lights. *Laptops, appliances.* S: soft weighted click, warm hum.
+97. **Quiet device, quiet day** `+` Window, commute, work, night lamp. Product small and natural. *Earbuds, lamps.* S: city noise falls away when it is used, returns when removed.
+98. **One claim, one shot** `+` Each benefit is one action the eye can check, ending with one real number. *Appliances, power banks.* S: one clean cue per claim. Use only true, supplied claims.
+
+#### Fashion, shoes, jewellery
+99. **Laces to landing** `+` Lace macro, step into water, run, floating hero. *Sneakers.* S: tight lace pull, splash, footfalls in tempo.
+100. **Born from its material** `+` Drop, ripple, leather, stitch, edge, finished shoe. One colour throughout. *Leather goods.* S: thread pull, needle, low resolve.
+101. **Creature to garment** `+` Feather, swan, wings, down jacket. *Outerwear, fabric.* S: feather-soft air, wing beat, zip.
+102. **Only the product has colour** `+` Black and white world, coloured shoe. *Sport, fashion.* S: thin dry sound, full bass when product is in frame.
+103. **Wet-street walk** `+` Night reflections, low tracking on steps. *Sneakers, coats.* S: steps, distant traffic, deep slow bass.
+104. **Linen unboxing** `+` Box on cream linen, lid lifts, tissue, macro, on foot, back on box. *Shoes, gifts.* S: cardboard slide, tissue, no voice, soft piano.
+105. **Place, body, fabric** `+` Location, water, step, sun, face, fabric macro with name on it. *Summer fashion.* S: pool water, warm guitar.
+106. **Sliver of light** `+` Half a face, half a product, rest black. *Bags, watches, cologne.* S: heartbeat-slow low pulse.
+107. **Sparkle in order** `1` A small light walks along each stone or facet. *Jewellery.* S: very quiet glass notes, never glittery noise.
+108. **Shape rhyme** `+` Round window, eye, cup, dial, logo: same shape, same place. *Watches, lenses, cosmetics.* S: same note on every match.
+109. **Into the bag** `1` Slow turn, flap opens, camera enters the lining. Supply interior photos. *Bags, cases.* S: clasp click, leather, hush inside.
+
+#### Story and concept
+110. **Temperature turn** `+` Cold blue problem, product, warm gold life. Exactly one turn. *Tea, food, wellness.* S: muffled and narrow becomes open and wide.
+111. **The clean wave** `1` One spray and a clean band travels across the dirt. *Cleaning, repair, paint.* S: spray, smooth sweep, bright quiet room.
+112. **One drop saves the world** `+` Dead stadium, garden or city revives from a drop, then product. *Skincare, drinks, seasonal events.* S: empty wind to life, stop, product note.
+113. **World folds into product** `1` City, fire or landscape collapses into the object. *Pens, perfume, cars.* S: everything sucks to silence, one tap.
+114. **Heritage relay** `+` Maker's bench, first user, great moment, today. *Watches, family brands.* S: tool sounds, one theme growing. True history only.
+115. **Duel or dance** `+` A matador, dancer or tide stands for the feeling, product closes it. *Spirits, fragrance.* S: steps and cloth as rhythm.
+116. **Giant product in the world** `1` Bottle as building, tub in a tiny town, can as a house. *Outdoor-style ads, launches.* S: huge low resonance, small human sounds.
+117. **Poster comes alive** `1` Flat poster begins to move, cream spills out of its frame. *Beauty, events.* S: paper stillness, then real liquid.
+118. **Pop-up book** `1` Paper city unfolds and builds the product. *Stationery, gifts, festivals.* S: paper folds in tempo.
+119. **Handwritten café** `1` Painted scene, notes write themselves around the drink. *Cafés, tea.* S: pencil, soft jazz trio.
+120. **One day, one product** `+` Dawn, work, dusk, night. Same product, same frame position. *Bottles, bags.* S: one melody, changing air.
+121. **Refrain shot** `+` Return to the same emblem image between scenes. *Brand films.* S: same two notes each return.
+122. **Bookend** `+` First and last frame match, but now lit, full or finished. *Anything.* S: opening sound returns softer.
+123. **Straight-face absurd** `+` Impossible claim played seriously in a beautiful room. *Pet, snacks, novelty.* S: dry room, long pause, no comedy sounds.
+124. **Shared table** `+` Macro, hands, generations together, pack in the middle. *Family food, tea, festivals.* S: cups, low laughter, acoustic warmth.
+125. **Four chapters** `+` Origin, craft, moment, brand card in one look. *15 s and longer.* S: one theme, four textures.
+126. **Product's own view** `1` Camera is the ice cube, the bottle or the shelf looking out. *Drinks, storage.* S: heard from inside, muffled then clear.
+127. **It spreads** `+` One person uses it, the street joins, freeze on product. *Audio, drinks.* S: headphone-thin music becomes full street sound.
+
+#### Words, logo and endings
+128. **Word per beat** `+` One short word with one product pose, then the full line. *Watches, sport.* S: dry beat, stop on the last word.
+129. **Copy beside the product** `1` Product on one third, two short lines fade in on the empty side. *Every clean ending.* S: held note, no extra effect on the text.
+130. **Letters you can touch** `1` Giant 3D letters or the brand spelled in the product itself. 1 to 5 letters. *Snacks, launches.* S: pieces landing in tempo.
+131. **Particles to logo** `1` Dust, sparks or liquid gather into metal. Best from a logo image as last frame. *Stings.* S: gathering air, one lock tone.
+132. **Paper tear to line** `1` Bright scene tears away to a quiet cream card. *Sport, lifestyle.* S: real paper rip, then nothing.
+133. **Shape to logo** `+` Moon, wheel or cup matches the round mark. *Round logos.* S: one note held across the cut.
+134. **Pure texture** `+` No music. Close hands, wrap, pour, snap. *Chocolate, soap, stationery.* S: everything close, dry and unhurried.
+135. **Doodled sounds** `+` White hand-drawn words such as "pop" over real unboxing. *Playful snacks.* S: real sound exactly with each word.
+136. **Cut to a new material** `1` A blade passes and the same shape is now glass, wood or cake. *Teasers, loops.* S: each cut sounds like its material.
+
+---
+
+## Strategies 137 to 228
+
+More ideas, continuing `strategies-14-to-136.md` (14 to 136). They come from the best graded videos of the later study.
+Same format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts.
+Most need no person. Combine at most one opening, one middle and one ending. None has been test-run in Google Flow yet.
+
+#### Openings and reveals
+
+137. **From behind something near** `1` Camera slides out from behind a curtain, chair or leaf and finds the product. *Furniture, spa, perfume.* S: room tone opens up as the view clears.
+138. **The door is the curtain** `+` Fridge, lift, cupboard or gift box opens and its own light shows the product. *Drinks, food, fashion.* S: real latch, seal or slide, then quiet.
+139. **Through the gap** `+` Product seen only through a narrow opening that is closing or opening. *Cars, watches, launches.* S: thin muffled sound that widens.
+140. **Line of light, then full light** `1` A thin seam of light draws a box or doorway, walls part, product stands lit. *Cars, devices, shoes.* S: one rising tone, soft low note at full light.
+141. **Long calm, short burst** `1` Nothing moves for half the clip, then the cap pops or fruit bursts, then calm. *Drinks, snacks.* S: near silence, one pop, fizz tail.
+142. **Dark, light, closer** `1` Black frame, one light wakes on the product, slow push to the end. *Shoes, tech, bottles.* S: soft swell, no hit.
+143. **Angle hides, angle reveals** `+` Shoot the product from an angle where it cannot be recognised, then stand it upright or turn to front. *Shoes, tools, packs.* S: small mystery note, solid placement sound.
+144. **It stands itself up** `1` Product lies flat, rises, opens or extends by itself, then holds. *Luggage, folding goods, laptops, lamps.* S: real hinge, click, stop.
+
+#### Studio hero
+
+145. **Three truths** `+` Three locked shots: whole shape, thin profile, material macro. *Almost anything.* S: one tone per truth, forming a chord.
+146. **The pack is a window** `+` The outline of the bottle or box becomes a frame and each scene plays inside it. *Drinks, food, travel.* S: one bed, each world adds one sound.
+147. **Fill the space** `1` Start with a clearly empty place in a set, then the product slides into it. *Bowls, packs, cosmetics.* S: slide and stop.
+148. **Only the light acts** `1` Product and camera locked while the light moves through a day or changes colour once. *Glass, home, watches.* S: slow air change, one note per state.
+149. **Edge to full** `+` Black with one edge light, second edge, then full front light on the pack. *Dark bottles, tech, cologne.* S: low pulse, resolve on the label.
+150. **Edge, shape, name, detail** `+` Rim-lit contour, half shape, huge crop of the name, cap or stitch, then whole. *Beer, spirits, tools.* S: dry close touches, sparse bass.
+151. **Pictures thrown on it** `1` A place or pattern is projected onto the product in a dark studio, then goes off. *Cars, white packs, sneakers.* S: projector hum, sudden quiet.
+152. **World from its own shape** `+` The cap, handle or logo shape becomes the sea, hills or building around it. *Fragrance, design objects.* S: place sound that shrinks to the glass.
+153. **Pattern, one change** `1` A tidy repeated pattern from above, then one piece moves, opens or changes colour. *Sweets, eggs, cosmetics, tablets.* S: steady ticks, one different.
+154. **Grid, turn, ring** `1` The whole range in a grid, all turn together, then form a circle around the hero. *Flavours, shades.* S: soft unison clicks.
+155. **Swap in place** `+` Same frame, light and size; only the flavour, colour or dial changes on each cut. *Ranges, watches, phone cases.* S: same sound at a new pitch each time.
+156. **One finished, one being made** `1` A finished drink or dish stands beside the one being built, so the goal is always visible. *Recipes, drinks.* S: kitchen sounds only.
+157. **Over the top into colour** `1` Camera climbs over the can or lid until its colour fills the frame, which becomes the end card. *Cans, tins, boxes.* S: air pass, one clean note.
+158. **It rests on its own sole** `1` One part of the product supports the other and shows two sides at once: shoe on its upturned sole, lid against jar. *Shoes, jars.* S: one contact sound.
+
+#### Food and drink
+
+159. **One bowl, new act** `+` Same vessel and nearly the same angle, one new ingredient or action per shot. Best base for 25 to 60 s. *Salads, desserts, noodles, drinks.* S: each act has its own sound.
+160. **Empty to feast** `1` Bare table from above, items slide in one by one until it is full. *Restaurants, ranges, festivals.* S: plates landing in tempo.
+161. **Falling thread** `1` Tall frame, two thirds empty, a thin line of honey, caramel or oil falls to the food at the bottom. *Honey, syrup, sauces, 9:16.* S: near silence, soft landing.
+162. **Ride the liquid** `1` Camera follows the oil down: spoon, thread, jar. *Oils, syrup, serum.* S: one falling tone.
+163. **Hold it to the light** `+` A thin slice of fruit, fish or meat lifted in front of a light so it glows. *Fresh food, jams, soap.* S: thin wet knife, quiet.
+164. **Not what it seems** `1` A knife cuts an ordinary object and the inside is the product. One surprise, plain set. *Cakes, sweets, novelty.* S: exact cut, small pause.
+165. **Tilted jar** `1` Jar lies at an angle so the lens sees in while the contents fall or fill. *Cereal, spice, nuts, tea.* S: dry pouring from close.
+166. **Hands leave** `1` A hand places the last leaf, crumb or spoon and goes out of frame. Stillness is the ending. *Fine food, bakery.* S: one tiny touch, room tone.
+167. **Milk clouds** `1` Milk or cream falls into a dark clear drink, slow clouds, light from behind, no camera move. *Coffee, tea.* S: soft pour, hush.
+168. **Tiny event** `1` A stack or bottle in stillness and one small act: candle lit, sugar falls, ribbon pulled. *Gifts, cakes, festivals.* S: that one act.
+169. **Take one away** `1` A full tray or grid, a hand takes a piece, the gap stays. *Snacks, bath, packs of many.* S: paper or glass lift.
+170. **Heat, cut, toss, glaze, plate, bite** `+` The full appetite chain in close shots of about half a second, same warm light in all. *Hot food.* S: each action on the beat.
+171. **Wipe to ready** `1` Water is poured, a card or cloth in the brand colour crosses the frame, the food is done. *Instant food, cleaning.* S: swish, steam.
+
+#### Beauty, home and proof
+
+172. **Soaks in** `1` One drop lands on towel, skin or wood and disappears. The benefit in one shot. *Towels, oils, balm.* S: soft drop, nothing after.
+173. **Filled in one take** `1` Empty jar turns, cream fills it in one swirl, lid settles. *Cream, balm, food tubs.* S: thick low swirl, gentle lid.
+174. **Sun through the bottle** `1` Clear oil or perfume in hard sun, its coloured shadow moves slowly on the wall. *Oil, perfume, juice.* S: warm air, one insect or leaf sound.
+175. **Same liquid, same curve** `+` Oil thread cuts to hair, silk or metal with the same colour and curve in the same place. *Hair, fabric, chocolate.* S: one sound continues over the cut.
+176. **Hand swap** `1` An orange, flower or leaf in a hand becomes the bottle in the same hand, at the closest point. *Juice, soap, scent.* S: small rub, soft tone.
+177. **Flower on water** `1` A flower lands in a bowl of still water, rings settle, product beside it. *Gentle skincare, tea.* S: tiny touch, long tail.
+178. **Same tripod, later** `+` Before and after from exactly the same place, light and size. *Cleaning, repair, plants, storage.* S: dull room, then open air. Real results only.
+179. **Still point of the change** `1` The box stays in the same place while the room or shop builds around it. The coloured item lands last. *Furniture, gifts, shops.* S: landings in order, last one softest.
+180. **Down where it works** `1` Camera at floor, sink or shelf level, at the height of the product's job. *Vacuums, rugs, tyres, cleaners.* S: the real motor or wheel, close.
+
+#### Fashion, story and long films
+
+181. **One step, many places** `+` The same footstep or skirt turn continues while the place changes on each cut. *Shoes, dresses, bags.* S: steps never miss the beat.
+182. **People and product share one material** `+` Gold dust, ink or clay forms the person, then the product, then both. *Jewellery, watches, fragrance.* S: fine grain sound, one low chord.
+183. **One thing planted everywhere** `+` One colour, number or small shape hides in every scene and is explained by the pack at the end. *Delivery, offers, long films.* S: two notes each time it appears.
+184. **Serious tension, small answer** `+` Filmed like a thriller, the reveal at about 70% is a simple useful product. *Kitchen goods, home, snacks.* S: ticking, stop, one ordinary sound.
+
+#### Still product, clever world
+
+185. **Still product, moving world** `1` The product is locked in place while snow, water, cloth or shadows move past it. Safest lively shot. *Cars, jewellery, bottles, shoes.* S: the weather or water, close and soft.
+186. **Miniature crew** `1` Tiny workers polish, climb or build around the full-size product, which never moves. *Watches, cakes, shoes, tools.* S: tiny tools, one large soft thud.
+187. **Wrong place** `+` The product does its ordinary job somewhere it should not be: space, a museum, the sea bed. Hand only. *Tools, snacks, phones.* S: the place first, then the ordinary click.
+188. **Wrong container** `1` A familiar box, shell, egg or ring case opens and the product is inside. *Earbuds, sweets, perfume.* S: the container's real sound, short pause.
+189. **Written in its own material** `1` One shape or word of one to four letters forms in cocoa, crumbs, foam or thread. Add exact prices in the edit. *Food, beauty, craft.* S: grains landing, one brush.
+190. **The claim is an obstacle** `+` The problem stands in the way as a real thing, and the benefit removes it. Only claims that are true. *Storage, cleaning, delivery.* S: pressure, release, open air.
+191. **Material becomes product** `1` Same frame: sand, metal, leather or fruit first, the finished product last, in the same place and size. *Watches, shoes, juice.* S: raw texture, one clean set-down.
+192. **Follow the cause** `1` Camera travels with smoke, steam or air until it reaches the product that acts on it. *Hoods, fans, purifiers, ovens.* S: air pulled in, then quiet.
+193. **Hidden shape, whole last** `+` Macros of texture, pour and bite; the full shape is shown only in the final top view. *Cakes, pancakes, shoes, bags.* S: wet close sounds, one low note on the whole.
+194. **Signature ending** `+` Every film in a series closes on the same angle, light and sound, whatever came before. *Any brand making several films.* S: the same two notes every time.
+
+**One set, many films.** Light one set, keep the camera locked, then change only the flavour, colour or benefit. Combine 155 with 194 and one approved still gives a month of posts.
+
+#### One event, one payoff
+
+From a written study of 37 Instagram reels, supplied by the user. Learn the structure, never copy the film.
+
+195. **Drawn outline fills** `1` A pencil or sand outline of the bottle fills with its own liquid and turns into real glass. The shape is known early, so the late reveal works. *Juice, perfume, serum.* S: pencil scratch, thick pour, one glass note.
+196. **Nature hides the change** `1` A wave, cloth, fog or falling petals cross the frame; the real product is there when they leave. *Sun care, spa, fragrance.* S: one long wash, then calm.
+197. **Matching case, one opening** `1` A shell, fruit or flower that shares the pack's colour opens once and frames the product. Gloved hands or none. *Beauty, jewellery, cream.* S: small seam crack, quiet hinge, soft tone.
+198. **The machine makes it** `+` Fruit or a chosen flavour goes in, one button, lever or light ring works, the product comes out. The brand sits on the machine from the start. *Ranges, lip colour, snacks.* S: button, hum, drawer, small landing.
+199. **Torn strip range** `+` Pack stays centred, a torn paper band across the scene shows its flavour texture. Only the band and the shade change. Keep the band off the label. *Lip tint, tea, sweets.* S: one paper rip per shade.
+200. **Four textures behind** `+` One still bottle in front, four quiet moving textures behind, then all clear to one hero. Lay the panels in an editor. *Subtle scent, linen, skincare.* S: cloth, water, spray, one soft note.
+201. **Dessert pedestal** `1` Pancakes or cream stack up, the product lands on top, one thick pour runs beside it. *Sweet scents, gloss, syrup.* S: soft landings, low pour, stop.
+202. **Tailor's order** `+` Whole garment on an invisible form, logo stitch, button, seam, collar, cuff, back, whole again. Needs a back photo. *Shirts, jackets, bags.* S: cloth brush, dry tick on each cut.
+203. **Flavour chapters** `+` Bare product, topping, bite, pack. Repeat shorter for each flavour, then all packs together on the same brand colour. *Ice cream, bars, drinks.* S: same rhythm, new texture each time.
+204. **Melt and take** `1` Product stands inside clear ice, water runs down, the ice thins, a hand lifts it out to the lens. *Lip care, drinks, summer launches.* S: small ice cracks, water, wet lift.
+205. **Same drop, new skin** `+` A drop runs down a fruit or leaf; on the cut the same drop runs down the bottle. Match place, size and light. *Fragrance, juice, serum.* S: one drop sound carried over the cut.
+206. **Dispense, texture, use, pack** `+` A bead at the nozzle, a spatula swipe, one touch on skin, then the pack in the same colour world. *Cream, balm, gloss.* S: tiny press, thick glide, soft set-down.
+207. **Planted, grown, opened** `+` Seed, water, stem, bud, bloom, and the product inside. Plant pot already in the pack colour. *Botanical scent, tea, skincare.* S: soil, water, slow swell, one clear note.
+
+**Make the change with two stills.** For 195, 196, 197, 204 and 207, make the start and end pictures first with the same camera, set and light.
+Use them as first and last frame, one change per clip, and keep 2 s of the end picture still. Google announced start and end frames for Omni in
+August 2026, but its feature table names them only for Veo 3.1 Lite, so check the prompt box. If your model has no end frame, cut to the
+finished still while the wave, pour or petals cover the frame. Leave the label out of the change and show it only on the real product picture.
+
+#### Real world, ritual and hidden parts
+
+From a second written study of 167 portfolio films, supplied by the user. We read it; we did not watch the films. The mark says what its author saw:
+`m` a few moving moments, `s` one still picture, `i` a title or description only. Sound lines are directions; the author watched muted. Learn the idea, never copy the film.
+
+208. **Prize machine** `+` Pack sits behind glass as the prize: coin drops, claw or coil moves, pack lands in the tray, label up. *Gift boxes, sweets, launches.* `m` S: coin, small motor, one soft drop.
+209. **Museum piece** `1` An everyday pack in a glass case, quiet stone hall, daylight from above, slow push. *Everyday products that want respect.* `s` S: large quiet room, one far footstep, low note.
+210. **Laser vault** `1` Pack under a glass dome in a dark room, thin red lines cross it and switch off one by one. *Limited editions, jewellery.* `s` S: low hum, a click for each line, air as the dome lifts.
+211. **Impossible size, ordinary camera** `1` Giant pack in a real street or on a truck, filmed like a phone clip: level horizon, true shadow, something passing in front. *Launches, city shops.* `s` S: plain street sound only, no music until the end.
+212. **It pours out** `1` Lift, bus doors or a car boot opens and packs slide out by weight, then one stops upright facing the lens. *Offers, gift season.* `s` S: door, cardboard tumbling, one last tap.
+213. **Colour takes the street** `+` Grey street; bench, awning, flowers and door turn to the pack colour one at a time, pack last. *Strong brand colour.* `m` S: one soft note per object, chord on the pack.
+214. **Treated like a champion** `+` A quick expert crew serves the product as if it were a racing car or a star: gloved hands, tools, done. *Skincare kits, shoes, tools.* `m` S: exact clicks in tempo, sudden quiet.
+215. **No gravity** `1` The product and its small parts hang still in a pale cabin, turning a few degrees, one light. *Light, soft or airy products.* `m` S: hollow quiet, slow breath of air, tiny touches.
+216. **Benefit you can break** `+` The feeling becomes an object: a cooling pillow set in clear ice, one tap, it cracks, the pillow is out and dry. *Cooling, protection, freshness.* `s` S: ice tap, clean crack, soft fabric. The benefit must be true.
+217. **Inside is a landscape** `+` Camera runs low over coils, fibres or foam as if they were hills, then rises to the finished surface. *Mattresses, filters, fabric.* `m` S: elastic low tones, then soft cloth.
+218. **Layers lift, layers land** `1` Product opens into clean floating layers in the right order, short pause, closes from bottom to top. *Mattresses, cables, soles, panels.* `s` S: one soft landing per layer. Draw only parts the maker confirms.
+219. **Dull thing, sculpture first** `+` Tape, wire or hose fills the frame as a slow glossy spiral, then pull back to the normal roll. *Hardware, packaging, cables.* `s` S: stretch and slide, plain set-down.
+220. **The room is the proof** `1` Lamp, blind or paint is judged by what it does: dark room, switch, light follows the wall line, product seen last. *Lights, switches, curtains, paint.* `s` S: switch click, room tone warms.
+221. **One room, two jobs** `+` Same tripod: wall panel, then the table folds out, then dinner on it. *Folding and space-saving goods.* `s` S: hinge, latch, cup on wood.
+222. **Known object beside it** `1` Put something everyone knows next to the new device, then let them work together. *New gadgets, small tools.* `s` S: the known object's sound, then the device's click.
+223. **Path through the parts** `1` A ribbon or shelf line leads the eye past every attachment to the main tool. *Kits with accessories.* `s` S: one small snap per part.
+224. **Print meets the real thing** `+` The rose on the shirt cuts to a real rose in the same place and size, then the whole garment. *Printed clothes, patterned packs, ceramics.* `s` S: cloth, stem, one plucked note.
+225. **Nature as the stand** `1` Ring on a lily petal, bottle on a leaf, earrings on folded paper of one colour. One support, much empty space. *Jewellery, small luxury.* `m` S: near silence, one small bright touch.
+226. **Old hands, new bottle** `+` Ritual first: clay jug, warm oil or flower water, brass bowl, petals. The modern bottle then stands in the same place and light. *Perfume, spa oil, tea, incense.* `s` S: clay on wood, slow pour, one bell, quiet. Show only the maker's real ingredients.
+227. **Warm burst, cool pack** `+` Ingredient explodes in its own warm colour; the pack appears on the opposite cool colour, so it separates at once. *Cheese, spice, snacks, powder.* `m` S: dry puff and grains, silence, solid landing.
+228. **Pixel to picture** `1` Start on a few glowing dots, pull back until they become the whole screen in a real place. *Displays, signs, LED shops.* `i` S: faint electric tick growing into the place.
+
+**Try first with one front photo:** 209, 215, 225, 226. **Need real drawings or inside photos:** 217, 218. **Need two stills, same camera:** 213, 220, 221, 224.
+**Easy to get wrong:** smiling cartoon packs. They read as a children's show and bend the label. Use them only for a playful brand.
+
+##### One-go example for 226: spa or perfume bottle (Omni, 10 s, 9:16)
+
+Not test-run yet.
+
+```
+10-second quiet luxury film, 9:16, 5 shots with clean cuts.
+@Bottle is the exact product: same glass, cap, colour and label whenever it appears, label upright and sharp. Use @Bottle only as reference; never show the reference photo itself.
+Look: one dark wood table, late window light from the left, near-black room behind. Palette: bronze, deep red, the bottle's own colour. Macro lens, shallow focus.
+[0-1.5s] Macro: a clay jug tips and a thin golden stream of oil begins to fall. Locked camera.
+[1.5-3.5s] The stream lands in a hammered brass bowl, slow rings spread, one dark red petal floats. Top view, locked.
+[3.5-5.5s] Close side view: two hands set the jug down beside the bowl and leave the frame. A thread of steam rises.
+[5.5-7.5s] Same table, same light: @Bottle stands where the jug stood, one narrow highlight travels up its glass edge. Very slow push-in.
+[7.5-10s] Front view, @Bottle centred, bowl soft behind it, petals still, almost no movement to the last frame.
+Music: 60 BPM, one bamboo flute phrase over a low warm pad, no drums, stops at 7 seconds.
+Sound effects: clay touching wood, thick slow pour from 0.5s, one drop at 3s, one small brass bell at 7.5s with a long tail. Close and natural.
+Ending: the bell fades into quiet room tone.
+No dialogue, no on-screen text, no faces, no extra bottles, nothing crosses the label.
+```
+
+### Quick picks
+
+| Need | Try |
+|---|---|
+| Safest with one front photo | 142, 147, 148, 149, 185 |
+| 9:16 with room for words | 161, 166, 168 |
+| A range of flavours or colours | 154, 155, 169, 199, 203 |
+| One magical reveal | 188, 195, 196, 197, 204 |
+| Glass, oil or perfume | 162, 167, 174, 195, 205 |
+| Something funny without a person | 144, 164, 184, 186, 188 |
+| Base for a 30 to 60 s film | 145, 159, 160, 183, 193, 198, 203 |
+| A dull product | 144, 178, 180, 184, 209, 219 |
+| Something hidden inside | 217, 218 |
+| Lights, tools, mattresses, furniture | 216 to 223 |
+| Sri Lankan or Ayurvedic ritual | 226 |
+| Social surprise with no person | 208, 211, 212, 213 |
+
+**Swaps and builds need stills first.** For 154, 155, 176, 178, 179 and 191, make both end pictures as stills in the same frame, then use them as first and last frame.
+Do not ask for the change in words only.

@@ -26,19 +26,36 @@ Then ask Claude something like:
 
 ## What is in the skill
 
-| Guide | What it does |
-|---|---|
-| [SKILL.md](ai-product-marketing/SKILL.md) | Principles, workflow, timing, sound, Google Flow steps, ready prompts |
-| [Production methods](ai-product-marketing/references/production-methods.md) | 16 ways to make the film, step by step, which suits which product, and how long it should be |
-| [Senior direction](ai-product-marketing/references/senior-direction.md) | Lens, angle, light, colour, effects, how AI moves products |
-| [Concept and continuity](ai-product-marketing/references/concept-and-continuity.md) | Testing ideas, connecting shots, planning every length |
-| [Material events](ai-product-marketing/references/material-events.md) | One-action films, keeping product and set the same, music or no music |
-| [Product rules and ranges](ai-product-marketing/references/product-rules-and-ranges.md) | What each product may do, when to reject a draft, sets of films, teasers |
-| [Long films](ai-product-marketing/references/long-films.md) | Joining short clips, beat plans, two complete films |
-| [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
-| [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
-| [Modes](ai-product-marketing/references/modes.md), [14 to 136](ai-product-marketing/references/strategy-library.md), [137 to 228](ai-product-marketing/references/strategies-137-on.md) | The ideas in full. 229 to 276 are in the audience, concept, material and product rules guides above |
-| [Prompt formulas](ai-product-marketing/references/prompt-formulas.md), [camera and motion](ai-product-marketing/references/camera-and-motion.md), [restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md), [campaigns](ai-product-marketing/references/spec-ad-workflow.md) | The working tools for writing and fixing prompts |
+[SKILL.md](ai-product-marketing/SKILL.md) holds the principles, workflow, timing, sound, Google Flow steps and ready prompts. It opens these guides when they are needed:
+
+| Step | Guide | What it does |
+|---|---|---|
+| **Decide** | [Production methods](ai-product-marketing/references/production-methods.md) | 16 ways to make the film, which suits which product, and how long it should be |
+| | [Concept and continuity](ai-product-marketing/references/concept-and-continuity.md) | Testing ideas, connecting shots, planning every length |
+| | [Modes](ai-product-marketing/references/modes.md) and [campaigns](ai-product-marketing/references/spec-ad-workflow.md) | 13 full ad structures, creative briefs |
+| **Direct** | [Senior direction](ai-product-marketing/references/senior-direction.md) | Lens, angle, light, colour, effects, how AI moves products |
+| | [Material events](ai-product-marketing/references/material-events.md) | One-action films, keeping product and set the same, music or no music |
+| | [Product rules and ranges](ai-product-marketing/references/product-rules-and-ranges.md) | What each product may do, when to reject a draft, sets of films, teasers |
+| | [Camera and motion](ai-product-marketing/references/camera-and-motion.md) | Words for camera, light and movement |
+| **Build** | [Prompt formulas](ai-product-marketing/references/prompt-formulas.md) | How to write the prompt and name each reference |
+| | [Long films](ai-product-marketing/references/long-films.md) | Joining short clips, beat plans, two complete films |
+| **Check and post** | [Restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md) | What to rule out, known faults, final checklist |
+| | [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
+| | [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
+
+### Where the 276 ideas are
+
+The [strategy index](docs/strategy-index.md) lists them all with the products they suit.
+
+| Numbers | Where they came from | File |
+|---|---|---|
+| 1 to 13 | Full ad structures | [modes](ai-product-marketing/references/modes.md) |
+| 14 to 136 | First video study | [strategies-14-to-136](ai-product-marketing/references/strategies-14-to-136.md) |
+| 137 to 228 | Later video study, written studies 1 and 2 | [strategies-137-to-228](ai-product-marketing/references/strategies-137-to-228.md) |
+| 229 to 240 | Viewer comments | [audience-feedback](ai-product-marketing/references/audience-feedback.md) |
+| 241 to 254 | Written study 3 | [concept-and-continuity](ai-product-marketing/references/concept-and-continuity.md) |
+| 255 to 263 | Written study 4 | [material-events](ai-product-marketing/references/material-events.md) |
+| 264 to 276 | Written study 5 | [product-rules-and-ranges](ai-product-marketing/references/product-rules-and-ranges.md) |
 
 ## What stands behind it
 
@@ -58,11 +75,24 @@ Then ask Claude something like:
 ## Folders
 
 ```
-ai-product-marketing/   the skill: SKILL.md and its guides
-docs/                   what we learned, strategy index, playbook
-download/               the skill as a zip, ready to upload
-research/               lessons, video lists, written studies, comments
-tools/                  rebuild and check scripts
+ai-product-marketing/        the skill
+  SKILL.md                   start here: principles, workflow, ready prompts
+  references/                15 guides, opened when needed
+docs/
+  what-we-learned.md         everything the study taught, in one read
+  strategy-index.md          all 276 ideas in one table (generated)
+  playbook.md                every guide in one page (generated)
+download/                    the skill as a zip, ready to upload (generated)
+research/
+  ad-videos/                 1,083 graded lessons and the raw notes
+  brand-videos/              4,297 brand films: findings, list, tags
+  written-studies/           six written studies, lessons and originals
+  production-methods/        sources behind the 16 methods
+  viewer-comments/           what about 1,770 comments say
+  social-platforms/          TikTok and Instagram rules and formats
+  study-log.md               every round, in order
+tools/                       rebuild and check scripts
+CHANGELOG.md                 what was added, and when
 ```
 
-**After changing a guide:** run `python3 tools/build.py`, then `python3 tools/check.py`. The first rebuilds the playbook, index, lessons and zip. The second checks links and numbering.
+**After changing a guide:** run `python3 tools/build.py`, then `python3 tools/check.py`. The first rebuilds the playbook, index, lessons and zip. The second checks links, numbering, counts and the zip. Do not edit generated files by hand.

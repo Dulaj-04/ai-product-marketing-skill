@@ -67,8 +67,8 @@ prompt.
 
 ### 2. Pick a mode
 Choose (or ask the user to choose between) a creative mode — see `references/modes.md` for
-the full catalog and selection guidance of modes 1 to 13, `references/strategy-library.md` for
-strategies 14 to 136 and `references/strategies-137-on.md` for 137 to 228. Offer the best two or three by name with one line each when the user wants options;
+the full catalog and selection guidance of modes 1 to 13, `references/strategies-14-to-136.md` for
+strategies 14 to 136 and `references/strategies-137-to-228.md` for 137 to 228. Offer the best two or three by name with one line each when the user wants options;
 otherwise pick one and write the prompt. Don't default to the same mode every time; match it
 to the product category and goal. Common defaults:
 - Physical product, want polish fast → **Studio Reveal + Macro + Context Shot**
@@ -310,23 +310,46 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 
 ## Reference files
 
+Read only the files relevant to the current task. Do not load all of them for a simple one-shot prompt request.
+
+### Decide: idea, method and length
+
 | File | Contents | Read when |
 |---|---|---|
 | `references/production-methods.md` | 16 ways to make the film with steps, which suits which product, how to choose the length, when to change method | "What is the best way to make this?"; any film of more than one clip; two failed takes with the same fault |
-| `references/senior-direction.md` | Lens, angle, light by material, colour and gradients, flow, how products behave on camera, what suits each product, judging a draft, how many videos stand behind each area | Any premium film; "make it look better"; reviewing a draft |
-| `references/long-films.md` | Films joined from short clips: beat plans, joins, colour and sound match, credits, quality gate, two complete films | Anything longer than one clip |
-| `references/strategy-library.md` | Strategies 14 to 136 by category | Choosing an idea |
-| `references/strategies-137-on.md` | Strategies 137 to 228 and quick picks | Choosing an idea, especially with no person |
-| `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
-| `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
 | `references/concept-and-continuity.md` | One-sentence idea, tests and scorecard for three ideas, visual worlds, shot handover sheet, choosing joins, planning several lengths, strategies 241 to 254 | Comparing ideas; shots do not connect; planning a set of versions |
-| `references/material-events.md` | One-event films, lock sheet for product and set, checks for effects, sound plans, sound by material, openings, smallest fix for each fault, strategies 255 to 263 | A touch, break or click could be the idea; clips do not match; choosing music or no music |
-| `references/product-rules-and-ranges.md` | Allowed moves for each product, feature to picture and sound, reject list and score, ranges, pairs, teasers, help for hard shapes, fitting sound to a clip, strategies 264 to 276 | The product has parts or states; a set of films; a teaser; judging a draft |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
-| `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
-| `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |
-| `references/negative-prompts-and-qa.md` | Categorized restriction blocks, known real-world failure modes, pre-publish QA checklist, common mistakes | Finishing any prompt; diagnosing a bad generation |
 | `references/spec-ad-workflow.md` | Creative brief template, reference-asset planning, 30-second ad structures, iteration workflow, spec-ad ethics/labeling | Building a full campaign concept or multi-beat 20-30s spot |
 
-Read only the files relevant to the current task — don't load all of them for a simple
-one-shot prompt request.
+### Direct: picture, movement and sound
+
+| File | Contents | Read when |
+|---|---|---|
+| `references/senior-direction.md` | Lens, angle, light by material, colour and gradients, flow, how products behave on camera, what suits each product, judging a draft, how many videos stand behind each area | Any premium film; "make it look better"; reviewing a draft |
+| `references/material-events.md` | One-event films, lock sheet for product and set, checks for effects, sound plans, sound by material, openings, smallest fix for each fault, strategies 255 to 263 | A touch, break or click could be the idea; clips do not match; choosing music or no music |
+| `references/product-rules-and-ranges.md` | Allowed moves for each product, feature to picture and sound, reject list and score, ranges, pairs, teasers, help for hard shapes, fitting sound to a clip, strategies 264 to 276 | The product has parts or states; a set of films; a teaser; judging a draft |
+| `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |
+
+### Write and build
+
+| File | Contents | Read when |
+|---|---|---|
+| `references/prompt-formulas.md` | Universal prompt skeleton, image-to-video formula, reference-role syntax, final-beat rule, parameter checklist (style/production-level/audio/duration/resolution) | Writing any prompt |
+| `references/long-films.md` | Films joined from short clips: beat plans, joins, colour and sound match, credits, quality gate, two complete films | Anything longer than one clip |
+
+### Check and publish
+
+| File | Contents | Read when |
+|---|---|---|
+| `references/negative-prompts-and-qa.md` | Categorized restriction blocks, known real-world failure modes, pre-publish QA checklist, common mistakes | Finishing any prompt; diagnosing a bad generation |
+| `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
+| `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
+
+### Find an idea
+
+| File | Contents | Read when |
+|---|---|---|
+| `references/strategies-14-to-136.md` | Strategies 14 to 136 by category | Choosing an idea |
+| `references/strategies-137-to-228.md` | Strategies 137 to 228 and quick picks | Choosing an idea, especially with no person |
+
+Strategies 229 to 240 are in `audience-feedback.md`, 241 to 254 in `concept-and-continuity.md`, 255 to 263 in `material-events.md` and 264 to 276 in `product-rules-and-ranges.md`.

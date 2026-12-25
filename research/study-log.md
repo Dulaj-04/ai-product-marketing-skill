@@ -12,6 +12,11 @@
 | Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `written-studies/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |
 | Reading | 103 product films and references, from a written study (Volume 4) supplied by the user | `written-studies/volume-4-lessons.md` | Text only, not counted as viewed. Its author sampled 2 in playback, had maker's descriptions for 71, 12 mixed records and 18 weak leads |
 | Reading | 150 product films and references, from a written study (Volume 5) supplied by the user | `written-studies/volume-5-lessons.md` | Text only, not counted as viewed. Its author sampled 4 in a player, had fuller written cases for 131, 9 mixed records and 6 weak leads |
+| Reading | No new films: a written study on joining clips (Volume 6) supplied by the user | `written-studies/volume-6-lessons.md` | Text only. 12 production cases, several from earlier volumes. No Flow test |
+| Reading | About 40 sources on how AI product films are made | `production-methods/findings.md` | Google's pages, makers' accounts and two research papers. No method tested |
+| Reading | About 1,770 viewer comments | `viewer-comments/findings.md` | Read as excerpts |
+
+The written studies come to 735 references, read and never counted as viewed.
 
 Rounds 3 to 5 add 4,679 newly viewed videos. Rounds 1 to 5 together come to about 5,900 viewed. The YouTube list was not compared
 with the others video by video, so a few may appear twice. No TikTok or Instagram posts were viewed.
