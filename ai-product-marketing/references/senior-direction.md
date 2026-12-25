@@ -348,6 +348,7 @@ many panels with no hero, recipes where the brand appears only at the end.
 | Fourth written study: 103 product films and references, supplied by the user | 103 read, 0 viewed | Text only. Its author sampled 2 in playback, had a maker's description for most, and marked 18 as weak leads. No sound heard |
 | Fifth written study: 150 product films and references, supplied by the user | 150 read, 0 viewed | Text only. Its author sampled 4 in a player and had written descriptions for most. 24 are AI or part AI; most of the rest are 3D work. No sound heard |
 | Sixth written study: building films from short clips, supplied by the user | 0 new, 0 viewed | Text only. 12 production cases, several from the earlier studies. No Flow test |
+| Seventh written study: finishing, claims and testing, supplied by the user | 0 new, 0 viewed | Text only. Written cases and one artificial compression test. No Flow test |
 | Production methods | About 40 sources read | Google's pages, makers' accounts and two research papers. No method was tested by us |
 | TikTok and Instagram posts viewed | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
 

@@ -40,6 +40,7 @@ Then ask Claude something like:
 | **Build** | [Prompt formulas](ai-product-marketing/references/prompt-formulas.md) | How to write the prompt and name each reference |
 | | [Long films](ai-product-marketing/references/long-films.md) | Joining short clips, beat plans, two complete films |
 | **Check and post** | [Restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md) | What to rule out, known faults, final checklist |
+| | [Finishing and testing](ai-product-marketing/references/finishing-and-testing.md) | True promises, real labels over a shot, colour, sound, export, comparing versions |
 | | [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
 | | [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
 
@@ -65,7 +66,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | Product-only brand films tagged for angle, place, light and device | 1,560 |
 | Clips checked from first to last frame for camera movement | 365 |
 | Graded lessons, one per video | 1,083 |
-| References read in six written studies, not viewed | 735 |
+| References read in seven written studies, not viewed | 735 |
 | Sources behind the 16 production methods, read and not tested | about 40 |
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
@@ -77,7 +78,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 ```
 ai-product-marketing/        the skill
   SKILL.md                   start here: principles, workflow, ready prompts
-  references/                15 guides, opened when needed
+  references/                16 guides, opened when needed
 docs/
   what-we-learned.md         everything the study taught, in one read
   strategy-index.md          all 276 ideas in one table (generated)
@@ -86,7 +87,7 @@ download/                    the skill as a zip, ready to upload (generated)
 research/
   ad-videos/                 1,083 graded lessons and the raw notes
   brand-videos/              4,297 brand films: findings, list, tags
-  written-studies/           six written studies, lessons and originals
+  written-studies/           seven written studies, lessons and originals
   production-methods/        sources behind the 16 methods
   viewer-comments/           what about 1,770 comments say
   social-platforms/          TikTok and Instagram rules and formats

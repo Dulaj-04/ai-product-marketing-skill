@@ -2,7 +2,7 @@
 
 Everything the study taught, in one read. Each part links to the full guide.
 
-**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [How to make it](#how-to-make-it) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [Ranges](#ranges-and-rejecting-drafts) · [By product](#by-product) · [Not known yet](#not-known-yet)
+**Contents:** [The big ones](#the-big-ones) · [Camera](#camera) · [Light](#light) · [Colour and design](#colour-and-design) · [Effects](#effects) · [AI movement](#how-ai-moves-a-product) · [Story and pace](#story-and-pace) · [Sound](#sound) · [How to make it](#how-to-make-it) · [Long films](#long-films) · [Social posts](#social-posts) · [Viewers](#what-viewers-say) · [People](#when-a-person-appears) · [Ranges](#ranges-and-rejecting-drafts) · [Finishing](#finishing-and-testing) · [By product](#by-product) · [Not known yet](#not-known-yet)
 
 ## The big ones
 
@@ -185,6 +185,19 @@ From 70 AI clips with hands or people.
 - A teaser hides one thing only.
 
 Full guide: [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md)
+
+## Finishing and testing
+
+From a written study and six pages we opened. Not tried on a Flow clip.
+
+- An AI clip is never proof. Every promise needs its own evidence, and a mood picture can promise something by accident.
+- Pick five marks on the product and check them in every clip.
+- A wrong label on a right shape can be covered with the real one. A wrong shape must be remade.
+- Keep the original clips and the project. Never export a posted film again.
+- Smooth dark backgrounds, small bright words and many drops suffer first in small files.
+- Ask fresh viewers "What was it for?", not "Does it look premium?".
+
+Full guide: [finishing-and-testing](../ai-product-marketing/references/finishing-and-testing.md)
 
 ## By product
 

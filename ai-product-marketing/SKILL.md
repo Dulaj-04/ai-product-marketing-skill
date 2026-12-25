@@ -87,6 +87,7 @@ to the product category and goal. Common defaults:
 - Choosing between ideas, or three or more shots to connect → also read `references/concept-and-continuity.md`
 - One break, pour, click or texture could carry the film, or product and set keep changing between clips → also read `references/material-events.md`
 - Moving parts, a range of flavours or colours, two products together, or a teaser → also read `references/product-rules-and-ranges.md`
+- The film promises a result, size or feature → also read section 1 of `references/finishing-and-testing.md`
 
 ### 3. Choose the length and the method
 Read `references/production-methods.md`. Unless the user fixed them, decide both yourself and give the reason in one line each.
@@ -121,6 +122,10 @@ Give the user a single, ready-to-paste prompt (or a short set of labeled variant
 brief is ambiguous — see proactivity guidance below). Note which platform/model it's tuned
 for if the user specified one. If the piece is multi-stage (e.g. product sheet → video), lay
 out each stage's prompt separately and explain the handoff between them.
+
+### 8. Finish and test
+When the clips exist, or the user asks about editing, a wrong label, colour, sound mix, export settings or comparing versions,
+use `references/finishing-and-testing.md`. Name the smallest repair first, and never offer an AI clip as proof of what the product does.
 
 ## When the brief is ambiguous
 
@@ -205,7 +210,7 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 **Prompt wording:** put audio last, as its own lines. `Music: …` `Sound effects: at 0s … at 3s …` `Ending: …` then `No dialogue. No crowd noise. No loud whooshes.`
 **One clip:** ask for music and effects together. **Several clips joined:** ask every clip for "sound effects and room tone only, no music", then lay one track over the whole edit, so music does not restart at each join.
 **Music source:** Google's Lyria can make an instrumental bed. Prompt it with length, tempo, instruments, "instrumental only", and section times that match the cut list.
-**Finish:** about -14 LUFS, peaks below -1 dBTP for social. Music about 8 to 12 dB under the hero sound. Listen on a phone and on earphones: if it disappears on the phone, the sound is all bass, so add close texture.
+**Finish:** about -14 LUFS with peaks below -1 dBTP is a starting point for online films. Use the platform's or client's number if there is one. Music about 8 to 12 dB under the hero sound. Listen on a phone and on earphones: if it disappears on the phone, the sound is all bass, so add close texture.
 
 ## Google Flow workflow (checked Dec 2026, re-check limits in the prompt box)
 
@@ -342,6 +347,7 @@ Read only the files relevant to the current task. Do not load all of them for a 
 | File | Contents | Read when |
 |---|---|---|
 | `references/negative-prompts-and-qa.md` | Categorized restriction blocks, known real-world failure modes, pre-publish QA checklist, common mistakes | Finishing any prompt; diagnosing a bad generation |
+| `references/finishing-and-testing.md` | What must be true, repair or remake, real label over a shot, colour order, sound tracks, export, viewer questions, fair comparisons | The clips are made; the film makes a promise; exporting, or testing versions |
 | `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
 | `references/social-versions.md` | TikTok, Instagram and Shorts versions, covers, captions, tests, AI labels, creator-style ads | The film will be posted, or a person appears |
 

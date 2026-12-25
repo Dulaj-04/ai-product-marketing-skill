@@ -13,6 +13,7 @@
 | Reading | 103 product films and references, from a written study (Volume 4) supplied by the user | `written-studies/volume-4-lessons.md` | Text only, not counted as viewed. Its author sampled 2 in playback, had maker's descriptions for 71, 12 mixed records and 18 weak leads |
 | Reading | 150 product films and references, from a written study (Volume 5) supplied by the user | `written-studies/volume-5-lessons.md` | Text only, not counted as viewed. Its author sampled 4 in a player, had fuller written cases for 131, 9 mixed records and 6 weak leads |
 | Reading | No new films: a written study on joining clips (Volume 6) supplied by the user | `written-studies/volume-6-lessons.md` | Text only. 12 production cases, several from earlier volumes. No Flow test |
+| Reading | No new films: a written study on finishing and testing (Volume 7) supplied by the user | `written-studies/volume-7-lessons.md` | Text only. Written cases and one artificial compression test. No Flow test |
 | Reading | About 40 sources on how AI product films are made | `production-methods/findings.md` | Google's pages, makers' accounts and two research papers. No method tested |
 | Reading | About 1,770 viewer comments | `viewer-comments/findings.md` | Read as excerpts |
 

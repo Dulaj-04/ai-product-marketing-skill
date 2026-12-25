@@ -4,6 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 24 and 25 December 2026
 
+- **Written study 7.** Finishing and testing guide: true promises, real labels over a shot, colour, sound, export and fair comparisons. No new strategies.
 - **Structure refreshed.** Guides grouped by step, strategy files named by their numbers, this page added, automatic checks for counts and missing guides.
 - **Production methods.** 16 ways to make a film, a method chooser and a length chooser, from about 40 sources. No fixed length any more.
 - **Written study 6.** How to join clips and keep frames continuous. No new strategies.

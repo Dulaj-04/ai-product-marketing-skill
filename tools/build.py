@@ -20,7 +20,7 @@ PLAYBOOK_FILES = [
     "production-methods", "concept-and-continuity", "modes", "spec-ad-workflow",
     "senior-direction", "material-events", "product-rules-and-ranges", "camera-and-motion",
     "prompt-formulas", "long-films",
-    "negative-prompts-and-qa", "audience-feedback", "social-versions",
+    "negative-prompts-and-qa", "finishing-and-testing", "audience-feedback", "social-versions",
     "strategies-14-to-136", "strategies-137-to-228",
 ]
 CATEGORIES = {
