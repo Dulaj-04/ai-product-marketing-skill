@@ -119,7 +119,7 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 |---|---|
 | Dark luxury (chocolate, whisky, perfume) | slow 60 BPM, low cello and soft sub pulse, sparse felt piano, wide room |
 | Spa and skincare | 60 to 70 BPM, warm pads, soft bowls or harp, water room tone, no drums |
-| Sri Lankan or Ayurvedic heritage | soft bamboo flute phrase, hand-drum pulse kept low, temple-like bell once at the end, modern warm pad under it |
+| Sri Lankan or Ayurvedic heritage | the product's own sounds first (rain on tile, brass bowl, pestle), one soft bamboo flute phrase, modern warm pad under it. No temple drums, bells or chanting |
 | Modern tech | 100 BPM minimal electronic pulse, dry clicks, clean sub, no melody until the hero |
 | Fashion | 95 to 110 BPM deep bass groove, dry snaps, one repeating motif |
 | Fresh drinks | 120 BPM light percussion, plucked bass, fizz and ice as part of the rhythm |

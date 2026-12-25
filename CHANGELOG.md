@@ -2,6 +2,11 @@
 
 Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study log](research/study-log.md).
 
+## 26 December 2026
+
+- **Sri Lankan product films, a second skill.** Its own folder and zip. 10 guides, 72 Sri Lankan ideas, plans for 17 kinds of product and seven complete films. Built from 1,434 Sri Lankan and 155 other Asian films seen as stills, buyer reports, advertising rules and culture sources.
+- **General skill.** Points to the Sri Lankan skill, and no longer suggests a temple-like bell for heritage films.
+
 ## 24 and 25 December 2026
 
 - **Written study 7.** Finishing and testing guide: true promises, real labels over a shot, colour, sound, export and fair comparisons. No new strategies.
@@ -19,5 +24,6 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
+- Sri Lankan skill: add the TikTok, Instagram, Facebook, comment and shop reports, test the seven films, and have a Sinhala and a Tamil reader check it.
 - Test prompts and methods in Google Flow, then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

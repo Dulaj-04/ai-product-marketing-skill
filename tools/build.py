@@ -1,4 +1,4 @@
-"""Rebuild the generated files: graded lessons, playbook, strategy index and the skill zip.
+"""Rebuild the generated files: graded lessons, playbooks, strategy index and the skill zips.
 
 Run from anywhere: python3 tools/build.py
 """
@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SKILL = ROOT / "ai-product-marketing"
 REFS = SKILL / "references"
 VIDEOS = ROOT / "research" / "ad-videos"
+LOCAL_SKILL = ROOT / "sri-lanka-product-films"
 
 STRATEGY_FILES = [
     "strategies-14-to-136", "strategies-137-to-228", "audience-feedback", "concept-and-continuity", "material-events",
@@ -22,6 +23,10 @@ PLAYBOOK_FILES = [
     "prompt-formulas", "long-films",
     "negative-prompts-and-qa", "finishing-and-testing", "audience-feedback", "social-versions",
     "strategies-14-to-136", "strategies-137-to-228",
+]
+LOCAL_FILES = [
+    "product-plans", "premium-look", "prompts-and-examples", "ideas", "brands-and-buyers",
+    "seasons-and-rituals", "objects-food-crafts", "respect-and-offence", "rules-and-marks", "language-and-type",
 ]
 CATEGORIES = {
     "FOOD": "Food", "BEV": "Drinks", "BEAU": "Beauty and spa", "FRAG": "Fragrance",
@@ -59,6 +64,12 @@ PLAYBOOK_INTRO = """# AI product marketing playbook: the whole guide in one file
 
 A reading and pasting copy, built from the files in `ai-product-marketing/` by `tools/build.py`. Edit those files, not this one.
 File names mentioned below are parts of this playbook or files in that folder. Prompts have not been test-run in Google Flow.
+
+"""
+
+LOCAL_PLAYBOOK_INTRO = """# Sri Lankan product films: the playbook
+
+Every guide in the Sri Lankan skill on one page, for reading or pasting into another tool. Built by `tools/build.py` from `sri-lanka-product-films/`. To change anything, edit the guide and rebuild.
 
 """
 
@@ -119,6 +130,17 @@ def build_playbook():
     (ROOT / "docs" / "playbook.md").write_text(out)
 
 
+def build_local_playbook():
+    skill = (LOCAL_SKILL / "SKILL.md").read_text()
+    core = skill[skill.index("## What this skill believes"):skill.index("## Reference files")]
+    guides = [demote_headings((LOCAL_SKILL / "references" / f"{name}.md").read_text()).strip() for name in LOCAL_FILES]
+    titles = re.findall(r"(?m)^## (.+)$", core) + [guide.split("\n")[0].lstrip("# ") for guide in guides]
+    contents = "".join(f"- [{title}](#{slug(title)})\n" for title in titles)
+    out = LOCAL_PLAYBOOK_INTRO + "## Contents of this playbook\n\n" + contents + "\n" + core
+    out += "".join(f"\n---\n\n{guide}\n" for guide in guides)
+    (ROOT / "docs" / "sri-lanka-playbook.md").write_text(out)
+
+
 def read_strategies():
     """Return (number, name, one-shot or cuts, best for, file name), sorted by number."""
     found = []
@@ -151,12 +173,12 @@ def build_index():
     (ROOT / "docs" / "strategy-index.md").write_text(out)
 
 
-def build_zip():
-    """Write the uploadable skill with fixed dates, so an unchanged skill gives an unchanged zip."""
-    target = ROOT / "download" / "ai-product-marketing.zip"
+def build_zip(folder):
+    """Write one uploadable skill with fixed dates, so an unchanged skill gives an unchanged zip."""
+    target = ROOT / "download" / f"{folder.name}.zip"
     target.parent.mkdir(exist_ok=True)
     with zipfile.ZipFile(target, "w", zipfile.ZIP_DEFLATED) as archive:
-        for path in sorted(SKILL.rglob("*.md")):
+        for path in sorted(folder.rglob("*.md")):
             info = zipfile.ZipInfo(str(path.relative_to(ROOT)), (2026, 12, 25, 0, 0, 0))
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o644 << 16
@@ -166,6 +188,8 @@ def build_zip():
 if __name__ == "__main__":
     build_lessons()
     build_playbook()
+    build_local_playbook()
     build_index()
-    build_zip()
-    print("Built graded lessons, playbook, strategy index and zip.")
+    build_zip(SKILL)
+    build_zip(LOCAL_SKILL)
+    print("Built graded lessons, both playbooks, strategy index and both zips.")

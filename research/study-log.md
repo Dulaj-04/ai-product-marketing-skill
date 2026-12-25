@@ -457,3 +457,7 @@ Short notes, by video ID.
 ## Comment study, 25 December 2026
 
 No videos viewed. About 650 Reddit, 600 TikTok, 250 Bluesky and 270 Hacker News comments read as excerpts. Method and limits: `viewer-comments/findings.md`.
+
+## Sri Lankan market study, 24 to 26 December 2026
+
+4,102 YouTube uploads from local and Asian brand channels listed, 1,694 picked, 105 language or edit versions removed. 1,589 viewed as three stills each, without sound: 1,434 Sri Lankan (1,187 marketing a product or shop) and 155 other Asian. Tags are one reviewer's judgement. Buyer, law, culture and language facts were read, not viewed. TikTok, Instagram and Facebook posts viewed: 0. Findings: `sri-lanka/README.md`. These films are not part of the 5,900 counted above.

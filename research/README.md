@@ -10,6 +10,7 @@ The evidence behind the skill. For the short version, read [what we learned](../
 | [production-methods](production-methods/findings.md) | Where each production method comes from, how far to trust it, and research on length | About 40 sources read |
 | [viewer-comments](viewer-comments/findings.md) | What people say about AI product films | About 1,770 comments read |
 | [social-platforms](social-platforms/findings.md) | TikTok and Instagram rules, formats and habits, from published sources | 10 sources |
+| [sri-lanka](sri-lanka/README.md) | The Sri Lankan market: brand films with a full log, buyers, culture, law and language | 1,434 Sri Lankan and 155 other Asian films viewed as stills |
 | [study-log.md](study-log.md) | Every round, plus the first 291 videos one by one | About 5,900 videos viewed |
 
 ## How the counts work
