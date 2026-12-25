@@ -1,4 +1,4 @@
-# Strategies 137 to 207
+# Strategies 137 to 228
 
 More ideas, continuing `strategy-library.md` (14 to 136). They come from the best graded videos of the later study.
 Same format: what happens and how it is shot. *Best for.* S: sound. `1` = works as one shot, `+` = needs cuts.
@@ -105,6 +105,55 @@ Use them as first and last frame, one change per clip, and keep 2 s of the end p
 August 2026, but its feature table names them only for Veo 3.1 Lite, so check the prompt box. If your model has no end frame, cut to the
 finished still while the wave, pour or petals cover the frame. Leave the label out of the change and show it only on the real product picture.
 
+### Real world, ritual and hidden parts
+
+From a second written study of 167 portfolio films, supplied by the user. We read it; we did not watch the films. The mark says what its author saw:
+`m` a few moving moments, `s` one still picture, `i` a title or description only. Sound lines are directions; the author watched muted. Learn the idea, never copy the film.
+
+208. **Prize machine** `+` Pack sits behind glass as the prize: coin drops, claw or coil moves, pack lands in the tray, label up. *Gift boxes, sweets, launches.* `m` S: coin, small motor, one soft drop.
+209. **Museum piece** `1` An everyday pack in a glass case, quiet stone hall, daylight from above, slow push. *Everyday products that want respect.* `s` S: large quiet room, one far footstep, low note.
+210. **Laser vault** `1` Pack under a glass dome in a dark room, thin red lines cross it and switch off one by one. *Limited editions, jewellery.* `s` S: low hum, a click for each line, air as the dome lifts.
+211. **Impossible size, ordinary camera** `1` Giant pack in a real street or on a truck, filmed like a phone clip: level horizon, true shadow, something passing in front. *Launches, city shops.* `s` S: plain street sound only, no music until the end.
+212. **It pours out** `1` Lift, bus doors or a car boot opens and packs slide out by weight, then one stops upright facing the lens. *Offers, gift season.* `s` S: door, cardboard tumbling, one last tap.
+213. **Colour takes the street** `+` Grey street; bench, awning, flowers and door turn to the pack colour one at a time, pack last. *Strong brand colour.* `m` S: one soft note per object, chord on the pack.
+214. **Treated like a champion** `+` A quick expert crew serves the product as if it were a racing car or a star: gloved hands, tools, done. *Skincare kits, shoes, tools.* `m` S: exact clicks in tempo, sudden quiet.
+215. **No gravity** `1` The product and its small parts hang still in a pale cabin, turning a few degrees, one light. *Light, soft or airy products.* `m` S: hollow quiet, slow breath of air, tiny touches.
+216. **Benefit you can break** `+` The feeling becomes an object: a cooling pillow set in clear ice, one tap, it cracks, the pillow is out and dry. *Cooling, protection, freshness.* `s` S: ice tap, clean crack, soft fabric. The benefit must be true.
+217. **Inside is a landscape** `+` Camera runs low over coils, fibres or foam as if they were hills, then rises to the finished surface. *Mattresses, filters, fabric.* `m` S: elastic low tones, then soft cloth.
+218. **Layers lift, layers land** `1` Product opens into clean floating layers in the right order, short pause, closes from bottom to top. *Mattresses, cables, soles, panels.* `s` S: one soft landing per layer. Draw only parts the maker confirms.
+219. **Dull thing, sculpture first** `+` Tape, wire or hose fills the frame as a slow glossy spiral, then pull back to the normal roll. *Hardware, packaging, cables.* `s` S: stretch and slide, plain set-down.
+220. **The room is the proof** `1` Lamp, blind or paint is judged by what it does: dark room, switch, light follows the wall line, product seen last. *Lights, switches, curtains, paint.* `s` S: switch click, room tone warms.
+221. **One room, two jobs** `+` Same tripod: wall panel, then the table folds out, then dinner on it. *Folding and space-saving goods.* `s` S: hinge, latch, cup on wood.
+222. **Known object beside it** `1` Put something everyone knows next to the new device, then let them work together. *New gadgets, small tools.* `s` S: the known object's sound, then the device's click.
+223. **Path through the parts** `1` A ribbon or shelf line leads the eye past every attachment to the main tool. *Kits with accessories.* `s` S: one small snap per part.
+224. **Print meets the real thing** `+` The rose on the shirt cuts to a real rose in the same place and size, then the whole garment. *Printed clothes, patterned packs, ceramics.* `s` S: cloth, stem, one plucked note.
+225. **Nature as the stand** `1` Ring on a lily petal, bottle on a leaf, earrings on folded paper of one colour. One support, much empty space. *Jewellery, small luxury.* `m` S: near silence, one small bright touch.
+226. **Old hands, new bottle** `+` Ritual first: clay jug, warm oil or flower water, brass bowl, petals. The modern bottle then stands in the same place and light. *Perfume, spa oil, tea, incense.* `s` S: clay on wood, slow pour, one bell, quiet. Show only the maker's real ingredients.
+227. **Warm burst, cool pack** `+` Ingredient explodes in its own warm colour; the pack appears on the opposite cool colour, so it separates at once. *Cheese, spice, snacks, powder.* `m` S: dry puff and grains, silence, solid landing.
+228. **Pixel to picture** `1` Start on a few glowing dots, pull back until they become the whole screen in a real place. *Displays, signs, LED shops.* `i` S: faint electric tick growing into the place.
+
+**Try first with one front photo:** 209, 215, 225, 226. **Need real drawings or inside photos:** 217, 218. **Need two stills, same camera:** 213, 220, 221, 224.
+**Easy to get wrong:** smiling cartoon packs. They read as a children's show and bend the label. Use them only for a playful brand.
+
+#### One-go example for 226: spa or perfume bottle (Omni, 10 s, 9:16)
+
+Not test-run yet.
+
+```
+10-second quiet luxury film, 9:16, 5 shots with clean cuts.
+@Bottle is the exact product: same glass, cap, colour and label whenever it appears, label upright and sharp. Use @Bottle only as reference; never show the reference photo itself.
+Look: one dark wood table, late window light from the left, near-black room behind. Palette: bronze, deep red, the bottle's own colour. Macro lens, shallow focus.
+[0-1.5s] Macro: a clay jug tips and a thin golden stream of oil begins to fall. Locked camera.
+[1.5-3.5s] The stream lands in a hammered brass bowl, slow rings spread, one dark red petal floats. Top view, locked.
+[3.5-5.5s] Close side view: two hands set the jug down beside the bowl and leave the frame. A thread of steam rises.
+[5.5-7.5s] Same table, same light: @Bottle stands where the jug stood, one narrow highlight travels up its glass edge. Very slow push-in.
+[7.5-10s] Front view, @Bottle centred, bowl soft behind it, petals still, almost no movement to the last frame.
+Music: 60 BPM, one bamboo flute phrase over a low warm pad, no drums, stops at 7 seconds.
+Sound effects: clay touching wood, thick slow pour from 0.5s, one drop at 3s, one small brass bell at 7.5s with a long tail. Close and natural.
+Ending: the bell fades into quiet room tone.
+No dialogue, no on-screen text, no faces, no extra bottles, nothing crosses the label.
+```
+
 ## Quick picks
 
 | Need | Try |
@@ -116,7 +165,11 @@ finished still while the wave, pour or petals cover the frame. Leave the label o
 | Glass, oil or perfume | 162, 167, 174, 195, 205 |
 | Something funny without a person | 144, 164, 184, 186, 188 |
 | Base for a 30 to 60 s film | 145, 159, 160, 183, 193, 198, 203 |
-| A dull product | 144, 178, 180, 184 |
+| A dull product | 144, 178, 180, 184, 209, 219 |
+| Something hidden inside | 217, 218 |
+| Lights, tools, mattresses, furniture | 216 to 223 |
+| Sri Lankan or Ayurvedic ritual | 226 |
+| Social surprise with no person | 208, 211, 212, 213 |
 
 **Swaps and builds need stills first.** For 154, 155, 176, 178, 179 and 191, make both end pictures as stills in the same frame, then use them as first and last frame.
 Do not ask for the change in words only.

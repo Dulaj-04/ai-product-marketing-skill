@@ -176,6 +176,10 @@ Full guide in `SKILL.md`. The senior choices are:
 | **Cars** | Parts in one light, then whole | One place, one weather, two colours | Several cars, paint changing colour, cold neon rooms |
 | **Furniture, home** | Light through the day, touch | Fixed camera while the room builds, start empty | Rooms already full, items vanishing at the end |
 | **Cleaning, appliances** | Proof from one fixed view | Low camera, before and after, one cause for each effect | Magic disappearing, white flashes hiding the change |
+| **Mattress, bedding** | Hand or weight sinking in, side edge | Low side light over the quilting, layers in true order | Health claims, invented coils, bright white on white |
+| **Lamps, switches** | The room before and after the click | Fixed camera, dusk, product seen last | Glare into the lens, brightness claims |
+| **Tools, cables, hardware** | One real job, cut end or edge | Dark set, narrow edge light, familiar object for size | Invented inner parts, sparks for no reason |
+| **Incense, home scent** | One thread of smoke, backlit | Stone or wood, one leaf, night glow if real | Thick fog, several plants, glowing magic |
 
 **When a person is needed:** if scale, fit, taste or a skill cannot be understood without one. Use a hand before a face, and a face before a crowd.
 Otherwise leave people out: faces win the eye from the product and carry the highest risk of errors.
@@ -315,6 +319,14 @@ These are habits of 131 brand channels, seen in three stills per film. They show
 - Pour behind or beside the pack. If it must touch, only the cap or the base.
 - An ingredient on screen can read as a promise. Confirm it is in the formula first.
 
+**From a second written study, 167 portfolio films** (read, not viewed by us; mostly single stills, watched muted)
+- Make contact visible. A step, pour, cut or press must touch something and change it. Loose particles prove nothing.
+- Keep the world grey and let one brand colour enter it. This also makes giant or impossible scenes believable.
+- Impossible size works only with an ordinary camera: level horizon, true shadow, something passing in front.
+- Go inside only through the exact outer shape, show parts the maker confirmed, then close it again.
+- Posts, beams and door frames passing close to the lens are natural wipes in a moving shot.
+- A thin graphic ring where a foot or tool lands can mark one impact. One or two per film.
+
 **What looked weak:** the same view three times, badges crowding the pack, the product arriving late, teasers too dark for a phone,
 many panels with no hero, recipes where the brand appears only at the end.
 
@@ -331,6 +343,7 @@ many panels with no hero, recipes where the brand appears only at the end.
 | Sound | 258 AI ads | Loudness and timing measured by a script. Nobody listened. Tone advice comes from published sound research |
 | Films with a creator or presenter | 1,204 brand videos (creator, presenter, brand film or real use) and 133 clips | Stills. Lighter study, because product-only films come first |
 | Written study of 37 Instagram reels, supplied by the user | 37 read, 0 viewed | Text only. The author sampled muted video every 2 to 4 seconds. More than half come from one AI creator, mostly unpaid concept films |
+| Second written study: 167 portfolio films, supplied by the user | 167 read, 0 viewed | Text only. Its author sampled moving video for 26, one or a few stills for 130, and only a listing for 11. All muted |
 | TikTok and Instagram posts viewed | 0 | Both sites bar this kind of automated viewing. Social advice comes from published guidance |
 
 **How far to trust it**
