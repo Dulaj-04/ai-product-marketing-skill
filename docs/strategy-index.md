@@ -1,4 +1,4 @@
-# Strategy index: all 276 ideas
+# Strategy index: all 278 ideas
 
 Find an idea here, then open its file for how it is shot and how it sounds. Built by `tools/build.py`.
 
@@ -282,3 +282,5 @@ Find an idea here, then open its file for how it is shot and how it sounds. Buil
 | 274 | Only the material | Cuts | New colours, limited editions | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
 | 275 | The place rebuilds itself | One shot | Storage, bags, furniture, folding goods | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
 | 276 | Two liquids, one world | Cuts | Scent with body wash, tea with honey, sets of two | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 277 | Part, turn, whole | One shot | Pens, watches, tools, lipstick, jewellery | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |
+| 278 | Weightless, then it lands | Cuts | Serum, perfume, drinks, spa bottles | [product-rules-and-ranges](../ai-product-marketing/references/product-rules-and-ranges.md) |

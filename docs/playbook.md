@@ -234,6 +234,8 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | Giant beams and flares after "light glides" | "Soft narrow highlight on the surface only, no visible beams" |
 | Something appears before its cause (latte art before the pour, beans turning to powder in air) | Write the real steps in order and give each change a visible cause |
 | Viewers ask if the product is real | Add one uncut real shot of it working. See `references/audience-feedback.md` |
+| Parts vanish or move while the product turns | Quarter turn at most, side and front photos, and list the parts in order in the prompt |
+| A second copy of the product appears behind a macro | "Only one [product] exists" |
 | Beautiful but forgettable | The product is missing at the end, or there are too many ideas. Keep one |
 
 
@@ -1720,7 +1722,7 @@ No dialogue, no on-screen text, no people, no hands, no melted chocolate, no ext
 ## Product rules and ranges: what the product may do, and films for a whole family
 
 Read this when the product has moving parts or a state that can change (cap, hinge, hands, laces), when one film must become a set for several flavours, colours or products,
-when planning a teaser, when deciding whether a good-looking draft must be rejected, or for strategies 264 to 276.
+when planning a teaser, when deciding whether a good-looking draft must be rejected, or for strategies 264 to 278.
 
 Built from a written study of 150 new product films and references, supplied by the user. We read it; we did not watch the films. Its author sampled four of them in a player,
 plus one from an earlier volume, and used written descriptions for the rest. Only 24 of the 150 are AI or part AI. Most are 3D or filmed work, so they teach ideas and craft, not what an AI model can hold.
@@ -1737,8 +1739,10 @@ No sound was heard, and nothing here has been test-run in Google Flow.
 7. Teaser and launch
 8. When the shape is hard for AI
 9. Fitting sound to a finished clip
-10. Strategies 264 to 276
+10. Strategies 264 to 278
 11. Ready example: strategy 264, bath oil
+12. Two Gemini reveals, looked at closely
+13. Ready example: strategy 278, serum bottle
 
 ### 1. Write what the product may do
 
@@ -1851,7 +1855,7 @@ Listen and look for four points: when the action can first be seen, when it is s
 - A moving reflection has no sound of its own. Leave it silent or use a soft music note.
 - Move the sound to fit the picture. Do not cut the product shot short to reach a beat.
 
-### 10. Strategies 264 to 276
+### 10. Strategies 264 to 278
 
 Same format as the other lists. `1` = works as one shot, `+` = needs cuts. The last mark says what the study's author had: `v` part of the moving film, `t` only a written description.
 Learn the idea, never copy the film. `H` = hard for AI; test that movement alone first.
@@ -1869,6 +1873,11 @@ Learn the idea, never copy the film. `H` = hard for AI; test that movement alone
 274. **Only the material** `+` A teaser showing just the see-through shell, grain or colour of a new version, never the whole product. *New colours, limited editions.* `t` S: one thin tone, cut to silence. Follow it with a full film.
 275. **The place rebuilds itself** `1` The product stays fixed while small scenes fold and reshape around it for each need. *Storage, bags, furniture, folding goods.* `t` `H` S: soft blocks and slides. In an editor this is safer as matched cuts.
 276. **Two liquids, one world** `+` Ice and amber liquid close up, the first bottle upright in thin splashes, the second leaning in slow thick ones, same light throughout. *Scent with body wash, tea with honey, sets of two.* `v` S: ice touch, quick liquid, slow liquid.
+
+277 and 278 come from two Gemini-made clips the user sent, viewed as stills (section 12), not from the written study.
+
+277. **Part, turn, whole** `1` Start close on the working part seen from its thin side, let the product turn slowly until its best face meets the lens, then pull back to the whole product upright and still. It hangs in its own material: ink beads for a pen, seeds for an oil. *Pens, watches, tools, lipstick, jewellery.* S: low held tone, one soft swell as the whole product appears, long fade. Needs true photos of the side and the front.
+278. **Weightless, then it lands** `+` The product hangs tilted among still drops; wet body macro; cap macro; one drop falls and rings spread; cut on the rings to the product upright, sinking gently onto the same surface as the last drops clear. *Serum, perfume, drinks, spa bottles.* S: quiet air, one round drop exactly on contact, soft landing, silence.
 
 | Need | Try |
 |---|---|
@@ -1893,6 +1902,54 @@ Look: pale grey stone, soft daylight from the left, a lighter wall behind so the
 No music. Sound effects: one soft low water shake at 1s, tiny round drops until 4s, a single smooth drop at 6.5s, then quiet bathroom air. Close and natural.
 Ending: quiet air holds to the last frame.
 No dialogue, no on-screen text, no people, no hands, no extra bottles, no other logos, nothing crosses the label.
+```
+
+### 12. Two Gemini reveals, looked at closely
+
+Two 10-second clips with the Gemini mark. Every frame was checked for cuts and 40 stills of each were viewed. Sound was measured, not heard. The prompts behind them are not known.
+
+| | Fountain pen, 9:16 | Serum bottle, 16:9 |
+|---|---|---|
+| Edit | One dissolve at about 2 s, then one slow turn and pull-back | Hard cuts at 1.5, 3.4, 5.5 and 7.4 s |
+| Last hold | About 2.5 s, product whole and upright | About 2.5 s, product settles onto glass |
+| Colours | Black, gold, one deep blue | Silver grey and gold |
+| Sound | Low bed, swell near 7.3 s as the whole pen appears, fade to nothing | What looks like a voice at 1.5 to 4 s and 7 to 9 s, a drop at the moment of contact |
+
+**Copy this**
+- **Float only what belongs to the product.** Ink for a pen, water for a serum. The effect then explains the product.
+- **Three depths.** Soft drops near the lens, sharp product, small drops behind. One large blurred bead passing in front gives depth without moving the camera.
+- **The effect thins out for the ending.** Many large drops at the start, few small ones in the hold. The product gets the quiet.
+- **One bright colour** against black and gold, or none at all.
+- **Tilted while it floats, upright when it matters.** Straightening up is what makes the last shot feel like an arrival.
+- **Rings carry the cut.** They spread in one shot and are still fading under the product in the next.
+
+**Fix this**
+| Seen | Write instead |
+|---|---|
+| Pen lost its grip section, moved its bands and dropped its clip while it turned | Turn a quarter at most, with side and front photos. List the parts: "one clip, three gold bands, same order in every frame" |
+| A bead crossed the nib just as the shape changed | It hides the fault for a moment, not after. Check the frames on both sides of any crossing |
+| Bottle span and showed a blank back in the first second | "The label stays towards the camera; it only sways a few degrees" |
+| A second bottle appeared behind the macro | "Only one bottle exists" |
+| The drop fell from the base of a closed bottle | Let it run off the outside of the glass, or fall from above the frame |
+| Small print was nonsense, even in the still ending | Put the real pack photo over the hold in an editor |
+
+### 13. Ready example: strategy 278, serum bottle (Omni, 10 s, 16:9 or 9:16)
+
+Not test-run yet.
+
+```
+10-second luxury serum film, 16:9, 5 shots with clean cuts.
+@Bottle is the exact product: same glass, cap, colour, liquid level and label in every shot. Only one bottle exists. Its label always stays towards the camera. Use @Bottle only as reference; never show the reference photo itself.
+Look: dark glass table, plain silver-grey wall with a soft pale glow behind the bottle, thin edge light on both sides. Palette: silver grey, clear water, the cap's own colour. Macro lens, shallow focus.
+[0-1.5s] Wide: the bottle hangs in the air, tilted a little to the left, among still round water drops, some large and soft near the lens. It sways only a few degrees. Locked camera.
+[1.5-3.5s] Macro of the glass body covered in fine droplets; one droplet runs down the outside. Very slow slide right.
+[3.5-5.5s] Macro of the cap and collar, one narrow highlight travels across the metal, soft drops behind. Locked camera.
+[5.5-7.5s] Low close view of the table: one drop falls from above the frame, touches the thin water on the glass at 6 seconds, and clean rings spread. The bottle is not in this shot. Slow motion.
+[7.5-10s] Front view: the bottle, now upright and centred, sinks the last centimetre onto the table as the rings fade under it. The remaining drops thin out. Still from 8.5 seconds to the last frame.
+Music: one warm low pad at 60 BPM, no drums, no melody, falls away at 5.5 seconds, returns as one held note at 7.5 seconds.
+Sound effects: quiet studio air, one round close water drop at 6s, a soft glass touch at 8.3s.
+Ending: the note fades into silence.
+No voice, no dialogue, no on-screen text, no people, no second bottle, no other logos, nothing crosses the label.
 ```
 
 ---

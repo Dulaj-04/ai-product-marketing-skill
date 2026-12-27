@@ -15,7 +15,7 @@ A Claude skill that directs product films made with AI, mainly in **Google Flow*
 | Use the skill in Claude | [The zip](download/ai-product-marketing.zip) |
 | Make a film for the Sri Lankan market | [Sri Lankan product films](https://github.com/Dulaj-04/sri-lanka-product-films), a separate skill |
 | See what the study taught | [What we learned](docs/what-we-learned.md) |
-| Pick an idea | [Strategy index, 276 ideas](docs/strategy-index.md) |
+| Pick an idea | [Strategy index, 278 ideas](docs/strategy-index.md) |
 | Know the best way to make a film for my product | [Production methods](ai-product-marketing/references/production-methods.md) |
 | Join short clips into a longer film | [Long films](ai-product-marketing/references/long-films.md) |
 | Read or paste everything at once | [Playbook](docs/playbook.md) |
@@ -47,7 +47,7 @@ Then ask Claude something like:
 | | [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
 | | [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
 
-### Where the 276 ideas are
+### Where the 278 ideas are
 
 The [strategy index](docs/strategy-index.md) lists them all with the products they suit.
 
@@ -59,7 +59,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | 229 to 240 | Viewer comments | [audience-feedback](ai-product-marketing/references/audience-feedback.md) |
 | 241 to 254 | Written study 3 | [concept-and-continuity](ai-product-marketing/references/concept-and-continuity.md) |
 | 255 to 263 | Written study 4 | [material-events](ai-product-marketing/references/material-events.md) |
-| 264 to 276 | Written study 5 | [product-rules-and-ranges](ai-product-marketing/references/product-rules-and-ranges.md) |
+| 264 to 278 | Written study 5, and two Gemini clips | [product-rules-and-ranges](ai-product-marketing/references/product-rules-and-ranges.md) |
 
 ## For the Sri Lankan market
 
@@ -89,7 +89,7 @@ ai-product-marketing/        the skill
 sri-lanka-product-films/     only a pointer: that skill has its own repository
 docs/
   what-we-learned.md         everything the study taught, in one read
-  strategy-index.md          all 276 ideas in one table (generated)
+  strategy-index.md          all 278 ideas in one table (generated)
   playbook.md                every guide in one page (generated)
 download/                    the skill as a zip, ready to upload (generated)
 research/

@@ -103,7 +103,7 @@ Two more clips used several moves. Groups this small are hints.
 - If the cuts work but the look does not, keep the cuts and remake the light and set.
 - Test an idea by swapping in a rival's pack. If the film still works, the idea is too general.
 
-Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) · All 276 ideas: [strategy index](strategy-index.md)
+Full guide: [concept-and-continuity](../ai-product-marketing/references/concept-and-continuity.md) · All 278 ideas: [strategy index](strategy-index.md)
 
 ## Sound
 

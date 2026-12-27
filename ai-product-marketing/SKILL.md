@@ -312,6 +312,8 @@ A clean 3 by 2 grid of six film frames of @Product, read left to right, top to b
 | Giant beams and flares after "light glides" | "Soft narrow highlight on the surface only, no visible beams" |
 | Something appears before its cause (latte art before the pour, beans turning to powder in air) | Write the real steps in order and give each change a visible cause |
 | Viewers ask if the product is real | Add one uncut real shot of it working. See `references/audience-feedback.md` |
+| Parts vanish or move while the product turns | Quarter turn at most, side and front photos, and list the parts in order in the prompt |
+| A second copy of the product appears behind a macro | "Only one [product] exists" |
 | Beautiful but forgettable | The product is missing at the end, or there are too many ideas. Keep one |
 
 ## Reference files
@@ -333,7 +335,7 @@ Read only the files relevant to the current task. Do not load all of them for a 
 |---|---|---|
 | `references/senior-direction.md` | Lens, angle, light by material, colour and gradients, flow, how products behave on camera, what suits each product, judging a draft, how many videos stand behind each area | Any premium film; "make it look better"; reviewing a draft |
 | `references/material-events.md` | One-event films, lock sheet for product and set, checks for effects, sound plans, sound by material, openings, smallest fix for each fault, strategies 255 to 263 | A touch, break or click could be the idea; clips do not match; choosing music or no music |
-| `references/product-rules-and-ranges.md` | Allowed moves for each product, feature to picture and sound, reject list and score, ranges, pairs, teasers, help for hard shapes, fitting sound to a clip, strategies 264 to 276 | The product has parts or states; a set of films; a teaser; judging a draft |
+| `references/product-rules-and-ranges.md` | Allowed moves for each product, feature to picture and sound, reject list and score, ranges, pairs, teasers, help for hard shapes, fitting sound to a clip, two Gemini reveals looked at closely, strategies 264 to 278 | The product has parts or states; a set of films; a teaser; judging a draft |
 | `references/camera-and-motion.md` | Camera movement library, motion-phrasing library, lighting/physics vocabulary | Writing camera/lighting/motion direction |
 
 ### Write and build
@@ -359,4 +361,4 @@ Read only the files relevant to the current task. Do not load all of them for a 
 | `references/strategies-14-to-136.md` | Strategies 14 to 136 by category | Choosing an idea |
 | `references/strategies-137-to-228.md` | Strategies 137 to 228 and quick picks | Choosing an idea, especially with no person |
 
-Strategies 229 to 240 are in `audience-feedback.md`, 241 to 254 in `concept-and-continuity.md`, 255 to 263 in `material-events.md` and 264 to 276 in `product-rules-and-ranges.md`.
+Strategies 229 to 240 are in `audience-feedback.md`, 241 to 254 in `concept-and-continuity.md`, 255 to 263 in `material-events.md` and 264 to 278 in `product-rules-and-ranges.md`.

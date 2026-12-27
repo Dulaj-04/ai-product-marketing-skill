@@ -2,6 +2,10 @@
 
 Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study log](research/study-log.md).
 
+## 27 December 2026
+
+- **Two Gemini reveal clips** sent by the user, viewed as stills. Strategies 277 and 278, a list of what to copy and what to fix, and one ready serum prompt.
+
 ## 26 December 2026
 
 - **Sri Lankan skill moved out.** It now has [its own repository](https://github.com/Dulaj-04/sri-lanka-product-films), with its research, playbook and zip. This one keeps a pointer.
