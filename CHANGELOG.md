@@ -4,6 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
+- **Fourth real test, and the first storyboard film.** A Mirissa body spray film made from a storyboard, with both boards and all three prompts kept. New required step: list every ingredient in the brand's picture. New faults in the table: invented label border, ingredient left out, smoky mist.
 - **Third real test.** An Orchid Rose body spray film, the user's favourite so far. Its plan is now the first choice for short product films. Three new faults added to the table: lost label, cap on and off, dusty mist.
 - **Second real test.** A men's face wash film. Label and mood right, cap wrong again. The cap now gets its own sentence in every prompt.
 - **First real test in Google Flow.** An orange body spray film made from one of our prompts, compared shot by shot and with the real bottle. It has its own section, [our own tests](our-tests/README.md), kept apart from lessons from other people's films, and a guide in the skill with better wording.
@@ -36,5 +37,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Test more prompts and methods in Google Flow (two done), then correct the guides with the results.
+- Test more prompts and methods in Google Flow (four done), then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

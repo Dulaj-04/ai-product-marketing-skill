@@ -11,6 +11,7 @@
 | Test 1 | 1 film made in Flow from our own prompt | `our-tests` folder | Every frame for cuts, 40 stills, label enlarged, sound measured and not heard |
 | Test 2 | 1 film made in Flow | `our-tests` folder | Every frame for cuts, 40 stills, tube, label and cap beside the real photos, sound measured and not heard |
 | Test 3 | 1 film made in Flow | `our-tests` folder | Cuts by scene change, 40 stills, bottle, collar and label beside the real photo, sound measured and not heard. Prompt not supplied |
+| Test 4 | 1 film made in Flow from a storyboard and our own prompts | `our-tests` folder | Cuts by scene change, 20 stills, six key frames beside the storyboard, bottle and label beside the real photo, sound measured and not heard |
 | Reading | 37 Instagram reels, from a written study supplied by the user | `written-studies/volume-1-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
 | Reading | 167 portfolio films, from a second written study supplied by the user | `written-studies/volume-2-lessons.md` | Text only, not counted as viewed. Its author sampled moving video for 26, stills for 130, listings for 11 |
 | Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `written-studies/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |

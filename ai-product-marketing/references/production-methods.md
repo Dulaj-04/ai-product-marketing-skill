@@ -186,6 +186,8 @@ Google's guide shows a sheet being followed "in order starting top left". Seen i
 5. Add the time for each shot, then sound.
 6. Trim the first 0.3 s if the sheet flashes. If the grid shows twice, change to M3.
 
+**Tested once by us (test 4).** Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
+
 **Credits:** as M1.
 
 ### M3. Still first, then motion (the default)
