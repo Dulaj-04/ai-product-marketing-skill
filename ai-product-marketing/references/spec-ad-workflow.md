@@ -23,6 +23,31 @@ Deliverable: [duration]-second [aspect ratio] concept [with/without audio]
 Show the campaign hook through action in the visuals — don't rely on unsupported on-screen
 text claims to carry it.
 
+## Find the ingredients (every product, before the prompt)
+
+The user asked for this as a habit. Pictures often leave ingredients out, and a missing one makes the film feel incomplete. Do it for anything with ingredients, a scent or a flavour, even when the pictures show none.
+
+1. **Read the pictures.** List every fruit, flower, leaf, root, grain and spice in all the pictures sent. If one is unclear, say what it looks like and do not guess.
+2. **Search the brand's own website** for the exact product name and size. Open the product page and take the key ingredients or scent notes. Brands with a page per country may list different things, so check more than one.
+3. **If the page names none,** look at the same scent or range in another product, such as the perfume or the gift set, and say that the source is a sister product. If nothing is found, ask for a photo of the back of the pack. Never fill the gap from memory.
+4. **Make a short list:** ingredient, in the picture, on the page, source link.
+5. **Choose.** Keep everything in the brand's picture. Add the key ingredients from the page. Up to about six kinds stay clear in one shot (test 4). If there are more, keep the ones named first and tell the user which were left out.
+6. **Say what each one looks like**, so the model draws the right thing: "fresh turmeric root, cut open, bright orange inside", not "turmeric". Search for what an unfamiliar plant looks like.
+7. **Give each one a place** in the ingredient shot and in the last shot, below the label. The hero ingredient can also open the film.
+8. **Tell the user** where each came from, with links, and point out any mismatch.
+
+**Limits**
+- Plants beside a pack read as its contents. If something is only in the advert picture, say so, and suggest checking the list on the pack before a paid advert.
+- Take names from the website, not claims. Words such as "brightens" or "reduces dark spots" stay out of the film unless they are approved.
+- Website photos are for learning what belongs there. Use the user's own product photo as the reference.
+
+**Two examples, checked 29 December 2026**
+
+| Product | In the brand's pictures | On the brand's site | What the prompt used |
+|---|---|---|---|
+| Mirissa body spray | Pineapple, mango, frangipani, leaves that look like aloe, petals that look like water lily | [This spray, UK page](https://spaceylon.co.uk/products/mirissa-body-spray-200ml): aloe vera, mango, pineapple. [Perfume in the same scent](https://lk.spaceylon.com/products/mirissa-eau-de-perfume-50ml): also water lily and jasmine | All six. Frangipani was marked as picture only |
+| True Turmeric serum | Turmeric root and powder, coconut, rice stalks, lemon | [This serum](https://lk.spaceylon.com/products/true-turmeric-vitamin-c-glow-renewing-treatment-serum-30ml): turmeric, rosehip, pineapple, marigold | Everything in the pictures, plus marigold. Rosehip and pineapple left out to avoid clutter, and the user was told |
+
 ## Step 2: Plan reference assets
 
 Give every reference one named job (see the reference-role system in

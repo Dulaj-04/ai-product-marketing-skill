@@ -108,7 +108,7 @@ the reference set small and purposeful — 1-3 assets beats a crowded board. Ful
 3. Put that description in the prompt, with one short line naming the likely wrong versions ("no small inner cap, no lattice pattern").
 4. Remove every describing word that is not true of the photo. "Patterned" will be drawn as a pattern.
 5. Ask for one large, plain photo as the product, about 1,000 pixels high or more. A busy advert picture is for mood only.
-6. **List every ingredient.** Write down each fruit, flower, leaf and spice in the brand's own picture, and check the list against the product page. Name them all in the prompt, in the ingredient shot and again in the last shot. Leave none out without telling the user. If the picture and the page differ, say so.
+6. **Find every ingredient, and search for them each time.** Do this for every product, without being asked, even when the pictures show no ingredients. List each fruit, flower, leaf, root and spice in the brand's pictures, then search the brand's own website for the page of the exact product and add what it names. Put them in the prompt by name and look, in the ingredient shot and again in the last shot. Tell the user what came from the picture, what came from the page, and what was left out. Steps and examples: "Find the ingredients" in `references/spec-ad-workflow.md`.
 7. **Describe the label's frame as it is.** A plain line is "one thin plain line", never "ornamental" or "decorative".
 
 ### 5. Build the prompt
@@ -275,6 +275,7 @@ Leave out only the lines for things the film does not have, such as foam or smok
 ```
 [10]-second product film, [9:16], [5] shots with clean cuts.
 @Product is the exact product: same shape, colours, cap and label in every shot. From the top down: [each part, its width against the body, smooth or embossed]. The cap is [shape, width, surface, lettering, how it opens]; it is not [common wrong version]. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
+Ingredients, all real and natural in size: [each one by name and look]. All appear in the [ingredient] shot and the last shot.
 Look: [one set]. [One key light and its direction]. Palette: [3 colours]. [Lens feel].
 [0-1.5s] HOOK: [size, angle]. [One event]. [Camera].
 [1.5-3.5s] DETAIL: macro of [a part the photo shows large and sharp]. [Light movement].
@@ -289,7 +290,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** product page searched and every ingredient named with its source · every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 
@@ -369,7 +370,7 @@ Read only the files relevant to the current task. Do not load all of them for a 
 | `references/production-methods.md` | 16 ways to make the film with steps, which suits which product, how to choose the length, when to change method | "What is the best way to make this?"; any film of more than one clip; two failed takes with the same fault |
 | `references/concept-and-continuity.md` | One-sentence idea, tests and scorecard for three ideas, visual worlds, shot handover sheet, choosing joins, planning several lengths, strategies 241 to 254 | Comparing ideas; shots do not connect; planning a set of versions |
 | `references/modes.md` | Full catalog of commercial creative modes with structure notes | Choosing or explaining a creative direction |
-| `references/spec-ad-workflow.md` | Creative brief template, reference-asset planning, 30-second ad structures, iteration workflow, spec-ad ethics/labeling | Building a full campaign concept or multi-beat 20-30s spot |
+| `references/spec-ad-workflow.md` | Creative brief template, how to find the ingredients on the brand's website, reference-asset planning, 30-second ad structures, iteration workflow, spec-ad ethics/labeling | Any product with ingredients, scents or flavours; building a full campaign concept or multi-beat 20-30s spot |
 
 ### Direct: picture, movement and sound
 
