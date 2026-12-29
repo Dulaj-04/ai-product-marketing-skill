@@ -57,7 +57,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 6. Check the sound times against the picture.
 7. Name what worked first, because the next prompt must keep it.
 8. Sort each fault: fix in an editor, fix with one Flow edit, or remake. Then change only the lines that caused it. Try an edit first when the film is good and one thing is wrong; remake when light, movement and shape are all wrong. Do not repeat wording that already failed.
-9. Write a full report in the `our-tests` folder of the GitHub repository: what was made and from what, what went well, errors by weight and cause, lessons, next prompt. Then update section 1 here, and move a rule up or down if the new test agrees or disagrees.
+9. Write a full report in the `our-tests` folder of the GitHub repository: what was made and from what, what went well, errors by weight and cause, lessons, next prompt. Then update section 1 here and the faults table in `SKILL.md`, and move a rule up or down if the new test agrees or disagrees.
 
 ## 3. Tests so far
 

@@ -238,11 +238,33 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 6. Add logo, price and small text afterwards in an editor. Models only hold large text of about 1 to 4 words.
 7. Longer film: make each clip from the clean product photo or an approved still, cut between different shot sizes, join in Scenebuilder. Do not chain last frames: faults add up. Full method in `references/long-films.md`.
 
+## Faults Flow really made: every prompt must guard against them
+
+From our own tests of two films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+
+| What Flow did | Seen in | Line the prompt must contain |
+|---|---|---|
+| **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Both films | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
+| Changed collar, band or shoulder | Film 1 | Each part from the top down, then "no lattice pattern, no sloping shoulder", or whatever is wrong for this pack |
+| Broke thin letters over a busy picture | Film 1 | One close shot of the brand name, a large last shot, and advice to lay the real photo over it |
+| Made two nearly identical front shots | Both films | A different framing for each product shot: "from the cap up to the label", then "the full product" |
+| Gave a medium shot when asked for a macro | Both films | "[Part] fills the frame from side to side", naming what touches each edge |
+| Lit the product flat, no glow | Film 1 | "[Light source] is visible just behind [edge]", and what it does to the product |
+| Foam or a change that never built up | Film 2 | "From the first frame there are already [signs]", then "by [time] it is [end state]" |
+| Smoke or steam seemed to come out of the product | Film 2 | "Smoke rises only from [source] at the [side]. The air behind the product is clear" |
+| Mist became splashed drops | Film 1 | "A soft cloud, like breath in cold air, no separate drops" |
+| Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
+| Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
+| No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
+| Ignored the written silence, sound too quiet | Both films | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+
+Leave out only the lines for things the film does not have, such as foam or smoke. Details and the wording that failed are in `references/flow-test-results.md`. After each new test, update this table too.
+
 ## One-go prompt template
 
 ```
 [10]-second product film, [9:16], [5] shots with clean cuts.
-@Product is the exact product: same shape, colours, cap and label in every shot. From the top down: [each part, its width against the body, smooth or embossed]. No [likely wrong version]. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
+@Product is the exact product: same shape, colours, cap and label in every shot. From the top down: [each part, its width against the body, smooth or embossed]. The cap is [shape, width, surface, lettering, how it opens]; it is not [common wrong version]. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
 Look: [one set]. [One key light and its direction]. Palette: [3 colours]. [Lens feel].
 [0-1.5s] HOOK: [size, angle]. [One event]. [Camera].
 [1.5-3.5s] DETAIL: macro of [a part the photo shows large and sharp]. [Light movement].
@@ -257,7 +279,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 
