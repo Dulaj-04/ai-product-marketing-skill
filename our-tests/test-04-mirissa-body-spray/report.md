@@ -11,7 +11,7 @@
 | **Prompt** | [The three exact prompts](prompt-used.md): first board, board edit, film |
 | **Pictures** | Two photos: [advert scene](images/photo-1-scene.png), [plain white](images/photo-2-white.png). The advice was to use only the white one. Whether the advert picture also went into Flow is not recorded |
 | **Storyboards** | [First board](images/storyboard-1-first.jpg), saved from a screenshot, and [second board](images/storyboard-2-used.jpg), used for the film |
-| **Flow model and settings** | Omni Flash 1.2, as Dulaj said in the chat. Resolution setting not recorded |
+| **Flow model and settings** | Omni Flash 1.2 at 720p, as Dulaj said in the chat |
 | **Verdict** | **Best opening and ingredients so far, but not ready.** The label is wrong for 3 seconds |
 | **Checked by** | Cuts found by scene change, 20 stills, six key frames, bottle and label enlarged beside the real photo and the board. Sound measured, not heard |
 

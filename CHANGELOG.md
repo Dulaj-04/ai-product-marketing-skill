@@ -4,6 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
+- **Fifth real test, and a cheaper way to work.** A True Turmeric serum film made at 360p for 10 credits, not 30, was usable as it was. 360p is now the first choice. Upscaling on a paid plan is the next thing to test. New faults in the table: second drop, floating thread, ingredient lost at the edge.
 - **Product research is now a habit.** For every product the skill searches the brand's own website for anything that could go into a frame: ingredients, texture, use, place, patterns, materials and sound. It says where each find came from. Steps, limits and two examples are in the campaign guide.
 - **Fourth real test, and the first storyboard film.** A Mirissa body spray film made from a storyboard, with both boards and all three prompts kept. New required step: list every ingredient in the brand's picture. New faults in the table: invented label border, ingredient left out, smoky mist.
 - **Third real test.** An Orchid Rose body spray film, the user's favourite so far. Its plan is now the first choice for short product films. Three new faults added to the table: lost label, cap on and off, dusty mist.
@@ -38,5 +39,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Test more prompts and methods in Google Flow (four done), then correct the guides with the results.
+- Test more prompts and methods in Google Flow (five done), then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

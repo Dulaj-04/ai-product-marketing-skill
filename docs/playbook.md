@@ -147,14 +147,15 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 1. Make clean stills in Flow with Nano Banana: front, back, 45 degrees, label macro, all on plain grey with no text. If a side is unknown, do not show it.
 2. Optional: make a storyboard sheet with no numbers, captions or borders (those leak into the video).
 3. Add the product image as an ingredient, call it by its @name, give it one job.
-4. Draft at 360p and check label, order and ending. On paid plans, upscale the winner to 1080p: free for clips of 10 s or less. Remake at 720p if the label is still wrong, or if you are on the free plan.
+4. **Make it at 360p first: 10 credits for 10 s, not 30.** In test 5 a 360p film was good enough to use as it was, with every printed line readable. Check label, order and ending. On a paid plan, upscale the winner to 1080p, listed as free for clips of 10 s or less (not tested by us yet). Pay for 720p only when more detail is needed, and remember it is a new take that can lose what was right.
+   Write the settings in one line above every prompt, never inside it: "Omni Flash 1.2 · 9:16 · 10 seconds · 360p · x1. Add: @Bottle, @Board".
 5. Fix with an edit: one change, then "Keep everything else the same."
 6. Add logo, price and small text afterwards in an editor. Models only hold large text of about 1 to 4 words.
 7. Longer film: make each clip from the clean product photo or an approved still, cut between different shot sizes, join in Scenebuilder. Do not chain last frames: faults add up. Full method in `references/long-films.md`.
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of four films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own tests of five films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
@@ -170,10 +171,11 @@ From our own tests of four films. This list is not optional. Go through it line 
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all four | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all five | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
 | **Lost the label or the artwork in a close shot, and invented a new one** | Films 3 and 4 | "[Edge of the label] crosses the [lower third] of the frame. [The real artwork] is visible around it, exactly as in @Product. No new flowers or pictures on the pack" |
 | **Drew a scrollwork border in place of a plain line** | Film 4 | "The label's frame is [one thin plain line, its corners]. No scrolls, no leaves on the line, no added dividing lines" |
-| Left an ingredient out of the last shot | Film 4 | Every ingredient by name in the last shot, each with its place |
+| Left an ingredient out | Film 4, last shot. Film 5, ingredient shot | Every ingredient by name in both shots, each with its place. "All stand close together in the middle, none touches the sides of the frame" |
+| Added a second drop, or left a thread of liquid in the air | Film 5 | "Only one drop exists. Nothing falls from above. No thread is left in the air" |
 | Mist became thick, swirling smoke | Film 4 | "Thin, even, see-through mist, no swirls, no smoke" |
 | Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
 | Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |
@@ -445,10 +447,10 @@ A maker published a 15 s drink ad made this way, and one hands-on test found thr
 
 1. Clean product photo in Flow as an ingredient.
 2. Write the one-go template in `SKILL.md`: 3 to 5 shots for 10 s, one event each.
-3. Two drafts at 360p. Judge idea, order and pack.
-4. Make the better one at 720p, or upscale it on a paid plan. If only one shot is wrong, remake that shot with M3 and cut it in.
+3. Make it at 360p. Judge idea, order and pack. If it is right, this can be the final film (test 5).
+4. For more detail, upscale it on a paid plan. A 720p run is a new take. If only one shot is wrong, remake that shot with M3 and cut it in.
 
-**Credits, 10 s film:** two drafts 20, one final 30, total 50.
+**Credits, 10 s film:** 10 at 360p, 30 at 720p. Two 360p takes and one at 720p cost 50.
 
 #### M2. Storyboard sheet
 
@@ -462,7 +464,7 @@ Google's guide shows a sheet being followed "in order starting top left". Seen i
 5. Add the time for each shot, then sound.
 6. Trim the first 0.3 s if the sheet flashes. If the grid shows twice, change to M3.
 
-**Tested once by us (test 4).** Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
+**Tested twice by us (tests 4 and 5).** Test 5, with exact label words and at 360p, came out usable for 10 credits. In test 4: Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
 
 **Credits:** as M1.
 
@@ -2473,6 +2475,7 @@ Costs from section 1. Drafts at 360p, finals at 720p, clips of 10 s or less.
 | 60 s | 6 of 10 s | 120 | 360 | **480** | 12 |
 
 - A 10 s final costs 30 credits, so 50 free credits buy **one 10 s final and two 10 s drafts per day**. Six finals for the 30 s film therefore take six days, and the drafts fit in the same days.
+- **Cheapest way, from test 5:** a 360p take can be the final one. The 30 s film above is then 30 credits a take, not 90. On a paid plan, upscale the chosen takes.
 - To save: use one final take where the first is good, and use Veo 3.1 Lite (10 credits, 8 s) for the locked pack shot.
 - Avoid seconds 11 to 15 at 720p. They cost 6 each. Two shorter clips are cheaper and drift less.
 - Stills made in Flow come from a separate daily image allowance, so do as much thinking as possible in stills.
@@ -2657,7 +2660,7 @@ No music, no dialogue, no on-screen text, no people, no extra bottles, no label 
 
 Read this before writing any Google Flow prompt, and whenever the user shares a video made from one. It is the only guide built on our own prompts, so where it disagrees with another guide, follow this one.
 
-**How sure we are.** Four tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
+**How sure we are.** Five tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
 
 ### Contents
 
@@ -2668,7 +2671,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 ### 1. Rules from the tests
 
 **Worked, keep doing it**
-- Timed shots with clean cuts. In tests 1 and 2, seven of eight cuts landed within 0.05 s of the written times, the other 0.08 s early. In test 4 all five were within 0.13 s. **[2]**
+- Timed shots with clean cuts. In tests 1 and 2, seven of eight cuts landed within 0.05 s of the written times, the other 0.08 s early. In tests 4 and 5 all ten were within 0.13 s. **[2]**
 - "The same in every shot that shows the bottle" for props. Fruit, flowers, bowl and rock stayed in place. **[2]**
 - "The bottle never moves, bends or floats", with a slow push-in. The body, artwork and main title held in every shot. **[2]**
 - Describing the outline, the pattern and the label panel in full. All three came back right in test 2.
@@ -2677,7 +2680,10 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 - Naming the spray sound. The spray sounded when it was seen, at about 5.6 s, not at the written 5 s. The same in test 4. **[2]**
 - A full description of a clear cap, collar and ring, with "it is on in every shot that shows the top". All right in every shot of test 4.
 - "Its frames are wider than this film: recompose every shot as a full tall picture", for a storyboard of another shape. No stretching, no bars, and the grid never showed (test 4).
-- Listing the ingredients by name and place in the ingredient shot. All six appeared (test 4).
+- Listing the ingredients by name and place in the ingredient shot. All six appeared in test 4, five of six kinds in test 5.
+- "The label is printed straight onto the glass. It has no border, no frame, no panel, no added lines." The whole printed label came back right (test 5).
+- "The collar never turns", with the part that faces the front named (test 5).
+- Naming what a liquid is not: "not brown, not clear oil, not honey" (test 5).
 
 **The plan the user liked most (test 3), use it as the first choice for a short product film**
 1. The product is in the first frame, soft behind a close detail that belongs to it, such as its flower. No scenery first.
@@ -2709,6 +2715,8 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | The top of the bottle in more than one shot (test 3) | Clear cap missing in the first, on in the last | "Clear cap on" in every shot that shows the top |
 | "Yellow ornamental frame" for a plain yellow line, with no artwork named in the close shots (test 4) | A scrollwork border, a new label layout and no leaves, in two shots, although photo and board were right | Describe the line: "one thin plain yellow line with notched corners, no scrolls". Then in every pack close-up: "the printed green leaves are visible around it, exactly as in @Bottle" |
 | Water lily asked for in the last shot (test 4) | Missing, with frangipani in its place | Give each ingredient its own place, and check that the board shows it there |
+| "One golden drop is already sliding down" and "one thick drop is already touching the stone" (test 5) | A second drop fell from above, and a thread of serum hung in the air | "Only one drop exists. Nothing falls from above. The drop is already resting there, with no stream and no thread in the air" |
+| An ingredient at the side of a wide board frame (test 5) | Missing in the tall film | On the board and in the prompt: "all stand close together in the middle, none touches the sides of the frame" |
 | "Soft cloud, like breath in cold air" that "curls over" the fruit (test 4) | Thick swirling smoke that hid the pineapple | "Thin, even, see-through mist, no swirls, no smoke" |
 | Warm light on mist against black (test 3) | Beige mist with specks like dust | "Fine white mist, cool light on it, no specks, no dust" |
 
@@ -2718,9 +2726,11 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 
 **Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest and for anything else worth filming, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
 
-**Storyboard first (M2), one test.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots, so the label words must be as exact as in a one-prompt film.
+**Resolution and cost.** The first four films were made at 720p, 30 credits for 10 s. Test 5 was made at **360p for 10 credits** and was usable without upscaling, with all printed lines readable. Start there. On a paid plan Flow's upscale to 1080p is listed as free for clips of 10 s or less and keeps the same take. We have not tested the upscale yet, nor thin letters over a busy picture at 360p.
 
-**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 and the fourth -19.6. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
+**Storyboard first (M2), two tests.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots in test 4. In test 5, with exact label words, everything printed was right. So the label words must be as exact as in a one-prompt film.
+
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 the fourth -19.6 and the fifth -19.5. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
@@ -2746,6 +2756,7 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | 2, 29 December 2026 | Men's face wash tube on dark stone, 10 s, 9:16 | Close to ready. Label, shape and mood right, cap wrong, foam weak | The cap needs its own sentence |
 | 3, 29 December 2026 | Orchid Rose body spray, dark purple studio, 10 s, 9:16 | Best so far. Cap, collar and label right. One artwork shot invented, clear cap missing once | Go straight to the product, every shot its own size |
 | 4, 29 December 2026 | Mirissa body spray, hidden beach, 10 s, 9:16, from a storyboard | Best opening and ingredients. Cap right throughout, label invented for 3 s | A correct board does not protect the label. Never call a plain line ornamental |
+| 5, 29 December 2026 | True Turmeric serum on dark timber, 10 s, 9:16, from a storyboard, **360p** | Best so far and usable as it is. Label, cap and collar right. A second drop, one flower missing once | 360p for 10 credits can be the final film. Say what the label does not have |
 
 Full reports with pictures, prompts and the next prompt to try are in the `our-tests` folder on GitHub. They are not in the zip.
 
@@ -3224,7 +3235,7 @@ Tips from tutorials, maker discussions and Google's own pages. *Reported* means 
 12. Describe what you want to see before listing what you do not want.
 
 **Saving credits**
-13. **Draft at 360p, upscale the winner.** Google lists upscaling clips of 10 s or less to 720p or 1080p as free on paid plans. A 10 s clip is then 10 credits, not 30. Judge the label after upscaling: soft letters in the draft may stay wrong, so remake at 720p if they do.
+13. **Draft at 360p, upscale the winner.** Our test 5 was usable at 360p even without the upscale. Google lists upscaling clips of 10 s or less to 720p or 1080p as free on paid plans. A 10 s clip is then 10 credits, not 30. Judge the label after upscaling: soft letters in the draft may stay wrong, so remake at 720p if they do.
 14. **Test the hardest shot first.** If the pour, hand or turn fails, change the idea before paying for the easy shots.
 15. **Plan three to five tries for each usable shot**, as makers report. Budget the last shot first, because quality often fell when credits ran out.
 16. Edits cost the same per second as new clips. Change one thing and list what stays. After two misses, stop editing: make a new still and run it again.

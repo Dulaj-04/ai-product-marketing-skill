@@ -2,7 +2,7 @@
 
 Read this before writing any Google Flow prompt, and whenever the user shares a video made from one. It is the only guide built on our own prompts, so where it disagrees with another guide, follow this one.
 
-**How sure we are.** Four tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
+**How sure we are.** Five tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
 
 ## Contents
 
@@ -13,7 +13,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 ## 1. Rules from the tests
 
 **Worked, keep doing it**
-- Timed shots with clean cuts. In tests 1 and 2, seven of eight cuts landed within 0.05 s of the written times, the other 0.08 s early. In test 4 all five were within 0.13 s. **[2]**
+- Timed shots with clean cuts. In tests 1 and 2, seven of eight cuts landed within 0.05 s of the written times, the other 0.08 s early. In tests 4 and 5 all ten were within 0.13 s. **[2]**
 - "The same in every shot that shows the bottle" for props. Fruit, flowers, bowl and rock stayed in place. **[2]**
 - "The bottle never moves, bends or floats", with a slow push-in. The body, artwork and main title held in every shot. **[2]**
 - Describing the outline, the pattern and the label panel in full. All three came back right in test 2.
@@ -22,7 +22,10 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 - Naming the spray sound. The spray sounded when it was seen, at about 5.6 s, not at the written 5 s. The same in test 4. **[2]**
 - A full description of a clear cap, collar and ring, with "it is on in every shot that shows the top". All right in every shot of test 4.
 - "Its frames are wider than this film: recompose every shot as a full tall picture", for a storyboard of another shape. No stretching, no bars, and the grid never showed (test 4).
-- Listing the ingredients by name and place in the ingredient shot. All six appeared (test 4).
+- Listing the ingredients by name and place in the ingredient shot. All six appeared in test 4, five of six kinds in test 5.
+- "The label is printed straight onto the glass. It has no border, no frame, no panel, no added lines." The whole printed label came back right (test 5).
+- "The collar never turns", with the part that faces the front named (test 5).
+- Naming what a liquid is not: "not brown, not clear oil, not honey" (test 5).
 
 **The plan the user liked most (test 3), use it as the first choice for a short product film**
 1. The product is in the first frame, soft behind a close detail that belongs to it, such as its flower. No scenery first.
@@ -54,6 +57,8 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | The top of the bottle in more than one shot (test 3) | Clear cap missing in the first, on in the last | "Clear cap on" in every shot that shows the top |
 | "Yellow ornamental frame" for a plain yellow line, with no artwork named in the close shots (test 4) | A scrollwork border, a new label layout and no leaves, in two shots, although photo and board were right | Describe the line: "one thin plain yellow line with notched corners, no scrolls". Then in every pack close-up: "the printed green leaves are visible around it, exactly as in @Bottle" |
 | Water lily asked for in the last shot (test 4) | Missing, with frangipani in its place | Give each ingredient its own place, and check that the board shows it there |
+| "One golden drop is already sliding down" and "one thick drop is already touching the stone" (test 5) | A second drop fell from above, and a thread of serum hung in the air | "Only one drop exists. Nothing falls from above. The drop is already resting there, with no stream and no thread in the air" |
+| An ingredient at the side of a wide board frame (test 5) | Missing in the tall film | On the board and in the prompt: "all stand close together in the middle, none touches the sides of the frame" |
 | "Soft cloud, like breath in cold air" that "curls over" the fruit (test 4) | Thick swirling smoke that hid the pineapple | "Thin, even, see-through mist, no swirls, no smoke" |
 | Warm light on mist against black (test 3) | Beige mist with specks like dust | "Fine white mist, cool light on it, no specks, no dust" |
 
@@ -63,9 +68,11 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 
 **Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest and for anything else worth filming, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
 
-**Storyboard first (M2), one test.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots, so the label words must be as exact as in a one-prompt film.
+**Resolution and cost.** The first four films were made at 720p, 30 credits for 10 s. Test 5 was made at **360p for 10 credits** and was usable without upscaling, with all printed lines readable. Start there. On a paid plan Flow's upscale to 1080p is listed as free for clips of 10 s or less and keeps the same take. We have not tested the upscale yet, nor thin letters over a busy picture at 360p.
 
-**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 and the fourth -19.6. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
+**Storyboard first (M2), two tests.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots in test 4. In test 5, with exact label words, everything printed was right. So the label words must be as exact as in a one-prompt film.
+
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 the fourth -19.6 and the fifth -19.5. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
@@ -91,5 +98,6 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | 2, 29 December 2026 | Men's face wash tube on dark stone, 10 s, 9:16 | Close to ready. Label, shape and mood right, cap wrong, foam weak | The cap needs its own sentence |
 | 3, 29 December 2026 | Orchid Rose body spray, dark purple studio, 10 s, 9:16 | Best so far. Cap, collar and label right. One artwork shot invented, clear cap missing once | Go straight to the product, every shot its own size |
 | 4, 29 December 2026 | Mirissa body spray, hidden beach, 10 s, 9:16, from a storyboard | Best opening and ingredients. Cap right throughout, label invented for 3 s | A correct board does not protect the label. Never call a plain line ornamental |
+| 5, 29 December 2026 | True Turmeric serum on dark timber, 10 s, 9:16, from a storyboard, **360p** | Best so far and usable as it is. Label, cap and collar right. A second drop, one flower missing once | 360p for 10 credits can be the final film. Say what the label does not have |
 
 Full reports with pictures, prompts and the next prompt to try are in the `our-tests` folder on GitHub. They are not in the zip.

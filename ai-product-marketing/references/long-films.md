@@ -206,6 +206,7 @@ Costs from section 1. Drafts at 360p, finals at 720p, clips of 10 s or less.
 | 60 s | 6 of 10 s | 120 | 360 | **480** | 12 |
 
 - A 10 s final costs 30 credits, so 50 free credits buy **one 10 s final and two 10 s drafts per day**. Six finals for the 30 s film therefore take six days, and the drafts fit in the same days.
+- **Cheapest way, from test 5:** a 360p take can be the final one. The 30 s film above is then 30 credits a take, not 90. On a paid plan, upscale the chosen takes.
 - To save: use one final take where the first is good, and use Veo 3.1 Lite (10 credits, 8 s) for the locked pack shot.
 - Avoid seconds 11 to 15 at 720p. They cost 6 each. Two shorter clips are cheaper and drift less.
 - Stills made in Flow come from a separate daily image allowance, so do as much thinking as possible in stills.

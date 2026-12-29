@@ -169,10 +169,10 @@ A maker published a 15 s drink ad made this way, and one hands-on test found thr
 
 1. Clean product photo in Flow as an ingredient.
 2. Write the one-go template in `SKILL.md`: 3 to 5 shots for 10 s, one event each.
-3. Two drafts at 360p. Judge idea, order and pack.
-4. Make the better one at 720p, or upscale it on a paid plan. If only one shot is wrong, remake that shot with M3 and cut it in.
+3. Make it at 360p. Judge idea, order and pack. If it is right, this can be the final film (test 5).
+4. For more detail, upscale it on a paid plan. A 720p run is a new take. If only one shot is wrong, remake that shot with M3 and cut it in.
 
-**Credits, 10 s film:** two drafts 20, one final 30, total 50.
+**Credits, 10 s film:** 10 at 360p, 30 at 720p. Two 360p takes and one at 720p cost 50.
 
 ### M2. Storyboard sheet
 
@@ -186,7 +186,7 @@ Google's guide shows a sheet being followed "in order starting top left". Seen i
 5. Add the time for each shot, then sound.
 6. Trim the first 0.3 s if the sheet flashes. If the grid shows twice, change to M3.
 
-**Tested once by us (test 4).** Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
+**Tested twice by us (tests 4 and 5).** Test 5, with exact label words and at 360p, came out usable for 10 credits. In test 4: Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
 
 **Credits:** as M1.
 

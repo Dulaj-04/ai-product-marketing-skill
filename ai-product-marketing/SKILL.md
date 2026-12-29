@@ -235,14 +235,15 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 1. Make clean stills in Flow with Nano Banana: front, back, 45 degrees, label macro, all on plain grey with no text. If a side is unknown, do not show it.
 2. Optional: make a storyboard sheet with no numbers, captions or borders (those leak into the video).
 3. Add the product image as an ingredient, call it by its @name, give it one job.
-4. Draft at 360p and check label, order and ending. On paid plans, upscale the winner to 1080p: free for clips of 10 s or less. Remake at 720p if the label is still wrong, or if you are on the free plan.
+4. **Make it at 360p first: 10 credits for 10 s, not 30.** In test 5 a 360p film was good enough to use as it was, with every printed line readable. Check label, order and ending. On a paid plan, upscale the winner to 1080p, listed as free for clips of 10 s or less (not tested by us yet). Pay for 720p only when more detail is needed, and remember it is a new take that can lose what was right.
+   Write the settings in one line above every prompt, never inside it: "Omni Flash 1.2 · 9:16 · 10 seconds · 360p · x1. Add: @Bottle, @Board".
 5. Fix with an edit: one change, then "Keep everything else the same."
 6. Add logo, price and small text afterwards in an editor. Models only hold large text of about 1 to 4 words.
 7. Longer film: make each clip from the clean product photo or an approved still, cut between different shot sizes, join in Scenebuilder. Do not chain last frames: faults add up. Full method in `references/long-films.md`.
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of four films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own tests of five films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
@@ -258,10 +259,11 @@ From our own tests of four films. This list is not optional. Go through it line 
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all four | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all five | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
 | **Lost the label or the artwork in a close shot, and invented a new one** | Films 3 and 4 | "[Edge of the label] crosses the [lower third] of the frame. [The real artwork] is visible around it, exactly as in @Product. No new flowers or pictures on the pack" |
 | **Drew a scrollwork border in place of a plain line** | Film 4 | "The label's frame is [one thin plain line, its corners]. No scrolls, no leaves on the line, no added dividing lines" |
-| Left an ingredient out of the last shot | Film 4 | Every ingredient by name in the last shot, each with its place |
+| Left an ingredient out | Film 4, last shot. Film 5, ingredient shot | Every ingredient by name in both shots, each with its place. "All stand close together in the middle, none touches the sides of the frame" |
+| Added a second drop, or left a thread of liquid in the air | Film 5 | "Only one drop exists. Nothing falls from above. No thread is left in the air" |
 | Mist became thick, swirling smoke | Film 4 | "Thin, even, see-through mist, no swirls, no smoke" |
 | Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
 | Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |

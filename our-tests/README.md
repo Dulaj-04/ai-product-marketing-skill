@@ -8,13 +8,19 @@
 | [2](test-02-mens-face-wash/report.md) | Men's face wash tube on dark stone | 10 s, 9:16 | Close to ready. Label perfect, cap wrong | The cap needs its own sentence |
 | [3](test-03-orchid-rose-body-spray/report.md) | Orchid Rose body spray, dark purple studio | 10 s, 9:16 | **Best so far, the user's favourite.** Cap and label right, one close shot invented | Go straight to the product, and give every shot its own size |
 | [4](test-04-mirissa-body-spray/report.md) | Mirissa body spray, hidden beach. **First storyboard film** | 10 s, 9:16 | Best opening and ingredients, cap right throughout. Label invented for 3 seconds | A correct storyboard does not protect the label. The words must be exact too |
+| [5](test-05-true-turmeric-serum/report.md) | True Turmeric serum on dark timber, from a storyboard. **First 360p film** | 10 s, 9:16 | **Best result so far, for 10 credits.** Label, cap and collar right, usable as it is | Start at 360p. Say what the label does not have |
+
+## A cheaper way, found in test 5
+
+Make the film at **360p for 10 credits**, not 720p for 30. Test 5 was good enough to use without upscaling. On a paid plan, Flow's upscale to 1080p is listed as free for clips of 10 s or less. That step is not tested yet.
 
 ## What the tests agree on
 
-- **Flow often swaps the cap for a common one.** Seen in tests 1 and 2. Test 3 got a detailed cap and collar right, but left the clear cap off in one shot. Test 4, with the cap described in full, got it right in every shot.
+- **Flow often swaps the cap for a common one.** Seen in tests 1 and 2. Test 3 got a detailed cap and collar right, but left the clear cap off in one shot. Test 4, with the cap described in full, got it right in every shot, and so did test 5.
 - **Close shots of the pack are where artwork gets invented.** Seen in tests 3 and 4.
-- **Letters on a plain panel hold**, even at about 11 pixels. Seen in tests 2 and 3.
-- **Films come out quiet**, from -19.6 to -23.4 LUFS. Seen in all four.
+- **Letters on a plain panel hold**, even at about 11 pixels. Seen in tests 2, 3 and 5, in test 5 even at 360p.
+- **Films come out quiet**, from -19.5 to -23.4 LUFS. Seen in all five.
+- **An ingredient can go missing** although it was asked for. Seen in tests 4 and 5.
 - In tests 1 and 2, cut times, props and the closing note can be trusted. In test 4 the cut times held, but one ingredient was missing from the last shot.
 - In tests 1 and 2, "macro" without named edges came back as a medium shot.
 - In tests 1 and 2, two front views of the whole product came back as the same picture. Test 3 used five different sizes and avoided it.
@@ -33,7 +39,7 @@ The aim is a good first output from the first prompt, so from test 4 on there is
 | `next-prompt.md` | The corrected prompt and whether it has been run |
 | `edit-prompt.md` | An edit to try on the finished film, when one fault can be fixed alone |
 | `images/` | The real product pictures, storyboards if any, stills of the film, and both side by side |
-| `film-small-copy.mp4` | A small copy of the film |
+| `film-small-copy.mp4` | A small copy of the film. Test 5 holds the original, `film-original-360p.mp4` |
 
 ## To add a test
 

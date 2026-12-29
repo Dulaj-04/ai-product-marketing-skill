@@ -113,7 +113,7 @@ Tips from tutorials, maker discussions and Google's own pages. *Reported* means 
 12. Describe what you want to see before listing what you do not want.
 
 **Saving credits**
-13. **Draft at 360p, upscale the winner.** Google lists upscaling clips of 10 s or less to 720p or 1080p as free on paid plans. A 10 s clip is then 10 credits, not 30. Judge the label after upscaling: soft letters in the draft may stay wrong, so remake at 720p if they do.
+13. **Draft at 360p, upscale the winner.** Our test 5 was usable at 360p even without the upscale. Google lists upscaling clips of 10 s or less to 720p or 1080p as free on paid plans. A 10 s clip is then 10 credits, not 30. Judge the label after upscaling: soft letters in the draft may stay wrong, so remake at 720p if they do.
 14. **Test the hardest shot first.** If the pour, hand or turn fails, change the idea before paying for the easy shots.
 15. **Plan three to five tries for each usable shot**, as makers report. Budget the last shot first, because quality often fell when credits ran out.
 16. Edits cost the same per second as new clips. Change one thing and list what stays. After two misses, stop editing: make a new still and run it again.

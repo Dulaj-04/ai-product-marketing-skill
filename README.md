@@ -71,7 +71,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 
 | Evidence | Amount |
 |---|---:|
-| **Films made from our own prompts and compared with the real product** | **4** |
+| **Films made from our own prompts and compared with the real product** | **5** |
 | Videos viewed as still frames | about 5,900 |
 | Product-only brand films tagged for angle, place, light and device | 1,560 |
 | Clips checked from first to last frame for camera movement | 365 |
@@ -81,7 +81,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
 
-**Honest limits:** only four films from our prompts have been checked so far ([reports](our-tests/README.md)), videos were not played with sound, and no sales results were studied.
+**Honest limits:** only five films from our prompts have been checked so far ([reports](our-tests/README.md)), videos were not played with sound, and no sales results were studied.
 
 ## Folders
 
