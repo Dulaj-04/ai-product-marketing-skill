@@ -41,5 +41,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Test more prompts and methods in Google Flow (five done), then correct the guides with the results.
+- Test more prompts and methods in Google Flow (six done), then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

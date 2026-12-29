@@ -71,7 +71,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 
 | Evidence | Amount |
 |---|---:|
-| **Films made from our own prompts and compared with the real product** | **5** |
+| **Films made from our own prompts and compared with the real product** | **10** |
 | Videos viewed as still frames | about 5,900 |
 | Product-only brand films tagged for angle, place, light and device | 1,560 |
 | Clips checked from first to last frame for camera movement | 365 |
