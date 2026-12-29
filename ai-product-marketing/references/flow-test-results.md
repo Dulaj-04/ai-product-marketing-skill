@@ -61,6 +61,8 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 
 ## 2. How to review a returned video
 
+**What is being tested: the first output of the first prompt.** The user is not revising films for now. Do not offer edit or remake prompts unless asked. Turn each fault into better wording in section 1 and the faults table, so the next product's first prompt comes out better.
+
 1. Ask for the prompt, the real product photo, and the model and settings if they are missing. Do not judge the product without the photo: a wrong cap can be the same in every shot.
 2. Find the cuts and set them beside the written times.
 3. For each shot, list what was asked, what is there, and what is extra. Check first frame, middle and last frame.
@@ -68,8 +70,8 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 5. Check the light: where is the sun or lamp, and does the product obey it?
 6. Check the sound times against the picture.
 7. Name what worked first, because the next prompt must keep it.
-8. Sort each fault: fix in an editor, fix with one Flow edit, or remake. Then change only the lines that caused it. Try an edit first when the film is good and one thing is wrong; remake when light, movement and shape are all wrong. Do not repeat wording that already failed.
-9. Write a full report in the `our-tests` folder of the GitHub repository: what was made and from what, what went well, errors by weight and cause, lessons, next prompt. Then update section 1 here and the faults table in `SKILL.md`, and move a rule up or down if the new test agrees or disagrees.
+8. Trace each fault to the words that caused it. Only if the user asks to repair the film, sort each fault: fix in an editor, fix with one Flow edit, or remake. Then change only the lines that caused it. Try an edit first when the film is good and one thing is wrong; remake when light, movement and shape are all wrong. Do not repeat wording that already failed.
+9. Write a full report in the `our-tests` folder of the GitHub repository: what was made and from what, what went well, errors by weight and cause, lessons. Then update section 1 here and the faults table in `SKILL.md`, and move a rule up or down if the new test agrees or disagrees.
 
 ## 3. Tests so far
 

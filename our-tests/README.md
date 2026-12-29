@@ -22,6 +22,8 @@ One result is a warning. Two that agree are a rule. The rules, ready to use whil
 
 ## What every test folder holds
 
+The aim is a good first output from the first prompt, so from test 4 on there is no edit or next prompt unless one is asked for. The lessons go into the skill instead.
+
 | File | Contents |
 |---|---|
 | `report.md` | What was made and from what, what went well, errors by weight with their likely cause, shot by shot, lessons |
