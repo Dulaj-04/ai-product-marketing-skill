@@ -4,7 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
-- **Ingredient search is now a habit.** For every product the skill searches the brand's own website, even when the pictures show no ingredients, and says where each one came from. Steps, limits and two examples are in the campaign guide.
+- **Product research is now a habit.** For every product the skill searches the brand's own website for anything that could go into a frame: ingredients, texture, use, place, patterns, materials and sound. It says where each find came from. Steps, limits and two examples are in the campaign guide.
 - **Fourth real test, and the first storyboard film.** A Mirissa body spray film made from a storyboard, with both boards and all three prompts kept. New required step: list every ingredient in the brand's picture. New faults in the table: invented label border, ingredient left out, smoky mist.
 - **Third real test.** An Orchid Rose body spray film, the user's favourite so far. Its plan is now the first choice for short product films. Three new faults added to the table: lost label, cap on and off, dusty mist.
 - **Second real test.** A men's face wash film. Label and mood right, cap wrong again. The cap now gets its own sentence in every prompt.

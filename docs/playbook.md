@@ -202,7 +202,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** product page searched and every ingredient named with its source · every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** product page searched for anything usable in a frame, and every ingredient named with its source · every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 
@@ -1116,9 +1116,26 @@ Deliverable: [duration]-second [aspect ratio] concept [with/without audio]
 Show the campaign hook through action in the visuals — don't rely on unsupported on-screen
 text claims to carry it.
 
-### Find the ingredients (every product, before the prompt)
+### Research the product (every product, before the prompt)
 
-The user asked for this as a habit. Pictures often leave ingredients out, and a missing one makes the film feel incomplete. Do it for anything with ingredients, a scent or a flavour, even when the pictures show none.
+The user asked for this as a habit: look for anything that could be used in the frames, not only ingredients. Pictures often leave things out, and the website usually holds the detail that makes a film belong to one product.
+
+**What to look for**
+
+| Look for | It can become |
+|---|---|
+| Ingredients, scent notes, flavours | The opening detail, the ingredient shot, props in the last shot |
+| Texture, colour, thickness, finish | A drop, pour, swipe or foam that behaves like the real one |
+| How and when it is used | The action, the hour and the light |
+| The place, story or meaning of the name | The set |
+| Patterns, emblems, embossing, colours on the pack and box | Matching shapes, shadows, palette |
+| Materials and craft: brass, clay, wood, cloth | Surfaces and vessels |
+| Other products in the range | A shared look, or something to stay different from |
+| What the product does when handled | The hero sound |
+
+Choose for the one idea. Two or three finds used well are better than ten in one film. Offer the rest to the user as spare ideas.
+
+#### Steps for ingredients
 
 1. **Read the pictures.** List every fruit, flower, leaf, root, grain and spice in all the pictures sent. If one is unclear, say what it looks like and do not guess.
 2. **Search the brand's own website** for the exact product name and size. Open the product page and take the key ingredients or scent notes. Brands with a page per country may list different things, so check more than one.
@@ -1131,7 +1148,7 @@ The user asked for this as a habit. Pictures often leave ingredients out, and a 
 
 **Limits**
 - Plants beside a pack read as its contents. If something is only in the advert picture, say so, and suggest checking the list on the pack before a paid advert.
-- Take names from the website, not claims. Words such as "brightens" or "reduces dark spots" stay out of the film unless they are approved.
+- Take facts and names from the website, not claims. Words such as "brightens" or "reduces dark spots" stay out of the film unless they are approved.
 - Website photos are for learning what belongs there. Use the user's own product photo as the reference.
 
 **Two examples, checked 29 December 2026**
@@ -1139,7 +1156,7 @@ The user asked for this as a habit. Pictures often leave ingredients out, and a 
 | Product | In the brand's pictures | On the brand's site | What the prompt used |
 |---|---|---|---|
 | Mirissa body spray | Pineapple, mango, frangipani, leaves that look like aloe, petals that look like water lily | [This spray, UK page](https://spaceylon.co.uk/products/mirissa-body-spray-200ml): aloe vera, mango, pineapple. [Perfume in the same scent](https://lk.spaceylon.com/products/mirissa-eau-de-perfume-50ml): also water lily and jasmine | All six. Frangipani was marked as picture only |
-| True Turmeric serum | Turmeric root and powder, coconut, rice stalks, lemon | [This serum](https://lk.spaceylon.com/products/true-turmeric-vitamin-c-glow-renewing-treatment-serum-30ml): turmeric, rosehip, pineapple, marigold | Everything in the pictures, plus marigold. Rosehip and pineapple left out to avoid clutter, and the user was told |
+| True Turmeric serum | Turmeric root and powder, coconut, rice stalks, lemon | [Sri Lankan page](https://lk.spaceylon.com/products/true-turmeric-vitamin-c-glow-renewing-treatment-serum-30ml): turmeric, rosehip, pineapple, marigold; non-sticky; used at night. [UK page, full list](https://spaceylon.co.uk/products/true-turmeric-vitamin-c-glow-renewing-treatment-serum-30ml-copy): also lemon peel oil and rice bran oil. No coconut, and no pineapple in the full list | Everything in the pictures, plus marigold. Coconut is picture only. Spare idea: evening light, because it is a night serum |
 
 ### Step 2: Plan reference assets
 
@@ -2699,7 +2716,7 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 
 **Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. Test 3 did the same on a plain gold panel. **Thin letters over a busy picture are the risk, not small letters alone. [2]** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
-**Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
+**Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest and for anything else worth filming, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
 
 **Storyboard first (M2), one test.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots, so the label words must be as exact as in a one-prompt film.
 

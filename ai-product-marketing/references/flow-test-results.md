@@ -61,7 +61,7 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 
 **Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. Test 3 did the same on a plain gold panel. **Thin letters over a busy picture are the risk, not small letters alone. [2]** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
-**Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
+**Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest and for anything else worth filming, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
 
 **Storyboard first (M2), one test.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots, so the label words must be as exact as in a one-prompt film.
 
