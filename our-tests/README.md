@@ -15,6 +15,7 @@ One result is a warning. Two that agree are a rule. The rules, ready to use whil
 | `report.md` | What was made and from what, what went well, errors by weight with their likely cause, shot by shot, lessons |
 | `prompt-used.md` | The exact prompt, unchanged |
 | `next-prompt.md` | The corrected prompt and whether it has been run |
+| `edit-prompt.md` | An edit to try on the finished film, when one fault can be fixed alone |
 | `images/` | The real product pictures, stills of the film, and both side by side |
 | `film-small-copy.mp4` | A small copy of the film |
 

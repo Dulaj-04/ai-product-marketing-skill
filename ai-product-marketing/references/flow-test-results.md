@@ -37,7 +37,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 
 **Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. So give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
-**Loudness.** The clip measured -23 LUFS, quiet next to other online films. Raise it when finishing.
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. About 5 dB more is safe. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
@@ -50,7 +50,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 5. Check the light: where is the sun or lamp, and does the product obey it?
 6. Check the sound times against the picture.
 7. Name what worked first, because the next prompt must keep it.
-8. Sort each fault: fix in an editor, fix with one Flow edit, or remake. Then change only the lines that caused it.
+8. Sort each fault: fix in an editor, fix with one Flow edit, or remake. Then change only the lines that caused it. Try an edit first when the film is good and one thing is wrong; remake when light, movement and shape are all wrong. Do not repeat wording that already failed.
 9. Write a full report in the `our-tests` folder of the GitHub repository: what was made and from what, what went well, errors by weight and cause, lessons, next prompt. Then update section 1 here, and move a rule up or down if the new test agrees or disagrees.
 
 ## 3. Tests so far

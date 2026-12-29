@@ -26,7 +26,7 @@
 
 | Weight | Error | Likely cause |
 |---|---|---|
-| **Serious** | **Wrong cap.** The real clear cap is as wide as the bottle and covers the whole spray head. Flow made a small cap over the nozzle only | The prompt said just "clear cap on". It is pale and hard to see in both pictures |
+| **Serious** | **Wrong cap.** The real clear cap is almost as wide as the bottle (about 95%) and covers the whole spray head. Flow made a small cap over the nozzle only | The prompt said just "clear cap on". It is pale and hard to see in both pictures |
 | **Serious** | **Wrong collar.** The real one is smooth with a few small flower emblems. Flow covered it in a lattice | Our prompt said "patterned gold collar" and asked for a macro of it |
 | **Serious** | **Ring gone, shoulder added.** The real body meets a flat gold ring as wide as the bottle. Flow removed it and drew a sloping orange shoulder | Never described |
 | **Serious** | Thin lettering broken in the last shot: the brand name and the lines under "Body Spray" | About 20 pixels high in the film, and small in the photos too |
@@ -35,7 +35,7 @@
 | Medium | First 2 s show no product | Our plan |
 | Medium | Mist looks like splashed drops, after half a second of empty sky | "Burst" and "droplet" |
 | Small | Bottle is a little over half the frame height, not two thirds. Pineapple cut by the edge | A share of the frame is a loose instruction |
-| Small | No silence before the last note. Film is quiet at -23 LUFS | Fix in an editor |
+| Small | No silence before the last note. Film is quiet at -20 LUFS, highest peak -6.5 dBTP | Fix in an editor |
 
 The barcode at the left edge is **not** an error. It is on the real bottle.
 
@@ -60,6 +60,27 @@ The barcode at the left edge is **not** an error. It is on the real bottle.
 7. Start with the product.
 8. **Checking a film only against itself is not enough.** Our first review praised this collar, because it was the same in every shot. The real photo showed it was wrong.
 
+## A second review
+
+Another AI agent reviewed the same film. We checked its claims against the film and the photos.
+
+| Its claim | Our check |
+|---|---|
+| Cap, collar and gold band are wrong | Agrees with ours |
+| Small text is scrambled in the last shot | Agrees. Lay the real label over 7 to 10 s |
+| Foam never fills the frame | Agrees |
+| Loudness is about -20 LUFS | **It was right, we were wrong.** We had measured a mono copy, which read -23 |
+| Fix the cap with one edit before remaking | Adopted. It keeps a film that is otherwise good |
+| Fix the reveal with a second edit | Not adopted. It repeats "the foam covers the whole frame" from the same low angle, which already failed, and it asks an edit for new movement |
+| If remaking, keep a macro of the collar | Not adopted. The collar is about 85 pixels wide in the photo, too small to copy closely |
+
+It did not mention the flat light or the drops in the mist.
+
 ## Next
 
-[The corrected prompt](next-prompt.md). If the thin lettering or cap still fails, lay the real photo over the last shot, as in the finishing and testing guide.
+1. [The cap edit](edit-prompt.md), one or two tries.
+2. If the cap is right: lay the real label over the last shot, trim about the first second, raise the sound by 5 dB.
+3. If the cap is still wrong: remake.
+
+
+The remake uses [the corrected prompt](next-prompt.md). If the thin lettering or cap still fails, lay the real photo over the last shot, as in the finishing and testing guide.
