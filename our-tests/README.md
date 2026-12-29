@@ -6,14 +6,17 @@
 |---|---|---|---|---|
 | [1](test-01-orange-body-spray/report.md) | Orange body spray, beach at sunset | 10 s, 9:16 | Timing good, cap and collar wrong | Describe the pack from the photo, part by part |
 | [2](test-02-mens-face-wash/report.md) | Men's face wash tube on dark stone | 10 s, 9:16 | Close to ready. Label perfect, cap wrong | The cap needs its own sentence |
+| [3](test-03-orchid-rose-body-spray/report.md) | Orchid Rose body spray, dark purple studio | 10 s, 9:16 | **Best so far, the user's favourite.** Cap and label right, one close shot invented | Go straight to the product, and give every shot its own size |
 
-## What both tests agree on
+## What the tests agree on
 
-- **Flow swaps the cap for a common one unless it is described exactly.** Seen in both.
-- Cut times, props and the closing note can be trusted.
-- "Macro" without named edges comes back as a medium shot.
-- Two front views of the whole product come back as the same picture.
-- A written half second of silence is ignored.
+- **Flow often swaps the cap for a common one.** Seen in tests 1 and 2. Test 3 got a detailed cap and collar right, but left the clear cap off in one shot.
+- **Letters on a plain panel hold**, even at about 11 pixels. Seen in tests 2 and 3.
+- **Films come out quiet**, from -19.7 to -23.4 LUFS. Seen in all three.
+- In tests 1 and 2, cut times, props and the closing note can be trusted.
+- In tests 1 and 2, "macro" without named edges came back as a medium shot.
+- In tests 1 and 2, two front views of the whole product came back as the same picture. Test 3 used five different sizes and avoided it.
+- In tests 1 and 2, a written half second of silence was ignored.
 
 One result is a warning. Two that agree are a rule. The rules, ready to use while writing prompts, are in the [Flow test results guide](../ai-product-marketing/references/flow-test-results.md).
 

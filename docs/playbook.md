@@ -154,15 +154,15 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of two films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own tests of three films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
-| **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Both films | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
+| **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Films 1 and 2 | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
 | Changed collar, band or shoulder | Film 1 | Each part from the top down, then "no lattice pattern, no sloping shoulder", or whatever is wrong for this pack |
 | Broke thin letters over a busy picture | Film 1 | One close shot of the brand name, a large last shot, and advice to lay the real photo over it |
-| Made two nearly identical front shots | Both films | A different framing for each product shot: "from the cap up to the label", then "the full product" |
-| Gave a medium shot when asked for a macro | Both films | "[Part] fills the frame from side to side", naming what touches each edge |
+| Made two nearly identical front shots | Films 1 and 2 | A different framing for each product shot: "from the cap up to the label", then "the full product" |
+| Gave a medium shot when asked for a macro | Films 1 and 2 | "[Part] fills the frame from side to side", naming what touches each edge |
 | Lit the product flat, no glow | Film 1 | "[Light source] is visible just behind [edge]", and what it does to the product |
 | Foam or a change that never built up | Film 2 | "From the first frame there are already [signs]", then "by [time] it is [end state]" |
 | Smoke or steam seemed to come out of the product | Film 2 | "Smoke rises only from [source] at the [side]. The air behind the product is clear" |
@@ -170,7 +170,12 @@ From our own tests of two films. This list is not optional. Go through it line b
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Both films | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all three | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| **Lost the label and invented artwork in a close shot** | Film 3 | "[Edge of the label] crosses the [lower third] of the frame. No new flowers or pictures on the pack" |
+| Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
+| Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |
+
+**Start from the plan that worked best.** Film 3 is the user's favourite: product in the first frame behind its own flower, a drop that moves from flower to pack, the label alone, mist on the flower, then the whole product. Every shot has its own size. Use it as the first choice for short product films, and avoid opening on scenery. Details are in the results guide.
 
 Leave out only the lines for things the film does not have, such as foam or smoke. Details and the wording that failed are in `references/flow-test-results.md`. After each new test, update this table too.
 
@@ -2604,7 +2609,7 @@ No music, no dialogue, no on-screen text, no people, no extra bottles, no label 
 
 Read this before writing any Google Flow prompt, and whenever the user shares a video made from one. It is the only guide built on our own prompts, so where it disagrees with another guide, follow this one.
 
-**How sure we are.** Two tests so far. A fault seen once is a warning. **[2]** marks what both tests showed: treat it as a rule. Videos are checked as stills and sound is measured, not heard.
+**How sure we are.** Three tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
 
 ### Contents
 
@@ -2623,6 +2628,15 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 - Naming the closing low note. It lands exactly on the last cut. **[2]**
 - Naming the spray sound. The spray sounded when it was seen, at about 5.6 s, not at the written 5 s.
 
+**The plan the user liked most (test 3), use it as the first choice for a short product film**
+1. The product is in the first frame, soft behind a close detail that belongs to it, such as its flower. No scenery first.
+2. The same small thing moves on to the pack: a drop on the petal, then a drop on the artwork.
+3. The label alone, almost as wide as the frame, with one light crossing it.
+4. The effect, such as mist, meets the ingredient.
+5. The whole product, large and still, about 70% of the height or more.
+
+Every shot has a different size. Two or three colours, all from the pack. Bright notes on the cuts, a sound for each visible event, a long fade.
+
 **Did not work, write it differently**
 
 | We wrote | We got | Write instead |
@@ -2640,12 +2654,15 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 | "Slowly rubbing, so the cream turns into dense foam" in 2 s | Spread cream, a few bubbles | Start half begun: "from the first frame there are already small bubbles", then describe the end: "a thick, airy layer standing above the fingers by 6.5 seconds" |
 | Smoke "far behind" the product | It rose from the product's corner | Give it a source and a side: "only from the bowl at the far left. The air behind the product is clear" |
 | Hands in two shots | The palm changed direction, a stray hand at the edge | Write which way the fingers point, and "nothing else in frame" |
+| A close shot of the artwork (test 3) | The gold label vanished and a lifelike orchid was printed in its place | Keep a landmark: "the top edge of the gold label crosses the lower third of the frame", then "no new flowers or pictures on the pack" |
+| The top of the bottle in more than one shot (test 3) | Clear cap missing in the first, on in the last | "Clear cap on" in every shot that shows the top |
+| Warm light on mist against black (test 3) | Beige mist with specks like dust | "Fine white mist, cool light on it, no specks, no dust" |
 
-**The photo decides.** An adjective is an order: write only what is true of the photo. Give one clean, large, plain photo as the product. An advert picture with fruit and splashes is for mood only.
+**The photo decides. An adjective is an order: write only what is true of the photo. Give one clean, large, plain photo as the product. An advert picture with fruit and splashes is for mood only.
 
-**Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. **Thin letters over a busy picture are the risk, not small letters alone.** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
+**Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. Test 3 did the same on a plain gold panel. **Thin letters over a busy picture are the risk, not small letters alone. [2]** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
-**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, and the third -19.7. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
@@ -2666,8 +2683,8 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 | Test | Product | Verdict | Biggest lesson |
 |---|---|---|---|
 | 1, 29 December 2026 | Orange body spray on a beach, 10 s, 9:16 | Timing, props and title good. Cap and collar not the real ones, light flat | Describe the pack from the photo, part by part |
-
 | 2, 29 December 2026 | Men's face wash tube on dark stone, 10 s, 9:16 | Close to ready. Label, shape and mood right, cap wrong, foam weak | The cap needs its own sentence |
+| 3, 29 December 2026 | Orchid Rose body spray, dark purple studio, 10 s, 9:16 | Best so far. Cap, collar and label right. One artwork shot invented, clear cap missing once | Go straight to the product, every shot its own size |
 
 Full reports with pictures, prompts and the next prompt to try are in the `our-tests` folder on GitHub. They are not in the zip.
 

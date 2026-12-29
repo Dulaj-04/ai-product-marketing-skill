@@ -81,7 +81,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
 
-**Honest limits:** only two prompts have been test-run in Google Flow so far ([reports](our-tests/README.md)), videos were not played with sound, and no sales results were studied.
+**Honest limits:** only three films from our prompts have been checked so far ([reports](our-tests/README.md)), videos were not played with sound, and no sales results were studied.
 
 ## Folders
 

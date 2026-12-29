@@ -240,15 +240,15 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of two films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own tests of three films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
-| **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Both films | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
+| **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Films 1 and 2 | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
 | Changed collar, band or shoulder | Film 1 | Each part from the top down, then "no lattice pattern, no sloping shoulder", or whatever is wrong for this pack |
 | Broke thin letters over a busy picture | Film 1 | One close shot of the brand name, a large last shot, and advice to lay the real photo over it |
-| Made two nearly identical front shots | Both films | A different framing for each product shot: "from the cap up to the label", then "the full product" |
-| Gave a medium shot when asked for a macro | Both films | "[Part] fills the frame from side to side", naming what touches each edge |
+| Made two nearly identical front shots | Films 1 and 2 | A different framing for each product shot: "from the cap up to the label", then "the full product" |
+| Gave a medium shot when asked for a macro | Films 1 and 2 | "[Part] fills the frame from side to side", naming what touches each edge |
 | Lit the product flat, no glow | Film 1 | "[Light source] is visible just behind [edge]", and what it does to the product |
 | Foam or a change that never built up | Film 2 | "From the first frame there are already [signs]", then "by [time] it is [end state]" |
 | Smoke or steam seemed to come out of the product | Film 2 | "Smoke rises only from [source] at the [side]. The air behind the product is clear" |
@@ -256,7 +256,12 @@ From our own tests of two films. This list is not optional. Go through it line b
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Both films | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all three | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| **Lost the label and invented artwork in a close shot** | Film 3 | "[Edge of the label] crosses the [lower third] of the frame. No new flowers or pictures on the pack" |
+| Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
+| Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |
+
+**Start from the plan that worked best.** Film 3 is the user's favourite: product in the first frame behind its own flower, a drop that moves from flower to pack, the label alone, mist on the flower, then the whole product. Every shot has its own size. Use it as the first choice for short product films, and avoid opening on scenery. Details are in the results guide.
 
 Leave out only the lines for things the film does not have, such as foam or smoke. Details and the wording that failed are in `references/flow-test-results.md`. After each new test, update this table too.
 
