@@ -102,6 +102,13 @@ Decide what images/videos/audio the user needs to supply, and what job each one 
 the reference set small and purposeful — 1-3 assets beats a crowded board. Full guidance in
 `references/spec-ad-workflow.md`.
 
+**Read the product photo before writing.** This step is required, because skipping it gave a real bottle the wrong cap in our first real test.
+1. Look at the real photo. If there is none, ask for it, and call anything you write a draft until it comes.
+2. Write down the pack from the top down: each part, its width against the body, smooth or embossed, clear or solid, and what sits on what. Include pale and see-through parts, which are easy to miss.
+3. Put that description in the prompt, with one short line naming the likely wrong versions ("no small inner cap, no lattice pattern").
+4. Remove every describing word that is not true of the photo. "Patterned" will be drawn as a pattern.
+5. Ask for one large, plain photo as the product, about 1,000 pixels high or more. A busy advert picture is for mood only.
+
 ### 5. Build the prompt
 Use the formula and reference-role syntax in `references/prompt-formulas.md`. For anything
 longer than a single beat, write it as explicit timestamped segments (e.g. `0.0-2.3s: ...`,
@@ -189,7 +196,7 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 3. **Low and soft beats loud and bright.** A rounded sub note, a weighted click, a felt piano. No harsh whooshes, no trailer booms on every cut.
 4. **Space.** 3 to 4 layers at most: room tone, one bed of music, detail sounds, one low accent.
 5. **Hook with sound in the first half second**, then pull back.
-6. **Air before the reveal.** Drop almost everything for 0.3 to 0.5 s just before the hero shot, then one soft low hit.
+6. **Air before the reveal.** Drop almost everything for 0.3 to 0.5 s just before the hero shot, then one soft low hit. Cut this gap in an editor: Flow ignored it in our test.
 7. **Let it end.** Resolve to one note or a room-tone tail over the last 1.5 s. No sudden chop, no fade in the middle of a phrase.
 8. **Cuts on beats.** In the studied clips, generated music landed on cuts no more often than chance. Write the cut times and tempo together: 60 or 120 BPM for cuts on whole seconds, 80 BPM for every 1.5 s, 100 BPM for every 1.2 s. If it still misses, fix it in the edit.
 9. **Low pitch reads as bigger** (Georgia Tech ad research). Use lower tones for solid, heavy or large products, higher and lighter for small, fresh or delicate ones.
@@ -235,14 +242,14 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 
 ```
 [10]-second product film, [9:16], [5] shots with clean cuts.
-@Product is the exact product: same shape, colours, cap and label in every shot. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
+@Product is the exact product: same shape, colours, cap and label in every shot. From the top down: [each part, its width against the body, smooth or embossed]. No [likely wrong version]. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
 Look: [one set]. [One key light and its direction]. Palette: [3 colours]. [Lens feel].
 [0-1.5s] HOOK: [size, angle]. [One event]. [Camera].
-[1.5-3.5s] DETAIL: macro of [exact named part]. [Light movement].
+[1.5-3.5s] DETAIL: macro of [a part the photo shows large and sharp]. [Light movement].
 [3.5-5.5s] ACTION: [cause, so effect]. [Camera].
 [5.5-7.5s] PAYOFF: [peak moment], brief slow motion.
 [7.5-10s] HOLD: @Product centred, upright, label to camera, very slow push-in, almost still to the last frame.
-Music: [tempo, 2 to 3 instruments, mood], builds to 7s, drops out for half a second, one soft low note on the final shot.
+Music: [tempo, 2 to 3 instruments, mood], builds to 7s, one soft low note on the final shot.
 Sound effects: [hero sound at time], [detail sound at time]. Close, dry, natural.
 Ending: music resolves to one held note and quiet room tone.
 No dialogue, no on-screen text, no extra products, no other logos, no label changes, no camera shake.
@@ -250,7 +257,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 

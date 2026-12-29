@@ -109,7 +109,7 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 3. **Low and soft beats loud and bright.** A rounded sub note, a weighted click, a felt piano. No harsh whooshes, no trailer booms on every cut.
 4. **Space.** 3 to 4 layers at most: room tone, one bed of music, detail sounds, one low accent.
 5. **Hook with sound in the first half second**, then pull back.
-6. **Air before the reveal.** Drop almost everything for 0.3 to 0.5 s just before the hero shot, then one soft low hit.
+6. **Air before the reveal.** Drop almost everything for 0.3 to 0.5 s just before the hero shot, then one soft low hit. Cut this gap in an editor: Flow ignored it in our test.
 7. **Let it end.** Resolve to one note or a room-tone tail over the last 1.5 s. No sudden chop, no fade in the middle of a phrase.
 8. **Cuts on beats.** In the studied clips, generated music landed on cuts no more often than chance. Write the cut times and tempo together: 60 or 120 BPM for cuts on whole seconds, 80 BPM for every 1.5 s, 100 BPM for every 1.2 s. If it still misses, fix it in the edit.
 9. **Low pitch reads as bigger** (Georgia Tech ad research). Use lower tones for solid, heavy or large products, higher and lighter for small, fresh or delicate ones.
@@ -155,14 +155,14 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 
 ```
 [10]-second product film, [9:16], [5] shots with clean cuts.
-@Product is the exact product: same shape, colours, cap and label in every shot. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
+@Product is the exact product: same shape, colours, cap and label in every shot. From the top down: [each part, its width against the body, smooth or embossed]. No [likely wrong version]. Label faces camera and stays sharp. Use @Product only as reference; never show the reference photo itself.
 Look: [one set]. [One key light and its direction]. Palette: [3 colours]. [Lens feel].
 [0-1.5s] HOOK: [size, angle]. [One event]. [Camera].
-[1.5-3.5s] DETAIL: macro of [exact named part]. [Light movement].
+[1.5-3.5s] DETAIL: macro of [a part the photo shows large and sharp]. [Light movement].
 [3.5-5.5s] ACTION: [cause, so effect]. [Camera].
 [5.5-7.5s] PAYOFF: [peak moment], brief slow motion.
 [7.5-10s] HOLD: @Product centred, upright, label to camera, very slow push-in, almost still to the last frame.
-Music: [tempo, 2 to 3 instruments, mood], builds to 7s, drops out for half a second, one soft low note on the final shot.
+Music: [tempo, 2 to 3 instruments, mood], builds to 7s, one soft low note on the final shot.
 Sound effects: [hero sound at time], [detail sound at time]. Close, dry, natural.
 Ending: music resolves to one held note and quiet room tone.
 No dialogue, no on-screen text, no extra products, no other logos, no label changes, no camera shake.
@@ -170,7 +170,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 
@@ -2607,7 +2607,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 | "Foam fills the whole frame" from a low angle | Sea, horizon and sky stayed in view, so the reveal was only a cut | Look straight down, "no horizon, no sky", and say when the frame is fully white |
 | "The foam draws back and reveals the bottle" | The water came in | Start the shot with the water already leaving: "from the first frame, the water slides away from the rock" |
 | "Sun from behind", and separately "soft neutral light on the label" | Flat, even front light. The liquid did not glow | Put the sun in the picture: "the sun is visible just behind the bottle's right edge, the liquid is the brightest thing in the frame". Mention front light only as "a faint fill" |
-| "Macro of the collar" | A medium close-up with cap, shoulder and half the label | Name the edges: "the collar fills the frame from side to side, no label visible" |
+| "Macro of" a part, with no edges named | A medium close-up with cap, shoulder and half the label | Name what touches each edge: "the gold band crosses the top of the frame, the brand name fills the rest from side to side" |
 | "One burst of fine mist" | Half a second of empty sky, then separate water drops, some of them grey | "A soft cloud, like breath in cold air, no separate drops, already in frame at the first instant" |
 | "Two thirds of the frame height" | A little over half | Name the gaps: "the cap almost touches the top of the frame, the rock only just shows at the bottom" |
 | Silence for half a second before the last note | No gap at all | Do not rely on it. Cut the gap in an editor |

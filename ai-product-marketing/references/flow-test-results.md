@@ -28,7 +28,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 | "Foam fills the whole frame" from a low angle | Sea, horizon and sky stayed in view, so the reveal was only a cut | Look straight down, "no horizon, no sky", and say when the frame is fully white |
 | "The foam draws back and reveals the bottle" | The water came in | Start the shot with the water already leaving: "from the first frame, the water slides away from the rock" |
 | "Sun from behind", and separately "soft neutral light on the label" | Flat, even front light. The liquid did not glow | Put the sun in the picture: "the sun is visible just behind the bottle's right edge, the liquid is the brightest thing in the frame". Mention front light only as "a faint fill" |
-| "Macro of the collar" | A medium close-up with cap, shoulder and half the label | Name the edges: "the collar fills the frame from side to side, no label visible" |
+| "Macro of" a part, with no edges named | A medium close-up with cap, shoulder and half the label | Name what touches each edge: "the gold band crosses the top of the frame, the brand name fills the rest from side to side" |
 | "One burst of fine mist" | Half a second of empty sky, then separate water drops, some of them grey | "A soft cloud, like breath in cold air, no separate drops, already in frame at the first instant" |
 | "Two thirds of the frame height" | A little over half | Name the gaps: "the cap almost touches the top of the frame, the rock only just shows at the bottom" |
 | Silence for half a second before the last note | No gap at all | Do not rely on it. Cut the gap in an editor |

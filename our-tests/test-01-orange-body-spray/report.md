@@ -12,6 +12,22 @@
 | **Verdict** | Good timing and a tidy film. **Not usable as a client film, because the cap and collar are not the real ones** |
 | **Checked by** | Every frame for cuts, 40 stills, label and cap enlarged beside the real photo. Sound measured, not heard |
 
+## What was given, what came out, what is different
+
+![The two photos given to Flow and the film](images/given-and-made.jpg)
+
+| Part | Real bottle | Flow's bottle | Match |
+|---|---|---|---|
+| Clear cap | Tall and straight, about 95% of the bottle's width, covers spray head and collar | Small, about 45% of the width, covers the nozzle only | **No** |
+| Collar | Smooth gold, one row of small flower emblems | Lattice pattern all over | **No** |
+| Gold band | Flat, as wide as the bottle, right above the orange body | Missing | **No** |
+| Top of the orange body | Straight up to the band | Sloping shoulder and short neck | **No** |
+| Brand name and small lines | Readable | Broken in the last shot, brand name clean in the close shot | **Partly** |
+| Main title, frame, flowers, barcode | | The same to the eye | Yes |
+| Body shape and colour | Tall, straight, bright orange | The same shape, a little browner in the evening light | Yes |
+
+![The small text, real and made](images/small-text.jpg)
+
 ## What it did well
 
 - All four cuts landed within 0.05 s of the written times.
@@ -59,6 +75,20 @@ The barcode at the left edge is **not** an error. It is on the real bottle.
 6. Name the edges of the frame instead of a share of it.
 7. Start with the product.
 8. **Checking a film only against itself is not enough.** Our first review praised this collar, because it was the same in every shot. The real photo showed it was wrong.
+
+## So it does not happen again
+
+These are now steps in the skill, not only notes here.
+
+| Mistake | What the skill must do now |
+|---|---|
+| Cap and collar described from memory in four words | Study the photo and write the pack description part by part before any shot. No photo, no final prompt |
+| A word that was not true of the photo | Check each describing word against the photo |
+| Close shot of a tiny part | Aim close shots only at parts that are large and sharp in the photo |
+| Sun "from behind" with front light | Put the light source in the picture |
+| "Fills the frame", "two thirds" | Name what touches each edge |
+| No product in the first seconds | Open on the product or a part only it has |
+| Judged without the real photo | Compare part by part with the photo before giving a verdict |
 
 ## A second review
 
