@@ -292,7 +292,7 @@ Look: black slate table, deep charcoal background, one warm key light from upper
 [3.5-5.5s] A clean hand snaps one large button in two at eye level, tiny crumbs fall. Slow motion at the snap.
 [5.5-7.5s] Buttons fall in slow motion around the standing pouch and land on the slate; none cross the label. Slow push-in.
 [7.5-10s] The pouch stands centred with a few buttons at its base, one soft light sweep crosses it left to right, then stillness to the last frame.
-Music: 60 BPM, low cello and soft felt piano, sparse and warm, gently rising until 7 seconds, then silence for half a second, then one deep soft note.
+Music: 60 BPM, low cello and soft felt piano, sparse and warm, gently rising until 7 seconds, then one deep soft note.
 Sound effects: a small solid tap at 0.5s, thick silky pouring from 1.5s, one crisp dry chocolate snap at 4.5s with the music lowered, soft taps of buttons at 6s. Close and natural.
 Ending: the last note fades into quiet room tone.
 No dialogue, no on-screen text, no dark chocolate, no other brands, no change to the label, no camera shake.
