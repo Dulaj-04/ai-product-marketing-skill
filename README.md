@@ -42,7 +42,8 @@ Then ask Claude something like:
 | | [Camera and motion](ai-product-marketing/references/camera-and-motion.md) | Words for camera, light and movement |
 | **Build** | [Prompt formulas](ai-product-marketing/references/prompt-formulas.md) | How to write the prompt and name each reference |
 | | [Long films](ai-product-marketing/references/long-films.md) | Joining short clips, beat plans, two complete films |
-| **Check and post** | [Restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md) | What to rule out, known faults, final checklist |
+| **Check and post** | [Flow test results](ai-product-marketing/references/flow-test-results.md) | What our own prompts gave, and better wording |
+| | [Restrictions and checks](ai-product-marketing/references/negative-prompts-and-qa.md) | What to rule out, known faults, final checklist |
 | | [Finishing and testing](ai-product-marketing/references/finishing-and-testing.md) | True promises, real labels over a shot, colour, sound, export, comparing versions |
 | | [Audience feedback](ai-product-marketing/references/audience-feedback.md) | What viewers complain about and praise, with fixes |
 | | [Social versions](ai-product-marketing/references/social-versions.md) | TikTok, Instagram and Shorts, captions, tests, creator style |
@@ -78,14 +79,14 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
 
-**Honest limits:** the prompts have not been test-run in Google Flow yet, videos were not played with sound, and no sales results were studied.
+**Honest limits:** only one prompt has been test-run in Google Flow so far ([result](ai-product-marketing/references/flow-test-results.md)), videos were not played with sound, and no sales results were studied.
 
 ## Folders
 
 ```
 ai-product-marketing/        the skill
   SKILL.md                   start here: principles, workflow, ready prompts
-  references/                16 guides, opened when needed
+  references/                17 guides, opened when needed
 sri-lanka-product-films/     only a pointer: that skill has its own repository
 docs/
   what-we-learned.md         everything the study taught, in one read

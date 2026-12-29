@@ -2,6 +2,10 @@
 
 Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study log](research/study-log.md).
 
+## 29 December 2026
+
+- **First real test in Google Flow.** An orange body spray film made from one of our prompts, compared shot by shot. New guide with what worked, what failed, better wording and a corrected prompt.
+
 ## 27 December 2026
 
 - **Two Gemini reveal clips** sent by the user, viewed as stills. Strategies 277 and 278, a list of what to copy and what to fix, and one ready serum prompt.
@@ -30,5 +34,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Test prompts and methods in Google Flow, then correct the guides with the results.
+- Test more prompts and methods in Google Flow (one done), then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

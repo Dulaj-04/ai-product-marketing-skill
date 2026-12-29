@@ -113,6 +113,7 @@ rules**, write the audio lines from the **Premium sound guide**, and start from 
 prompt template** below.
 
 ### 6. Add restrictions and QA
+Check the wording against section 1 of `references/flow-test-results.md`, the only guide from real tests of these prompts.
 Append a negative-constraint block matched to the product category from
 `references/negative-prompts-and-qa.md`. If the user is reviewing an already-generated video,
 use the QA checklist and known-failure-modes list in that same file to diagnose what's wrong.
@@ -136,6 +137,8 @@ clarifying question, and only if the product category or platform is genuinely u
 no way to tell if this is a beverage or a beauty product).
 
 ## Troubleshooting a bad generation
+
+When the user shares any video made from a prompt, good or bad, follow section 2 of `references/flow-test-results.md`: name what worked and what failed, give a corrected prompt, and record the lesson.
 
 When the user shares a generated video/image that isn't working:
 1. Identify the specific failed beat or element (garbled logo text, warped label, product
@@ -349,6 +352,7 @@ Read only the files relevant to the current task. Do not load all of them for a 
 
 | File | Contents | Read when |
 |---|---|---|
+| `references/flow-test-results.md` | What our own prompts gave in Flow: wording that worked, wording that failed and its replacement, how to review a returned video, a corrected prompt | Before any Flow prompt; the user shares a video made from one |
 | `references/negative-prompts-and-qa.md` | Categorized restriction blocks, known real-world failure modes, pre-publish QA checklist, common mistakes | Finishing any prompt; diagnosing a bad generation |
 | `references/finishing-and-testing.md` | What must be true, repair or remake, real label over a shot, colour order, sound tracks, export, viewer questions, fair comparisons | The clips are made; the film makes a promise; exporting, or testing versions |
 | `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |
