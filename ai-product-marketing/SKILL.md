@@ -108,6 +108,8 @@ the reference set small and purposeful — 1-3 assets beats a crowded board. Ful
 3. Put that description in the prompt, with one short line naming the likely wrong versions ("no small inner cap, no lattice pattern").
 4. Remove every describing word that is not true of the photo. "Patterned" will be drawn as a pattern.
 5. Ask for one large, plain photo as the product, about 1,000 pixels high or more. A busy advert picture is for mood only.
+6. **List every ingredient.** Write down each fruit, flower, leaf and spice in the brand's own picture, and check the list against the product page. Name them all in the prompt, in the ingredient shot and again in the last shot. Leave none out without telling the user. If the picture and the page differ, say so.
+7. **Describe the label's frame as it is.** A plain line is "one thin plain line", never "ornamental" or "decorative".
 
 ### 5. Build the prompt
 Use the formula and reference-role syntax in `references/prompt-formulas.md`. For anything
@@ -240,13 +242,13 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of three films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own tests of four films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
 | **Swapped the cap for a common one** (small nozzle cap, flip-top lid) | Films 1 and 2 | "The cap is [shape], [width against the body], [surface], [lettering]. It is not [the common version: no flip-top, no thumb notch, no small inner cap]." |
 | Changed collar, band or shoulder | Film 1 | Each part from the top down, then "no lattice pattern, no sloping shoulder", or whatever is wrong for this pack |
-| Broke thin letters over a busy picture | Film 1 | One close shot of the brand name, a large last shot, and advice to lay the real photo over it |
+| Broke thin letters over a busy picture | Films 1 and 4 | One close shot of the brand name, a large last shot, and advice to lay the real photo over it |
 | Made two nearly identical front shots | Films 1 and 2 | A different framing for each product shot: "from the cap up to the label", then "the full product" |
 | Gave a medium shot when asked for a macro | Films 1 and 2 | "[Part] fills the frame from side to side", naming what touches each edge |
 | Lit the product flat, no glow | Film 1 | "[Light source] is visible just behind [edge]", and what it does to the product |
@@ -256,8 +258,11 @@ From our own tests of three films. This list is not optional. Go through it line
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all three | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
-| **Lost the label and invented artwork in a close shot** | Film 3 | "[Edge of the label] crosses the [lower third] of the frame. No new flowers or pictures on the pack" |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all four | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| **Lost the label or the artwork in a close shot, and invented a new one** | Films 3 and 4 | "[Edge of the label] crosses the [lower third] of the frame. [The real artwork] is visible around it, exactly as in @Product. No new flowers or pictures on the pack" |
+| **Drew a scrollwork border in place of a plain line** | Film 4 | "The label's frame is [one thin plain line, its corners]. No scrolls, no leaves on the line, no added dividing lines" |
+| Left an ingredient out of the last shot | Film 4 | Every ingredient by name in the last shot, each with its place |
+| Mist became thick, swirling smoke | Film 4 | "Thin, even, see-through mist, no swirls, no smoke" |
 | Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
 | Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |
 
