@@ -2,7 +2,7 @@
 
 Read this before writing any Google Flow prompt, and whenever the user shares a video made from one. It is the only guide built on our own prompts, so where it disagrees with another guide, follow this one.
 
-**How sure we are.** One test so far. A fault seen once is a warning, not a law. Videos are checked as stills and sound is measured, not heard.
+**How sure we are.** Two tests so far. A fault seen once is a warning. **[2]** marks what both tests showed: treat it as a rule. Videos are checked as stills and sound is measured, not heard.
 
 ## Contents
 
@@ -13,31 +13,37 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 ## 1. Rules from the tests
 
 **Worked, keep doing it**
-- Timed shots with clean cuts. All four cuts landed within 0.05 s of the written times.
-- "The same in every shot that shows the bottle" for props. Fruit, flowers and rock stayed in place.
-- "The bottle never moves, bends or floats", with a slow push-in. The body, artwork and main title held in every shot.
+- Timed shots with clean cuts. Seven of eight cuts landed within 0.05 s of the written times, the other 0.08 s early. **[2]**
+- "The same in every shot that shows the bottle" for props. Fruit, flowers, bowl and rock stayed in place. **[2]**
+- "The bottle never moves, bends or floats", with a slow push-in. The body, artwork and main title held in every shot. **[2]**
+- Describing the outline, the pattern and the label panel in full. All three came back right in test 2.
 - A last shot of 3 s with one quiet movement away from the product.
-- Naming the spray sound and the closing low note. Both appear, the note exactly on the last cut. The spray sounded when it was seen, at about 5.6 s, not at the written 5 s.
+- Naming the closing low note. It lands exactly on the last cut. **[2]**
+- Naming the spray sound. The spray sounded when it was seen, at about 5.6 s, not at the written 5 s.
 
 **Did not work, write it differently**
 
 | We wrote | We got | Write instead |
 |---|---|---|
-| "Clear cap on", "patterned gold collar" | A small wrong cap, an invented lattice, a missing gold ring | Describe the top of the pack from the photo, part by part, from the top down: how wide the cap is against the body, what is smooth, what is embossed. Then name what is not there |
+| "Clear cap on", "patterned gold collar"; "short matte black round cap" **[2]** | A small wrong cap, an invented lattice, a missing gold ring; a flip-top lid with a notch in place of a plain screw cap | Describe the top of the pack from the photo, part by part, from the top down: how wide the cap is against the body, what is smooth, what is embossed. Then name what is not there. **The cap always gets its own sentence:** shape, width, surface, lettering, how it opens, what it is not |
 | "Macro of" a part that is tiny in the photo | A beautiful, invented part | Aim close shots only at parts the photo shows large and sharp |
 | "Foam fills the whole frame" from a low angle | Sea, horizon and sky stayed in view, so the reveal was only a cut | Look straight down, "no horizon, no sky", and say when the frame is fully white |
 | "The foam draws back and reveals the bottle" | The water came in | Start the shot with the water already leaving: "from the first frame, the water slides away from the rock" |
 | "Sun from behind", and separately "soft neutral light on the label" | Flat, even front light. The liquid did not glow | Put the sun in the picture: "the sun is visible just behind the bottle's right edge, the liquid is the brightest thing in the frame". Mention front light only as "a faint fill" |
-| "Macro of" a part, with no edges named | A medium close-up with cap, shoulder and half the label | Name what touches each edge: "the gold band crosses the top of the frame, the brand name fills the rest from side to side" |
+| "Macro of" a part, with no edges named **[2]** | A medium close-up with cap, shoulder and half the label | Name what touches each edge: "the gold band crosses the top of the frame, the brand name fills the rest from side to side" |
 | "One burst of fine mist" | Half a second of empty sky, then separate water drops, some of them grey | "A soft cloud, like breath in cold air, no separate drops, already in frame at the first instant" |
-| "Two thirds of the frame height" | A little over half | Name the gaps: "the cap almost touches the top of the frame, the rock only just shows at the bottom" |
-| Silence for half a second before the last note | No gap at all | Do not rely on it. Cut the gap in an editor |
+| "Two thirds of the frame height" | A little over half in test 1, right in test 2 | To be safe, name the gaps: "the cap almost touches the top of the frame, the rock only just shows at the bottom" |
+| Silence for half a second before the last note **[2]** | No gap | Do not rely on it. Cut the gap in an editor |
+| Two front views of the whole product **[2]** | Nearly the same picture twice | Make the earlier one a part, a low angle or an edge |
+| "Slowly rubbing, so the cream turns into dense foam" in 2 s | Spread cream, a few bubbles | Start half begun: "from the first frame there are already small bubbles", then describe the end: "a thick, airy layer standing above the fingers by 6.5 seconds" |
+| Smoke "far behind" the product | It rose from the product's corner | Give it a source and a side: "only from the bowl at the far left. The air behind the product is clear" |
+| Hands in two shots | The palm changed direction, a stray hand at the edge | Write which way the fingers point, and "nothing else in frame" |
 
 **The photo decides.** An adjective is an order: write only what is true of the photo. Give one clean, large, plain photo as the product. An advert picture with fruit and splashes is for mood only.
 
-**Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. So give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
+**Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. **Thin letters over a busy picture are the risk, not small letters alone.** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
-**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. About 5 dB more is safe. Measure the stereo file itself: a mono copy read 3 dB too low.
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
@@ -58,5 +64,7 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 | Test | Product | Verdict | Biggest lesson |
 |---|---|---|---|
 | 1, 29 December 2026 | Orange body spray on a beach, 10 s, 9:16 | Timing, props and title good. Cap and collar not the real ones, light flat | Describe the pack from the photo, part by part |
+
+| 2, 29 December 2026 | Men's face wash tube on dark stone, 10 s, 9:16 | Close to ready. Label, shape and mood right, cap wrong, foam weak | The cap needs its own sentence |
 
 Full reports with pictures, prompts and the next prompt to try are in the `our-tests` folder on GitHub. They are not in the zip.

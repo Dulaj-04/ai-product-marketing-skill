@@ -4,6 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
+- **Second real test.** A men's face wash film. Label and mood right, cap wrong again. The cap now gets its own sentence in every prompt.
 - **First real test in Google Flow.** An orange body spray film made from one of our prompts, compared shot by shot and with the real bottle. It has its own section, [our own tests](our-tests/README.md), kept apart from lessons from other people's films, and a guide in the skill with better wording.
 
 ## 27 December 2026
@@ -34,5 +35,5 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## Still to do
 
-- Test more prompts and methods in Google Flow (one done), then correct the guides with the results.
+- Test more prompts and methods in Google Flow (two done), then correct the guides with the results.
 - Add real TikTok and Instagram examples from saved reels or screen recordings.

@@ -1,0 +1,19 @@
+# Next prompt for the same tube
+
+**Status: not run yet.** Try the [cap edit](edit-prompt.md) first. Use this if the cap stays wrong, or to improve the foam and give the second shot its own picture. For @Tube use [photo 3](images/photo-3.png) and [photo 2](images/photo-2.png), without the shop badge.
+
+```
+10-second premium men's grooming film, 9:16, 5 shots with clean cuts.
+@Tube is the exact product: a tall squeeze tube standing upright on its cap, widest at the flat crimped top edge and narrowing towards the bottom. Royal blue with a black ornamental diamond pattern, and one thin-bordered blue rectangle holding the white logo and white lettering. The cap at the bottom is one plain matte black cylinder, slightly narrower than the tube, with straight sides and the brand name in faint raised black letters around it, as in @Tube. It is a screw cap: no flip-top lid, no thumb notch, no hinge, no seam. Same shape, pattern, label and cap in every shot. Reproduce the label exactly and do not invent or alter any text. The label always faces the camera. Use @Tube only as reference; never show the reference photo itself or a white background.
+Look: a dark wet stone ledge, deep brown shadowed wall behind. A small engraved brass bowl of golden frankincense resin sits to the left of the tube, and one cut green aloe leaf lies to the right, the same in every shot that shows the full tube. One warm key light from the upper left, a faint soft fill on the label so the blue stays true, thin cool rim light on both edges of the tube. Palette: royal blue, aged brass, near black. Shallow focus, highlights never clip.
+[0-2s] Extreme close-up: golden resin pieces fill the lower half of the frame from side to side, the rim of the brass bowl just visible. The blue tube stands softly out of focus behind, easy to recognise by its colour and pattern. One thin thread of smoke rises at the left edge of the frame. Locked camera.
+[2-3.5s] Low close view of the tube from the cap up to the label, the top of the tube outside the frame. Many tiny water beads on the blue surface, none on the lettering. One soft narrow highlight moves across it from left to right. Locked camera.
+[3.5-5s] Close-up of a man's open wet palm, fingers pointing right, nothing else in frame: a thin, smooth ribbon of white cream comes down from the top edge and folds softly onto the palm. No other hand, no smoke. Locked camera.
+[5-7s] Close-up, same palm with fingers still pointing right, the man's other hand circling on top of it. From the first frame there are already small bubbles. The foam grows quickly into a thick, airy white layer full of tiny visible bubbles, standing up above the fingers like whipped foam by 6.5 seconds. Locked camera.
+[7-10s] Front view of the full tube, centred and upright: its top edge is just below the top of the frame and the stone only just shows at the bottom. Label sharp and evenly lit. The air directly behind the tube is clear and dark; one thin thread of smoke rises only from the bowl at the far left. Very slow push-in, almost still to the last frame.
+Physics: the cream is thick and opaque, never watery. The tube never moves, bends or floats. Nothing crosses the label.
+Music: 60 BPM, instrumental, low cello, soft deep pulse and sparse felt piano, slowly rising until 6.5 seconds, then one deep soft note at 7 seconds.
+Sound effects: a faint resin crackle at 0.5s, one water drop at 2.5s, a soft, thick landing at 4s, close, creamy lathering with fine bubbles from 5s with the music lowered, quiet room tone at 8s. Close and natural.
+Ending: the last note fades into quiet room tone.
+No dialogue, no added on-screen text, no face, no extra hands or fingers, no extra tubes, no second cap, no other logos, no label changes, no thick fog, no visible light beams, no camera shake, no orbit.
+```

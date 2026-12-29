@@ -102,9 +102,9 @@ Decide what images/videos/audio the user needs to supply, and what job each one 
 the reference set small and purposeful — 1-3 assets beats a crowded board. Full guidance in
 `references/spec-ad-workflow.md`.
 
-**Read the product photo before writing.** This step is required, because skipping it gave a real bottle the wrong cap in our first real test.
+**Read the product photo before writing.** This step is required, because both of our real tests came back with the wrong cap.
 1. Look at the real photo. If there is none, ask for it, and call anything you write a draft until it comes.
-2. Write down the pack from the top down: each part, its width against the body, smooth or embossed, clear or solid, and what sits on what. Include pale and see-through parts, which are easy to miss.
+2. Write down the pack from the top down: each part, its width against the body, smooth or embossed, clear or solid, and what sits on what. Include pale and see-through parts, which are easy to miss. **Give the cap or closure its own sentence:** shape, width, surface, lettering, how it opens, and what it is not.
 3. Put that description in the prompt, with one short line naming the likely wrong versions ("no small inner cap, no lattice pattern").
 4. Remove every describing word that is not true of the photo. "Patterned" will be drawn as a pattern.
 5. Ask for one large, plain photo as the product, about 1,000 pixels high or more. A busy advert picture is for mood only.
@@ -257,7 +257,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 
