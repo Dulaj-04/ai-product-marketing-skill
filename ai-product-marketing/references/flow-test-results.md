@@ -2,13 +2,15 @@
 
 Read this before writing any Google Flow prompt, and whenever the user shares a video made from one. It is the only guide built on our own prompts, so where it disagrees with another guide, follow this one.
 
-**How sure we are.** Five tests so far. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
+**How sure we are.** Six tests so far, ten films. A fault seen once is a warning. **[2]** marks what two tests showed: treat it as a rule. The prompt for test 3 was not supplied, so it shows results, not which words caused them. Videos are checked as stills and sound is measured, not heard.
 
 ## Contents
 
 1. Rules from the tests
 2. How to review a returned video
 3. Tests so far
+4. Stay bold: the label is not an excuse
+5. How to work with the user: lessons from the process
 
 ## 1. Rules from the tests
 
@@ -33,6 +35,8 @@ Read this before writing any Google Flow prompt, and whenever the user shares a 
 3. The label alone, almost as wide as the frame, with one light crossing it.
 4. The effect, such as mist, meets the ingredient.
 5. The whole product, large and still, about 70% of the height or more.
+
+**Use it as a skeleton, not a mould.** Tests 5 and 6 repeated it almost shot for shot, and the films began to look alike. Change at least two of its shots every time, see section 4.
 
 Every shot has a different size. Two or three colours, all from the pack. Bright notes on the cuts, a sound for each visible event, a long fade.
 
@@ -60,25 +64,35 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | "One golden drop is already sliding down" and "one thick drop is already touching the stone" (test 5) | A second drop fell from above, and a thread of serum hung in the air | "Only one drop exists. Nothing falls from above. The drop is already resting there, with no stream and no thread in the air" |
 | An ingredient at the side of a wide board frame (test 5) | Missing in the tall film | On the board and in the prompt: "all stand close together in the middle, none touches the sides of the frame" |
 | "Soft cloud, like breath in cold air" that "curls over" the fruit (test 4) | Thick swirling smoke that hid the pineapple | "Thin, even, see-through mist, no swirls, no smoke" |
+| The whole bottle in the last shot, seven label lines, at 360p (test 6, four films) | Brand name readable, the two smallest lines broken every time | Let the label close-up carry the words. Accept soft tiny lines in the wide shot, or lay the real pack photo over it in an editor |
+| A Flow edit to repair the last shot (test 6) | An invented gold band with the brand name on it | Do not edit a pack. Make that shot again, or leave it |
+| "The label fills 70 percent of the frame width", close ending (test 6) | A close label at last, but SPA CEYLON printed twice with a made-up line between | If you try it again, add "each line appears once, seven lines only, label not stretched". Not tested yet |
+| A close last picture on the storyboard, and "never pull back" (test 6) | The whole bottle, with a slow pull back | A board guides, it does not fix a framing. For an exact framing, start that shot from its own picture in Frames mode. Not tested yet with a close label |
 | Warm light on mist against black (test 3) | Beige mist with specks like dust | "Fine white mist, cool light on it, no specks, no dust" |
 
 **The photo decides.** An adjective is an order: write only what is true of the photo. Test 4 showed it again: one wrong word, "ornamental", probably beat a correct photo and a correct storyboard. Give one clean, large, plain photo as the product. An advert picture with fruit and splashes is for mood only.
 
-**Small print.** Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. Test 3 did the same on a plain gold panel. **Thin letters over a busy picture are the risk, not small letters alone. [2]** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
+**Small print.** Test 6 set the limit at 360p: a label about 80% of the frame width came back right, one of 25 to 35% lost its two smallest lines. Thin brand lettering about 20 pixels high broke. The same words about 50 pixels high, in the close shot, were clean, and the bold title was fine everywhere. In test 2, white letters on a plain blue panel stayed right at only 11 pixels. Test 3 did the same on a plain gold panel. **Thin letters over a busy picture are the risk, not small letters alone. [2]** On such packs give the brand name one close shot, make the hero larger, and lay the real pack photo over the last shot if every word must be right.
 
 **Ingredients.** List every fruit, flower, leaf and spice in the brand's picture, search the brand's website for the rest and for anything else worth filming, and show them all in the ingredient shot and the last shot. Steps are in `spec-ad-workflow.md`. The user asked for this as a standing rule after pineapple was left out of the first storyboard in test 4.
 
 **Resolution and cost.** The first four films were made at 720p, 30 credits for 10 s. Test 5 was made at **360p for 10 credits** and was usable without upscaling, with all printed lines readable. Start there. On a paid plan Flow's upscale to 1080p is listed as free for clips of 10 s or less and keeps the same take. We have not tested the upscale yet, nor thin letters over a busy picture at 360p.
 
-**Storyboard first (M2), two tests.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots in test 4. In test 5, with exact label words, everything printed was right. So the label words must be as exact as in a one-prompt film.
+**Storyboard first (M2), three tests.** Good for ideas: missing ingredients were added in one free picture edit. Order and set were followed. It did not protect the label in close shots in test 4. In test 5, with exact label words, everything printed was right. So the label words must be as exact as in a one-prompt film. Test 6 taught how to work with boards:
+- Ask for a wide 16:9 board, three pictures across and two down.
+- Look at every picture and tell the user what is wrong, in words. Then give a **short prompt that changes only the wrong picture**: "Change only the last picture. Keep the other five exactly the same."
+- If the same fault comes back twice, start a fresh board **without** attaching the old one. The old board carries its fault along.
+- Explain every picture in words. "Copy the attached picture" does not work every time.
+- Do not repair a board for ever. After two tries, make the film and learn from it.
+- Before generating, open each attached picture. Boards with nearly the same name get mixed up, and one was attached twice.
 
-**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 the fourth -19.6 and the fifth -19.5. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
+**Loudness.** The clip measured -20 LUFS with its highest peak at -6.5 dBTP, quiet next to other online films. The second film was quieter still, -23.4, the third -19.7 the fourth -19.6, the fifth -19.5 and the five films of test 6 between -18.3 and -19.8. Aim near -14 and keep the highest peak below -1 dBTP. Measure the stereo file itself: a mono copy read 3 dB too low.
 
 **First seconds.** Two seconds of lovely sea with no product is a weak start for an advert. Begin with the product, or a detail only it has.
 
 ## 2. How to review a returned video
 
-**What is being tested: the first output of the first prompt.** The user is not revising films for now. Do not offer edit or remake prompts unless asked. Turn each fault into better wording in section 1 and the faults table, so the next product's first prompt comes out better.
+**What is being tested: the first output of the first prompt.** The user is not revising films for now. Do not offer edit or remake prompts unless asked. Do not edit, upscale or join the user's film yourself: give the prompt, and the user generates. Turn each fault into better wording in section 1 and the faults table, so the next product's first prompt comes out better.
 
 1. Ask for the prompt, the real product photo, and the model and settings if they are missing. Do not judge the product without the photo: a wrong cap can be the same in every shot.
 2. Find the cuts and set them beside the written times.
@@ -99,5 +113,55 @@ Every shot has a different size. Two or three colours, all from the pack. Bright
 | 3, 29 December 2026 | Orchid Rose body spray, dark purple studio, 10 s, 9:16 | Best so far. Cap, collar and label right. One artwork shot invented, clear cap missing once | Go straight to the product, every shot its own size |
 | 4, 29 December 2026 | Mirissa body spray, hidden beach, 10 s, 9:16, from a storyboard | Best opening and ingredients. Cap right throughout, label invented for 3 s | A correct board does not protect the label. Never call a plain line ornamental |
 | 5, 29 December 2026 | True Turmeric serum on dark timber, 10 s, 9:16, from a storyboard, **360p** | Best so far and usable as it is. Label, cap and collar right. A second drop, one flower missing once | 360p for 10 credits can be the final film. Say what the label does not have |
+| 6, 29 December 2026 | Kandyan Rose body spray by a garden pond, five films of 10 s, 9:16, 360p | Label close-up right in all five. Small letters in the last shot never fully right. An edit invented parts | Never let the label make the film dull. Change the idea, not only the wording |
 
 Full reports with pictures, prompts and the next prompt to try are in the `our-tests` folder on GitHub. They are not in the zip.
+
+## 4. Stay bold: the label is not an excuse
+
+Dulaj's rule after test 6: a label that breaks is a technical problem. **It is never a reason for safe, ordinary shots.** Changing the last shot may not solve it either. So solve the words in one place, and direct the rest freely.
+
+**Where the words live**
+1. One close-up of the label, large, front on, still. It was right in all five films of test 6.
+2. Everywhere else the label only has to look like the label. Tiny lines may be soft.
+3. If every word must be right in the last picture, the real pack photo goes over it in an editor. Tell the user, and do not spend more takes on it.
+
+**Rules for bold shots**
+- Every film needs one shot the viewer has not seen in our other films. Name it to the user when you hand over the prompt.
+- Change at least two shots of the usual plan (flower, collar, label, base, ingredients, hero).
+- Give each shot an idea, not only a size: a match, a reflection, a shadow, a reveal, a change of scale, an ingredient that acts.
+- Take the idea from this product: its story, pattern, colour, liquid, sound. If it would fit any bottle, look again.
+- Offer the bold version first. Mention its risk in one line, and do not water it down.
+- True pack, real physics and the product as hero still hold.
+
+**Ideas to start from, none tested in Flow yet**
+
+| Idea | For example |
+|---|---|
+| Real thing becomes print | A rose turns and cuts to the printed flower, same size and place |
+| Light drawn by the product | Sun through coloured glass throws a moving pattern on stone |
+| Reflection first | The pack is sharp in still water, one ripple breaks it, the camera tilts up to the real one |
+| Straight down | The pack lies in a tray while ingredients are laid around it one by one |
+| Shadow first | The outline of the pack slides over a wall before the pack is seen |
+| Inside view | Looking out through the coloured liquid at the garden |
+| The effect as actor | Fine spray, lit from behind, drifts through a flower and leaves drops on it |
+| Change of scale | A landscape of petals turns out to lie at the foot of the bottle |
+
+## 5. How to work with the user: lessons from the process
+
+From 27 rounds over six tests. The full history is `our-process.md` in the `our-tests` folder on GitHub, not in the zip.
+
+| What went wrong in our work | Do this |
+|---|---|
+| One shot repaired again and again | Two tries with the same fault, then change the idea or the method |
+| A cause was named before it was checked, and was wrong | Check attachments, settings and cost first. Say what is a guess |
+| The AI edited, upscaled or prepared films nobody asked for | Give prompts. The user generates |
+| A whole new board for one wrong picture | A short prompt that changes only that picture |
+| Long explanations before the prompt | Prompt first, notes after |
+| Credits spent on a full film to test one shot | Test that shot alone, 3 seconds at 360p |
+| Generating without looking | Open every attached picture, read the cost, compare it with the balance |
+| The user's setup was blamed | Ask what was used, and expect the model to be the cause |
+| A rule written too narrowly | Ask what the rule is for, then write it that wide |
+| The exact prompt was not kept | Save it beside the film on the same day |
+
+After every round, write down: what was asked, what was done, what came out, what went wrong, the lesson. The lesson is the part that matters.

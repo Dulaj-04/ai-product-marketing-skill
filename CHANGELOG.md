@@ -4,6 +4,8 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
+- **Our process, round by round.** [The whole back and forth](our-tests/our-process.md) behind the six tests: what was asked, what was done, what went wrong, and the lesson from each. The skill has a short version.
+- **Sixth real test, five films of one product.** Kandyan Rose body spray at 360p. The label close-up was right every time, the smallest letters in the last shot never were, and an edit made it worse. **New rule: a label problem is never an excuse for ordinary shots.** One close-up carries the words, and every film needs a shot we have not used before. Also new: settings go inside the prompt, storyboards are 16:9, only the wrong picture is changed, and old notes saying that nothing was tested are corrected.
 - **Fifth real test, and a cheaper way to work.** A True Turmeric serum film made at 360p for 10 credits, not 30, was usable as it was. 360p is now the first choice. Upscaling on a paid plan is the next thing to test. New faults in the table: second drop, floating thread, ingredient lost at the edge.
 - **Product research is now a habit.** For every product the skill searches the brand's own website for anything that could go into a frame: ingredients, texture, use, place, patterns, materials and sound. It says where each find came from. Steps, limits and two examples are in the campaign guide.
 - **Fourth real test, and the first storyboard film.** A Mirissa body spray film made from a storyboard, with both boards and all three prompts kept. New required step: list every ingredient in the brand's picture. New faults in the table: invented label border, ingredient left out, smoky mist.

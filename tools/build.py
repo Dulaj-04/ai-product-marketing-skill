@@ -58,7 +58,7 @@ A lesson fits the product it came from. Check `senior-direction.md` before movin
 PLAYBOOK_INTRO = """# AI product marketing playbook: the whole guide in one file
 
 A reading and pasting copy, built from the files in `ai-product-marketing/` by `tools/build.py`. Edit those files, not this one.
-File names mentioned below are parts of this playbook or files in that folder. Prompts have not been test-run in Google Flow.
+File names mentioned below are parts of this playbook or files in that folder. Six tests in Google Flow, ten films, stand behind the rules in the Flow test results guide. The other prompts are untested.
 
 """
 

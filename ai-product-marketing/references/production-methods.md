@@ -4,7 +4,7 @@ Read this when the user asks how to make a film, which method is best for a prod
 The other guides say what to show. This one says how to build it.
 
 **How sure we are.** Built on 25 December 2026 from Google's own pages, makers' written accounts, two research papers, our 5,900 viewed videos and a written study supplied by the user.
-Nobody has yet compared these methods side by side on one product, and nothing here has been test-run in Google Flow. The "best for" advice is judgement from that evidence. Correct it when a real test disagrees.
+Nobody has yet compared these methods side by side on one product, and only M1 and M2 have been tried in Google Flow by us, in six tests. The "best for" advice is judgement from that evidence. Correct it when a real test disagrees.
 
 ## Contents
 
@@ -186,7 +186,7 @@ Google's guide shows a sheet being followed "in order starting top left". Seen i
 5. Add the time for each shot, then sound.
 6. Trim the first 0.3 s if the sheet flashes. If the grid shows twice, change to M3.
 
-**Tested twice by us (tests 4 and 5).** Test 5, with exact label words and at 360p, came out usable for 10 credits. In test 4: Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
+**Tested three times by us (tests 4, 5 and 6).** In test 6 the board gave the order and the set, but Flow ignored its close last picture. Test 5, with exact label words and at 360p, came out usable for 10 credits. In test 4: Order, set and ingredients were followed and the grid never showed. The label was invented in two close shots although the board had it right, so describe the label's frame and artwork exactly in the film prompt too. The sheet came out 16:9 with nearly square frames, so add: "Its frames are wider than this film: recompose every shot as a full tall 9:16 picture. Never stretch the product."
 
 **Credits:** as M1.
 

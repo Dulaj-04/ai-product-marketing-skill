@@ -53,6 +53,7 @@ Veo, Sora, Kling, Runway, GPT Image, Nano Banana, Midjourney, etc.).
 14. **The first and last frames are designed.** Start from a clean picture already in the final set and
     shape. End on the best view of the product, still.
 15. **The product and story set the length and the method.** Never the clip limit of the tool, and never habit.
+16. **Be as creative as the product allows.** A label that breaks is a technical problem, never an excuse for safe, ordinary shots. One close-up carries the words, every other shot is free to surprise. Rules and ideas: section 4 of `references/flow-test-results.md`.
 
 ## Workflow
 
@@ -102,7 +103,7 @@ Decide what images/videos/audio the user needs to supply, and what job each one 
 the reference set small and purposeful — 1-3 assets beats a crowded board. Full guidance in
 `references/spec-ad-workflow.md`.
 
-**Read the product photo before writing.** This step is required, because both of our real tests came back with the wrong cap.
+**Read the product photo before writing.** This step is required, because our first two real tests came back with the wrong cap.
 1. Look at the real photo. If there is none, ask for it, and call anything you write a draft until it comes.
 2. Write down the pack from the top down: each part, its width against the body, smooth or embossed, clear or solid, and what sits on what. Include pale and see-through parts, which are easy to miss. **Give the cap or closure its own sentence:** shape, width, surface, lettering, how it opens, and what it is not.
 3. Put that description in the prompt, with one short line naming the likely wrong versions ("no small inner cap, no lattice pattern").
@@ -133,6 +134,8 @@ Give the user a single, ready-to-paste prompt (or a short set of labeled variant
 brief is ambiguous — see proactivity guidance below). Note which platform/model it's tuned
 for if the user specified one. If the piece is multi-stage (e.g. product sheet → video), lay
 out each stage's prompt separately and explain the handoff between them.
+
+**How Dulaj works, step by step.** Study the product and the website. Give the storyboard prompt. He makes the board. Say what is wrong in it and give a prompt for that picture only. Give the film prompt. He makes the film. Review it against the real pack. Put the lesson in the repository. He generates everything himself, so never edit, upscale or join his films.
 
 ### 8. Finish and test
 When the clips exist, or the user asks about editing, a wrong label, colour, sound mix, export settings or comparing versions,
@@ -233,17 +236,17 @@ Every video prompt from this skill carries sound direction. Never leave it out: 
 - **Credits:** Omni costs 1 per second at 360p and 3 at 720p, double for seconds 11 to 15. Veo 3.1 Lite costs 10 per clip. Free users get 50 a day.
 
 1. Make clean stills in Flow with Nano Banana: front, back, 45 degrees, label macro, all on plain grey with no text. If a side is unknown, do not show it.
-2. Optional: make a storyboard sheet with no numbers, captions or borders (those leak into the video).
-3. Add the product image as an ingredient, call it by its @name, give it one job.
+2. Optional: make a storyboard sheet, wide 16:9, three pictures across and two down, with no numbers, captions or borders (those leak into the video). Check every picture and name the faults. If one is wrong, give a short prompt that changes only that one.
+3. Add the product image as an ingredient, call it by its @name, give it one job. Explain every attached picture in words. Tell the user to open each one before generating, so that none is wrong or added twice.
 4. **Make it at 360p first: 10 credits for 10 s, not 30.** In test 5 a 360p film was good enough to use as it was, with every printed line readable. Check label, order and ending. On a paid plan, upscale the winner to 1080p, listed as free for clips of 10 s or less (not tested by us yet). Pay for 720p only when more detail is needed, and remember it is a new take that can lose what was right.
-   Write the settings in one line above every prompt, never inside it: "Omni Flash 1.2 · 9:16 · 10 seconds · 360p · x1. Add: @Bottle, @Board".
-5. Fix with an edit: one change, then "Keep everything else the same."
+   **Write the settings inside the prompt, as its first line:** "10-second film, vertical 9:16, 360p, one output, Omni Flash 1.2. These are settings, not words to show: never write them on screen." In Flow's Agent chat these words set the film. With the Agent off, also set them by hand. Flow shows the credits before you generate: check them.
+5. Fix light or background with an edit: one change, then "Keep everything else the same." **Never edit to repair the pack or its label:** in test 6 an edit invented a new gold band.
 6. Add logo, price and small text afterwards in an editor. Models only hold large text of about 1 to 4 words.
 7. Longer film: make each clip from the clean product photo or an approved still, cut between different shot sizes, join in Scenebuilder. Do not chain last frames: faults add up. Full method in `references/long-films.md`.
 
 ## Faults Flow really made: every prompt must guard against them
 
-From our own tests of five films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
+From our own six tests, ten films. This list is not optional. Go through it line by line, and put the matching line, filled in from the real photo, into the prompt itself. When handing the prompt over, tell the user in one line which of these it guards against.
 
 | What Flow did | Seen in | Line the prompt must contain |
 |---|---|---|
@@ -259,16 +262,19 @@ From our own tests of five films. This list is not optional. Go through it line 
 | Liquid or foam never filled the frame, or moved the wrong way | Film 1 | "Camera looks straight down, no horizon", and the direction from the first frame |
 | Stray hand, palm changed direction | Film 2 | "Fingers point [side]", "nothing else in frame" |
 | No product in the first two seconds | Film 1 | The product, or a part only it has, in the first shot |
-| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all five | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
+| Ignored the written silence, sound too quiet | Silence: films 1 and 2. Quiet sound: all six | Leave silence out of the prompt. Tell the user to cut the gap and raise the sound in an editor |
 | **Lost the label or the artwork in a close shot, and invented a new one** | Films 3 and 4 | "[Edge of the label] crosses the [lower third] of the frame. [The real artwork] is visible around it, exactly as in @Product. No new flowers or pictures on the pack" |
 | **Drew a scrollwork border in place of a plain line** | Film 4 | "The label's frame is [one thin plain line, its corners]. No scrolls, no leaves on the line, no added dividing lines" |
 | Left an ingredient out | Film 4, last shot. Film 5, ingredient shot | Every ingredient by name in both shots, each with its place. "All stand close together in the middle, none touches the sides of the frame" |
 | Added a second drop, or left a thread of liquid in the air | Film 5 | "Only one drop exists. Nothing falls from above. No thread is left in the air" |
 | Mist became thick, swirling smoke | Film 4 | "Thin, even, see-through mist, no swirls, no smoke" |
 | Cap on in one shot, off in another | Film 3 | "[Cap] on" in every shot that shows the top |
+| Broke the smallest label lines when the whole pack was in view at 360p | Film 6, four times | "Label close-up, front on, all [seven] lines sharp" in one shot. Tell the user that tiny lines may be soft in the wide shot, and that the real photo can go over it |
+| Printed the brand name twice on a close label | Film 6, last version | "Each line appears once, [seven] lines only, no extra lines, label not stretched" |
+| Added a fruit nobody asked for | Film 6, black berries | Name the likely stranger in the exclusions |
 | Mist looked like beige dust | Film 3 | "Fine white mist, cool light on it, no specks, no dust" |
 
-**Start from the plan that worked best.** Film 3 is the user's favourite: product in the first frame behind its own flower, a drop that moves from flower to pack, the label alone, mist on the flower, then the whole product. Every shot has its own size. Use it as the first choice for short product films, and avoid opening on scenery. Details are in the results guide.
+**Start from the plan that worked best.** Film 3 is the user's favourite: product in the first frame behind its own flower, a drop that moves from flower to pack, the label alone, mist on the flower, then the whole product. Every shot has its own size. Use it as the first choice for short product films, and avoid opening on scenery. **It is a skeleton, not a mould:** films 5 and 6 copied it and began to look alike, so change at least two shots every time. Details are in the results guide.
 
 Leave out only the lines for things the film does not have, such as foam or smoke. Details and the wording that failed are in `references/flow-test-results.md`. After each new test, update this table too.
 
@@ -292,7 +298,7 @@ No dialogue, no on-screen text, no extra products, no other logos, no label chan
 
 Remove the capital beat names before handing it over, so they cannot appear on screen.
 
-**Before giving any prompt, check:** product page searched for anything usable in a frame, and every ingredient named with its source · every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
+**Before giving any prompt, check:** one shot that none of our films has used yet, and two changes to the usual plan · settings line inside the prompt · product page searched for anything usable in a frame, and every ingredient named with its source · every line that applies in the faults table above is in the prompt · product described part by part from the photo · no word that the photo contradicts · close shots only on parts the photo shows large and sharp · light source visible or named by what it does to the product · product in the first shot · cap has its own sentence · no two product shots with the same framing · any change starts half begun and its end is described · smoke and steam have a source and a side · frame filled by naming what touches each edge · times add up and touch · one event and one move per shot · every set item named · label never turns away unless back views are supplied · final hold 2 s or more · hero sound chosen · tempo fits cuts · exclusions included · length fits the model.
 
 ### Worked example: dark pouch of white chocolate buttons (Omni, 10 s, 16:9)
 

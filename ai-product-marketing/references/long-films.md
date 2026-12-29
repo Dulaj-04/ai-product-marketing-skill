@@ -10,7 +10,7 @@ world stays the same, not because the clips were stretched.
 
 **How sure we are.** Shot timing below was measured by script on 17 multi-shot product films of
 24 to 60 s. The workflow comes from published accounts by people who make AI ads (sources at the end).
-The prompts here have not been test-run in Google Flow yet: treat the first draft as a test.
+The long films here have not been test-run in Google Flow yet. Our own tests are single 10 s films, see `flow-test-results.md`. Treat the first draft as a test.
 
 ## Contents
 

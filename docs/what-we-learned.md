@@ -12,6 +12,7 @@ Everything the study taught, in one read. Each part links to the full guide.
 4. **Design the first and last picture before anything else.** Many weak clips began on the best view and drifted away from it.
 5. **Use AI for the world and real pictures for the proof.** This was the most repeated advice from makers and shop owners.
 6. **No person is needed for most products.** Hands come next, a face last.
+7. **A difficult label is no excuse for a dull film.** Let one close-up carry the words and be bold everywhere else. From [test 6](../our-tests/test-06-kandyan-rose-body-spray/report.md).
 
 ## Camera
 
@@ -118,7 +119,7 @@ Sound was measured by script in 258 AI ads. Nobody listened, so tone advice come
 
 ## How to make it
 
-Read from Google's pages and makers' accounts. No method has been tested by us in Google Flow.
+Read from Google's pages and makers' accounts. Two of them, one prompt and storyboard, have been tested by us in Google Flow. See [our own tests](../our-tests/README.md).
 
 | The film | Method |
 |---|---|
@@ -217,7 +218,7 @@ The full table has more products. For 1,083 single lessons, open the [graded les
 
 ## Not known yet
 
-- **No prompt has been test-run in Google Flow.** When a Flow result disagrees with this page, believe the Flow result and correct the guide.
+- **Only six products have been tested in Google Flow**, all as 10 s films. See [our own tests](../our-tests/README.md). When a Flow result disagrees with this page, believe the Flow result and correct the guide.
 - No sales results were studied. The counts show what brands choose, not what sells.
 - Videos were viewed as still frames, without sound.
 - Real TikTok and Instagram posts are missing. Saved reels or screen recordings would fill that gap.
