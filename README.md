@@ -15,6 +15,7 @@ A Claude skill that directs product films made with AI, mainly in **Google Flow*
 | Use the skill in Claude | [The zip](download/ai-product-marketing.zip) |
 | Make a film for the Sri Lankan market | [Sri Lankan product films](https://github.com/Dulaj-04/sri-lanka-product-films), a separate skill |
 | See what the study taught | [What we learned](docs/what-we-learned.md) |
+| **See what our own prompts really made** | [Our own tests](our-tests/README.md), the evidence that counts most |
 | Pick an idea | [Strategy index, 278 ideas](docs/strategy-index.md) |
 | Know the best way to make a film for my product | [Production methods](ai-product-marketing/references/production-methods.md) |
 | Join short clips into a longer film | [Long films](ai-product-marketing/references/long-films.md) |
@@ -70,6 +71,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 
 | Evidence | Amount |
 |---|---:|
+| **Films made from our own prompts and compared with the real product** | **1** |
 | Videos viewed as still frames | about 5,900 |
 | Product-only brand films tagged for angle, place, light and device | 1,560 |
 | Clips checked from first to last frame for camera movement | 365 |
@@ -79,7 +81,7 @@ The [strategy index](docs/strategy-index.md) lists them all with the products th
 | Viewer comments read | about 1,770 |
 | TikTok and Instagram posts viewed | 0 |
 
-**Honest limits:** only one prompt has been test-run in Google Flow so far ([result](ai-product-marketing/references/flow-test-results.md)), videos were not played with sound, and no sales results were studied.
+**Honest limits:** only one prompt has been test-run in Google Flow so far ([report](our-tests/test-01-orange-body-spray/report.md)), videos were not played with sound, and no sales results were studied.
 
 ## Folders
 
@@ -88,6 +90,7 @@ ai-product-marketing/        the skill
   SKILL.md                   start here: principles, workflow, ready prompts
   references/                17 guides, opened when needed
 sri-lanka-product-films/     only a pointer: that skill has its own repository
+our-tests/                   films made from our own prompts, one full report each
 docs/
   what-we-learned.md         everything the study taught, in one read
   strategy-index.md          all 278 ideas in one table (generated)

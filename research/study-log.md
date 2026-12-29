@@ -8,7 +8,7 @@
 | 4 | 353 AI clips and commercials, 339 of them new | `ad-videos/raw/notes-movement.txt` | Mostly seven frames from first to last, for camera movement and endings. 322 graded |
 | 5 | 43 clips from a public model test | `brand-videos/findings.md` | Ten frames each, camera moves only |
 | 6 | 2 Gemini product reveals sent by the user | "Two Gemini reveals" in the product rules and ranges guide | Every frame for cuts, 40 stills each, sound measured and not heard |
-| Test 1 | 1 film made in Flow from our own prompt | "Test 1" in the Flow test results guide | Every frame for cuts, 40 stills, label enlarged, sound measured and not heard |
+| Test 1 | 1 film made in Flow from our own prompt | `our-tests` folder | Every frame for cuts, 40 stills, label enlarged, sound measured and not heard |
 | Reading | 37 Instagram reels, from a written study supplied by the user | `written-studies/volume-1-lessons.md` | Text only, not counted as viewed. 153 more YouTube uploads were opened to compare; they are not in the totals here |
 | Reading | 167 portfolio films, from a second written study supplied by the user | `written-studies/volume-2-lessons.md` | Text only, not counted as viewed. Its author sampled moving video for 26, stills for 130, listings for 11 |
 | Reading | 278 portfolio references, from a written study (Volume 3) supplied by the user | `written-studies/volume-3-lessons.md` | Text only, not counted as viewed. Its author saw a still or part of a clip for 67, a maker's description for 77, and only a title for 143 |

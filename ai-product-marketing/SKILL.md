@@ -352,7 +352,7 @@ Read only the files relevant to the current task. Do not load all of them for a 
 
 | File | Contents | Read when |
 |---|---|---|
-| `references/flow-test-results.md` | What our own prompts gave in Flow: wording that worked, wording that failed and its replacement, how to review a returned video, a corrected prompt | Before any Flow prompt; the user shares a video made from one |
+| `references/flow-test-results.md` | What our own prompts gave in Flow: wording that worked, wording that failed and its replacement, how to review a returned video | Before any Flow prompt; the user shares a video made from one |
 | `references/negative-prompts-and-qa.md` | Categorized restriction blocks, known real-world failure modes, pre-publish QA checklist, common mistakes | Finishing any prompt; diagnosing a bad generation |
 | `references/finishing-and-testing.md` | What must be true, repair or remake, real label over a shot, colour order, sound tracks, export, viewer questions, fair comparisons | The clips are made; the film makes a promise; exporting, or testing versions |
 | `references/audience-feedback.md` | What viewers complain about, praise and ask for, more Google Flow tips, a comment test before posting, strategies 229 to 240 | Before posting; the film feels fake or generic; saving credits; choosing an honest or funny idea |

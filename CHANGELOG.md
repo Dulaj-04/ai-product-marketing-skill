@@ -4,7 +4,7 @@ Newest first. Dates are Sri Lanka time. Evidence for each step is in the [study 
 
 ## 29 December 2026
 
-- **First real test in Google Flow.** An orange body spray film made from one of our prompts, compared shot by shot. New guide with what worked, what failed, better wording and a corrected prompt.
+- **First real test in Google Flow.** An orange body spray film made from one of our prompts, compared shot by shot and with the real bottle. It has its own section, [our own tests](our-tests/README.md), kept apart from lessons from other people's films, and a guide in the skill with better wording.
 
 ## 27 December 2026
 
